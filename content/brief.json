@@ -4,8 +4,8 @@
     "weekEnd": "2026-12-04",
     "range": "November 30 – December 4, 2026",
     "kicker": "This week",
-    "updated": "2026-11-30T13:58:00Z",
-    "dataAsOf": "Mon 11/30 pre-market"
+    "updated": "2026-11-30T22:47:00Z",
+    "dataAsOf": "Mon 11/30 close"
   },
   "mainEvent": {
     "kicker": "The main event",
@@ -22,12 +22,12 @@
         {
           "time": "9:45a",
           "level": "low",
-          "text": "Chicago PMI (Nov) est 54.2, prior 55.3"
+          "text": "Chicago PMI (Nov) **57.4** vs est 54.2–55.0, prior 55.3"
         },
         {
           "time": "10:30a",
           "level": "low",
-          "text": "Dallas Fed manufacturing (Nov)"
+          "text": "Dallas Fed manufacturing (Nov) 6.8 vs est 10.2, prior 13.4"
         }
       ],
       "bmo": [
@@ -37,7 +37,7 @@
         "RBRK"
       ],
       "note": "Fed in its pre-meeting quiet period · Spain: PP wins Sunday's election, PP + Vox above the 176-seat majority (provisional) · China's official manufacturing PMI 49.4 (prior 49.3), below 50 for a second month",
-      "premarket": "8:37a: S&P 500 futures **+0.2%** (7,325.50), Nasdaq 100 futures **+0.5%**, Dow futures flat, off early highs (S&P +0.4%, NDX +1.0% at 6:38a) · 10Y 4.94% · WTI $84.29, +1.5% · Kospi **+6.2%** on stabilization-fund hopes, Nikkei +2.3% back above 60,000, Shanghai +1.9% · Nvidia −1%, Tesla +1.6% early pre-market · Chagee Q3 revenue +25.1%, new CEO"
+      "result": "S&P 500 **+0.65%** (7,344.73), Nasdaq **+1.45%** (24,479.21), Dow +0.10% (50,823.73), Russell 2000 +0.03% (2,751.26) · November: S&P 500 −3.10%, Nasdaq −3.77%, Dow −1.83%, Russell 2000 −2.15%, the S&P's and Nasdaq's worst November since 2008 · AI names rebounded: Anthropic **+15.9%** to $106.45, Alphabet **+7.35%** to $295.16, Broadcom +3.8%, Nvidia +1.4% to $152.55, Western Digital +10.1%, Seagate +10.6% · software lagged after Amodei said Anthropic will replace many outside tools with in-house ones; Microsoft −1.2% · Summit Therapeutics **+92%** on a Phase 3 lung-cancer win over Keytruda, Palo Alto +10.1%, Cloudflare about +11–12%, Bloom Energy +18%; Tesla +3.4%, SpaceX +3.2% on merger reports · VIX **21.96**, −7.8% (Cboe) · 10Y about 4.93–4.95%, little changed; 2Y up about 5–6bp · Jan WTI about $82.5, −0.7%, down about 20% in November · gold about −0.2% to −0.6% · bitcoin about $58.7K, −2% · Chicago PMI 57.4 vs est 54.2–55.0 · after hours: Rubrik revenue $461.5M (+32%), non-GAAP EPS $0.27, raised full-year outlook; shares about −8% at 4:18p"
     },
     {
       "date": "2026-12-01",
@@ -182,34 +182,34 @@
     }
   ],
   "mood": {
-    "asOf": "Fri 11/27 close (last week)",
+    "asOf": "Mon 11/30 close",
     "fearGreed": {
-      "score": 24.89,
-      "label": "Extreme fear",
-      "asOf": "Fri 11/27 close",
-      "weekAgo": 18.59,
-      "monthAgo": 32.89,
-      "yearAgo": 17.66
+      "score": 29.09,
+      "label": "Fear",
+      "asOf": "Mon 11/30 5:24p",
+      "weekAgo": 14.88,
+      "monthAgo": 26.32,
+      "yearAgo": 21.77
     },
     "regime": {
       "label": "Rebound",
       "tone": "green",
-      "text": "Last week the S&P 500 gained **5.6%** (7,297.49), the Nasdaq 6.7%, the Dow 5.5% and the Russell 2000 6.5%, recovering much of the prior week's 8.6% drop. Monday's 4.7% surge on Huang's return was the best day since April 2025; chips gave some back midweek, then Friday's half-day session lifted all 11 sectors. E-mini S&P futures are still about 7% below their Oct 6 peak. CNN's Fear & Greed is still in extreme fear at 25. Futures edged higher Sunday evening.",
-      "url": "https://thecompanychronicle.com/story/week-ahead-for-futures-traders-november-29-2026"
+      "text": "AI and chip names led a month-end bounce: the Nasdaq rose 1.45% while the Dow and Russell 2000 were nearly flat. Anthropic, Alphabet, memory makers and cybersecurity stocks jumped; software lagged after Amodei's comments on in-house tools. November still ended in the red (S&P 500 −3.1%, Nasdaq −3.8%), the worst November for both since 2008. CNN's Fear & Greed climbed out of extreme fear to 29, from 15 a week ago.",
+      "url": "https://thecompanychronicle.com/story/stocks-close-sp500-up-0-6-percent-nasdaq-1-4-percent-vix-falls-to-22-november-30-2026"
     },
     "vix": {
-      "value": "23.81",
+      "value": "21.96",
       "label": "Elevated",
       "tone": "orange",
-      "text": "Fri 11/27 close (Cboe), down from 35.89 on Fri 11/20, about −34% on the week · lowest close of the week"
+      "text": "Mon 11/30 close, −1.85 (−7.8%) (Cboe) · 23.81 on Fri 11/27 · peaked at 35.89 on Fri 11/20 · 19.42 at the Oct 30 close (The Company Chronicle)"
     },
     "breadth": {
       "value": "All green",
       "text": "Fri 11/27: all 11 sector funds rose, led by tech (XLK) +2.8%, consumer discretionary +2.1% and communication services +2.0%; utilities, health care and staples lagged at under +0.5% (sector ETFs)"
     },
     "havens": {
-      "value": "Gold",
-      "text": "Last week: gold futures settled $3,668.50 Friday, up 4.4% on the week (The Company Chronicle); about $3,727 Sunday evening (site feed) · Treasuries lagged as stocks rallied: 10Y 4.94%, +2bp on the week; 2Y 4.69%, +6bp (Treasury par yields) · dollar index ≈ 104.0 · bitcoin ≈ $59.7K"
+      "value": "Dollar",
+      "text": "Mon 11/30: the dollar gained against all seven major currencies (investingLive); dollar index ≈ 104.4, +0.4% (site feed) · gold slipped about 0.2–0.6% to roughly $3,630–3,660 after bouncing off a 15-month low early in the session (Vista Partners, investingLive) · Treasuries little changed: 10Y about 4.93–4.95%; 2Y up about 5–6bp to 4.74–4.76% (Company Chronicle, investingLive) · bitcoin −2% to about $58.7K, on course for its worst month since June 2022 (Vista Partners)"
     },
     "fedwatch": {
       "text": "25bp hike in Dec ≈95% · 50bp ≈5% (CME FedWatch via Yahoo Finance)",
@@ -219,7 +219,7 @@
   "stories": [
     {
       "title": "Friday's jobs report is the last big data point before a Fed hike that markets see as nearly certain.",
-      "body": "November payrolls are expected to rise about **90,000** after October's 165,000, with unemployment at **4.1%** and wages up 0.3% on the month (Newsquawk, FXEmpire); Barclays sees 100,000. The three-month average is 137,000 and the six-month average 83,000 (Newsquawk). Before it: ISM manufacturing (est 55.0–55.2) and JOLTS openings (est 7.5M) Tuesday, ADP (est 80,000) Wednesday, and ISM services (est 54.6) and claims Thursday. Inflation is the Fed's worry: October core PCE ran at 3.3%, and the Fed held at 3.75%–4% in October with two officials dissenting in favor of a hike (JoltJournal). A 25bp hike on Dec 9 is priced at **94%** on Kalshi and 93.5% on Polymarket; Kalshi puts a payrolls print above 90,000 at about 53% (last traded Nov 23). The Fed's quiet period means no policy speeches before the meeting.",
+      "body": "November payrolls are expected to rise about **90,000** after October's 165,000, with unemployment at **4.1%** and wages up 0.3% on the month (Newsquawk, FXEmpire); Barclays sees 100,000. The three-month average is 137,000 and the six-month average 83,000 (Newsquawk). Monday's regional data was mixed: the Chicago PMI rose 2.1 points to **57.4**, above forecasts, with backlogs at their highest since May 2022, while new orders fell 10.5 points (MNI via Breitbart); the Dallas Fed manufacturing index slipped to 6.8 from 13.4 (investingLive). Next: ISM manufacturing (est 55.0–55.2) and JOLTS openings (est 7.5M) Tuesday, ADP (est 80,000) Wednesday, and ISM services (est 54.6) and claims Thursday. Inflation is the Fed's worry: October core PCE ran at 3.3%, and the Fed held at 3.75%–4% in October with two officials dissenting in favor of a hike (JoltJournal). A 25bp hike on Dec 9 is priced at **94%** on Kalshi and 93.5% on Polymarket; Kalshi puts a payrolls print above 90,000 at about 50%. The Fed's quiet period means no policy speeches before the meeting.",
       "odds": [
         {
           "source": "kalshi",
@@ -231,20 +231,24 @@
         {
           "source": "kalshi",
           "label": "November payrolls above 90K",
-          "prob": 53,
+          "prob": 50,
           "ticker": "KXPAYROLLS-26NOV-T90000",
           "url": "https://kalshi.com/markets/kxpayrolls"
         }
       ]
     },
     {
+      "title": "AI stocks rebound to end November: Anthropic jumps 16% and Alphabet 7%, while software slips on Anthropic's in-house tools plan.",
+      "body": "Anthropic rose **15.9%** to $106.45 Monday, more than 28% above its $83 IPO price (investingLive, Motley Fool). CEO Dario Amodei published an essay with five principles for AI legislation, said pretraining of the next model is delayed until January, and said Anthropic plans to replace many outside software tools with in-house ones; Salesforce, ServiceNow, Adobe and other software names fell (Vista Partners). Alphabet jumped **7.35%** to $295.16 on more than double its usual volume, after Morgan Stanley added it to its Fresh Money Buy List and Musk said Google wants to rent more SpaceX compute (Motley Fool, SSBCrack). Memory and storage led chips again (Western Digital +10.1%, Seagate +10.6%) and Broadcom gained 3.8%, while cybersecurity rallied: Palo Alto +10.1%, Cloudflare about +11–12% (StockTitan, Motley Fool). The bounce didn't save the month: the Nasdaq fell 3.8% in November and the S&P 500 3.1%, their worst November since 2008 (Motley Fool, investingLive)."
+    },
+    {
       "title": "Jensen Huang faces Congress this week, starting with closed-door House interviews and ending with a public Senate hearing Thursday.",
-      "body": "Huang, who resigned as Nvidia's CEO on Nov 12 and was reinstated Nov 23, sits for a closed-door interview with the House Intelligence, Foreign Affairs and China select committees on Tuesday; Nvidia general counsel Tim Teter follows Wednesday (GameBeacon, The National). On **Thursday at 10:00a** he testifies publicly before the Senate Banking Committee at a hearing titled \"Protecting America's AI Advantage: Oversight of U.S. Export Controls,\" his first public testimony to Congress (GameBeacon). On Sunday the White House's Kevin Hassett defended the reinstatement on CNN and said export controls would be \"tightened up\" if AI chips ended up in Chinese hands, while Sen. Pete Ricketts said Huang \"should have been fired\" (The National). Nvidia's 10-Q, which it held back after reporting, is due **Dec 4** (FourWeekMBA). Nvidia's GTC Washington, DC runs Nov 30–Dec 3 (Newsquawk). Nvidia closed Friday at $150.49. Polymarket gives about 6.5% to Huang being out again by Dec 31 and 36% to Nvidia ending 2026 above $4T with him as CEO.",
+      "body": "Huang, who resigned as Nvidia's CEO on Nov 12 and was reinstated Nov 23, sits for a closed-door interview with the House Intelligence, Foreign Affairs and China select committees on Tuesday; Nvidia general counsel Tim Teter follows Wednesday (GameBeacon, The National). On **Thursday at 10:00a** he testifies publicly before the Senate Banking Committee at a hearing titled \"Protecting America's AI Advantage: Oversight of U.S. Export Controls,\" his first public testimony to Congress (GameBeacon). Ahead of the hearings Nvidia expanded its export-control compliance on Monday, naming a chief compliance officer and requiring non-US cloud providers to use a chip-location tool (StockTitan, Vista Partners). On Sunday the White House's Kevin Hassett defended the reinstatement on CNN, while Sen. Pete Ricketts said Huang \"should have been fired\" (The National). Nvidia rose 1.4% to $152.55 Monday, still about 25% below its Oct 30 close, as Morgan Stanley swapped it for Broadcom as its top chip pick (Company Chronicle, Vista Partners). Its delayed 10-Q is due **Dec 4** (FourWeekMBA). Polymarket gives about 5% to Huang being out again by Dec 31 and 36% to Nvidia ending 2026 above $4T with him as CEO.",
       "odds": [
         {
           "source": "polymarket",
           "label": "Huang out as CEO again by Dec 31",
-          "prob": 6.5,
+          "prob": 5.2,
           "slug": "jensen-huang-announced-resignation-or-removal-again-by-december-31-2026",
           "url": "https://polymarket.com/event/jensen-huang-out-as-nvidia-ceo-again-byptptpt"
         },
@@ -259,19 +263,19 @@
     },
     {
       "title": "SpaceX and Tesla are reported to be nearing an all-stock merger, days before Tesla's annual meeting.",
-      "body": "The Wall Street Journal reported over the weekend that the two Musk companies are closing in on an all-stock merger that would be the largest corporate deal ever, with a deal possible near the end of 2026 or early 2027; each is valued at more than $1.6 trillion and talks could still change or fall apart (CNBC via KhanList, JBizNews). Both companies formed special committees of independent directors, and a Tesla vote would need support from half of all outstanding shares, which Musk has called \"quite a high hurdle\" (Bloomberg via Not a Tesla App). Tesla's annual meeting is **Thu 12/3 at 4:00p** at Giga Texas; the ballot re-elects Musk, Robyn Denholm and JB Straubel, holds a say-on-pay vote and ratifies the auditor, with no merger proposal (Not a Tesla App). Tesla rose 1.6% and SpaceX fell 1% in early pre-market trading Monday (Forbes). Polymarket gives about **16.5%** to an official announcement by Dec 31 and 47% by Jan 31.",
+      "body": "The Wall Street Journal reported over the weekend that the two Musk companies are closing in on an all-stock merger that would be the largest corporate deal ever, with a deal possible near the end of 2026 or early 2027; each is valued at more than $1.6 trillion and talks could still change or fall apart (CNBC via KhanList, JBizNews). Both companies formed special committees of independent directors, and a Tesla vote would need support from half of all outstanding shares, which Musk has called \"quite a high hurdle\" (Bloomberg via Not a Tesla App). Tesla's annual meeting is **Thu 12/3 at 4:00p** at Giga Texas; the ballot re-elects Musk, Robyn Denholm and JB Straubel, holds a say-on-pay vote and ratifies the auditor, with no merger proposal (Not a Tesla App). On Monday Tesla rose **3.4%** to $413.73 and SpaceX 3.2% to $137.92, and CLSA upgraded Tesla to outperform (StockTitan, Company Chronicle). Polymarket odds of an official announcement by Dec 31 jumped to about **50%**, from 16.5% Sunday, and to about 76% by Jan 31.",
       "odds": [
         {
           "source": "polymarket",
           "label": "Tesla–SpaceX merger announced by Dec 31",
-          "prob": 16.5,
+          "prob": 49.5,
           "slug": "tesla-and-spacex-merger-officially-announced-by-december-31",
           "url": "https://polymarket.com/event/tesla-and-spacex-merger-officially-announced-by-june-30"
         },
         {
           "source": "polymarket",
           "label": "Announced by Jan 31, 2027",
-          "prob": 47,
+          "prob": 76.5,
           "slug": "tesla-and-spacex-merger-officially-announced-by-january-31-2027",
           "url": "https://polymarket.com/event/tesla-and-spacex-merger-officially-announced-by-june-30"
         }
@@ -279,36 +283,32 @@
     },
     {
       "title": "Marvell, Salesforce and Snowflake lead a heavy week of software and chip earnings.",
-      "body": "Marvell reports Tuesday after the close with revenue expected around $3.15B (FXEmpire); Polymarket gives it only about **45%** to beat its $1.11 non-GAAP EPS estimate. Credo, MongoDB, Okta, NetApp and GitLab report the same evening, with MongoDB and Okta seen as likely beats (about 95%). Salesforce reports Wednesday after the close (beat odds **93.5%** on a $3.47 estimate) alongside Snowflake; DocuSign, Veeva, Samsara, UiPath and SentinelOne follow Thursday. Calendars from Earnings Whispers, StockTitan and FXEmpire agree on the dates. Chip stocks rebounded last week after their worst week since 2001 (Palma Futures), and Nvidia closed Friday about 9% below Monday's close.",
+      "body": "Marvell reports Tuesday after the close with revenue expected around $3.15B (FXEmpire); it rose about 7% Monday (Vista Partners), and Polymarket's odds that it beats its $1.11 non-GAAP EPS estimate rose to about **59%**, from 45% Sunday. Credo, MongoDB, Okta, NetApp and GitLab report the same evening, with MongoDB and Okta seen as likely beats (about 96%). Salesforce reports Wednesday after the close (beat odds **91.5%** on a $3.47 estimate) alongside Snowflake, after software names including Salesforce fell Monday on Amodei's comments; DocuSign, Veeva, Samsara, UiPath and SentinelOne follow Thursday. Monday evening Rubrik kicked off the week with revenue of $461.5M, up 32%, non-GAAP EPS of $0.27 and a raised full-year outlook, but the stock fell about 8% after hours (company release, StockTitan at 4:18p).",
       "odds": [
         {
           "source": "polymarket",
           "label": "Marvell beats non-GAAP EPS est. $1.11",
-          "prob": 45,
+          "prob": 59,
           "slug": "mrvl-quarterly-earnings-nongaap-eps-12-01-2026-1pt11",
           "url": "https://polymarket.com/event/mrvl-quarterly-earnings-nongaap-eps-12-01-2026-1pt11"
         },
         {
           "source": "polymarket",
           "label": "Salesforce beats non-GAAP EPS est. $3.47",
-          "prob": 93.5,
+          "prob": 91.5,
           "slug": "crm-quarterly-earnings-nongaap-eps-12-02-2026-3pt47",
           "url": "https://polymarket.com/event/crm-quarterly-earnings-nongaap-eps-12-02-2026-3pt47"
         }
       ]
     },
     {
-      "title": "OPEC+ defers its 2027 quota decision to June as Pakistan sends troops to Saudi Arabia after Houthi attacks.",
-      "body": "OPEC+ ended its Nov 29 ministerial meeting without new 2027 production quotas, deferring the decision to its June 6, 2027 meeting \"or earlier\"; some members asked for more talks on the capacity assessment behind 2027 baselines, to finish by end-March (OPEC statement via Traders Agency). Reuters had reported an agreement in principle to keep first-quarter 2027 targets unchanged. Pakistan's military said Sunday it will send troops to help defend Saudi Arabia after attacks by Yemen's Houthis, without giving numbers (AP via ABC News); a projectile hit Saudi Aramco's Jazan refinery on Thanksgiving. Brent settled at **$95.44** Friday, its first weekly gain of November, and WTI at $83.08 (Bloomberg via Rigzone). January WTI was $83.33, up 0.3%, at 6:26p Sunday (site feed)."
-    },
-    {
       "title": "Black Friday online spending hits a record $13.1B, and retailers report as Cyber Monday is forecast to top $15B.",
-      "body": "US shoppers spent **$13.1B** online on Black Friday, up 11.1% from a year earlier and above Adobe's $12.9B forecast; Thanksgiving Day added $7.1B, up 10.4% (Adobe via The Boston Report). Adobe expects Cyber Monday to bring a record **$15.1B**, up 6.2%, and $47.5B across the five days from Thanksgiving to Cyber Monday (+7.4%). Salesforce projected $18.7B of global Black Friday sales, up 4%. Retailers report all week: Macy's, Signet and Cracker Barrel Wednesday morning, Five Below and American Eagle Wednesday evening, Dollar General, Kroger and PVH Thursday morning, and Ulta Thursday evening. Polymarket has Dollar General at about 86% to beat its $1.46 GAAP EPS estimate and Kroger at 42.5% to beat $1.19.",
+      "body": "US shoppers spent **$13.1B** online on Black Friday, up 11.1% from a year earlier and above Adobe's $12.9B forecast; Thanksgiving Day added $7.1B, up 10.4% (Adobe via The Boston Report). Adobe expects Cyber Monday to bring a record **$15.1B**, up 6.2%, and $47.5B across the five days from Thanksgiving to Cyber Monday (+7.4%). Salesforce projected $18.7B of global Black Friday sales, up 4%. Retailers report all week: Macy's, Signet and Cracker Barrel Wednesday morning, Five Below and American Eagle Wednesday evening, Dollar General, Kroger and PVH Thursday morning, and Ulta Thursday evening. Polymarket has Dollar General at about 88.5% to beat its $1.46 GAAP EPS estimate. Nike fell 2.8% Monday on reports of weak store traffic (Motley Fool).",
       "odds": [
         {
           "source": "polymarket",
           "label": "Dollar General beats GAAP EPS est. $1.46",
-          "prob": 85.5,
+          "prob": 88.5,
           "slug": "dg-quarterly-earnings-gaap-eps-12-03-2026-1pt46",
           "url": "https://polymarket.com/event/dg-quarterly-earnings-gaap-eps-12-03-2026-1pt46"
         }
@@ -316,22 +316,12 @@
     }
   ],
   "earningsOdds": {
-    "RBRK": [
-      {
-        "source": "polymarket",
-        "kind": "beat",
-        "label": "Beats non-GAAP EPS est. $0.08",
-        "prob": 98.8,
-        "slug": "rbrk-quarterly-earnings-nongaap-eps-11-30-2026-0pt08",
-        "url": "https://polymarket.com/event/rbrk-quarterly-earnings-nongaap-eps-11-30-2026-0pt08"
-      }
-    ],
     "MRVL": [
       {
         "source": "polymarket",
         "kind": "beat",
         "label": "Beats non-GAAP EPS est. $1.11",
-        "prob": 45,
+        "prob": 59,
         "slug": "mrvl-quarterly-earnings-nongaap-eps-12-01-2026-1pt11",
         "url": "https://polymarket.com/event/mrvl-quarterly-earnings-nongaap-eps-12-01-2026-1pt11"
       }
@@ -341,7 +331,7 @@
         "source": "polymarket",
         "kind": "beat",
         "label": "Beats non-GAAP EPS est. $0.95",
-        "prob": 95,
+        "prob": 96,
         "slug": "okta-quarterly-earnings-nongaap-eps-12-01-2026-0pt95",
         "url": "https://polymarket.com/event/okta-quarterly-earnings-nongaap-eps-12-01-2026-0pt95"
       }
@@ -351,7 +341,7 @@
         "source": "polymarket",
         "kind": "beat",
         "label": "Beats non-GAAP EPS est. $1.63",
-        "prob": 94.5,
+        "prob": 96,
         "slug": "mdb-quarterly-earnings-nongaap-eps-12-01-2026-1pt63",
         "url": "https://polymarket.com/event/mdb-quarterly-earnings-nongaap-eps-12-01-2026-1pt63"
       }
@@ -361,7 +351,7 @@
         "source": "polymarket",
         "kind": "beat",
         "label": "Beats non-GAAP EPS est. $3.47",
-        "prob": 93.5,
+        "prob": 91.5,
         "slug": "crm-quarterly-earnings-nongaap-eps-12-02-2026-3pt47",
         "url": "https://polymarket.com/event/crm-quarterly-earnings-nongaap-eps-12-02-2026-3pt47"
       }
@@ -371,7 +361,7 @@
         "source": "polymarket",
         "kind": "beat",
         "label": "Beats non-GAAP EPS est. $1.20",
-        "prob": 90,
+        "prob": 84.5,
         "slug": "docu-quarterly-earnings-nongaap-eps-12-03-2026-1pt20",
         "url": "https://polymarket.com/event/docu-quarterly-earnings-nongaap-eps-12-03-2026-1pt20"
       }
@@ -381,7 +371,7 @@
         "source": "polymarket",
         "kind": "beat",
         "label": "Beats GAAP EPS est. $1.46",
-        "prob": 85.5,
+        "prob": 88.5,
         "slug": "dg-quarterly-earnings-gaap-eps-12-03-2026-1pt46",
         "url": "https://polymarket.com/event/dg-quarterly-earnings-gaap-eps-12-03-2026-1pt46"
       }
@@ -391,7 +381,7 @@
         "source": "polymarket",
         "kind": "beat",
         "label": "Beats non-GAAP EPS est. $1.19",
-        "prob": 42.5,
+        "prob": 50,
         "slug": "kr-quarterly-earnings-nongaap-eps-12-03-2026-1pt19",
         "url": "https://polymarket.com/event/kr-quarterly-earnings-nongaap-eps-12-03-2026-1pt19"
       }
@@ -523,7 +513,7 @@
       "url": "https://political.org/2026/11/27/stocks-surge-in-holiday-shortened-session-dow-gains-592-points-nasdaq-jumps-2-3/"
     },
     {
-      "label": "Cboe · VIX (Nov 27 close 23.81)",
+      "label": "Cboe · VIX (Nov 30 close 21.96)",
       "url": "https://www.cboe.com/tradable-products/vix/"
     },
     {
@@ -557,7 +547,51 @@
     {
       "label": "Chagee · Third quarter 2026 unaudited financial results (via StockTitan)",
       "url": "https://www.stocktitan.net/news/CHA/chagee-announces-third-quarter-2026-unaudited-financial-bacy0hfr49du.html"
+    },
+    {
+      "label": "Vista Partners · Stocks rally into month end, Nov 30 (closes, VIX, movers, Amodei essay)",
+      "url": "https://vistapglobal.com/stocks-rally-into-month-end-november-30-2026-nasdaq-jumps-1-45-as-ai-trade-rebounds-summit-therapeutics-soars-and-cybersecurity-climbs-on-way-to-jobs-data-ant-eprx-googl-modd-mu-nflx-n/"
+    },
+    {
+      "label": "Motley Fool · Stock market today, Nov 30: S&P 500 and Nasdaq post worst November since 2008",
+      "url": "https://www.fool.com/coverage/stock-market-today/2026/11/30/stock-market-today-nov-30-ai-stocks-rebound-but-s-and-p-500-and-nasdaq-post-worst-november-since-2008/"
+    },
+    {
+      "label": "Motley Fool · Alphabet jumps 7.35% (Nov 30 close)",
+      "url": "https://www.fool.com/coverage/stock-market-today/2026/11/30/stock-market-today-nov-30-alphabet-jumps-7-35-as-investors-rotate-back-into-ai-linked-mega-caps/"
+    },
+    {
+      "label": "Fox Business · Stocks end final trading session of November higher (Nov 30 closes)",
+      "url": "https://www.foxbusiness.com/markets/stocks-11-30-2026"
+    },
+    {
+      "label": "The Company Chronicle · Stocks close Nov 30 (closes, November changes, VIX, yields, WTI)",
+      "url": "https://thecompanychronicle.com/story/stocks-close-sp500-up-0-6-percent-nasdaq-1-4-percent-vix-falls-to-22-november-30-2026"
+    },
+    {
+      "label": "investingLive · Americas FX news wrap 30 Nov (closes, Russell 2000, yields, gold, Dallas Fed)",
+      "url": "https://investinglive.com/news/investinglive-americas-fx-news-wrap-30-nov-ai-stocks-lift-nasdaq-as-the-dollar-and-yields-rise/"
+    },
+    {
+      "label": "StockTitan · Stock market today live, Nov 30 (closing moves, Rubrik after hours)",
+      "url": "https://www.stocktitan.net/articles/stock-market-today-live-november-30-2026"
+    },
+    {
+      "label": "Breitbart · Chicago business activity picks up in November (MNI Chicago PMI 57.4)",
+      "url": "https://www.breitbart.com/economy/2026/11/30/chicago-business-activity-picks-up-in-november-beating-forecasts/"
+    },
+    {
+      "label": "Rubrik · Third quarter fiscal 2027 results (via StockTitan)",
+      "url": "https://www.stocktitan.net/news/RBRK/rubrik-reports-third-quarter-fiscal-year-2027-financial-appdclf7dbed.html"
+    },
+    {
+      "label": "SSBCrack · Google stock rises as it plans to turn Search into a personal AI agent (Nov 30)",
+      "url": "https://news.ssbcrack.com/google-stock-rises-as-it-plans-to-turn-search-into-a-personal-ai-agent/"
+    },
+    {
+      "label": "Reuters via Yahoo Finance · Oil heads for first monthly loss in five (Nov 30)",
+      "url": "https://finance.yahoo.com/markets/commodities/articles/oil-heads-first-monthly-loss-041909534.html"
     }
   ],
-  "oddsAsOf": "Mon 11/30 pre-market"
+  "oddsAsOf": "Mon 11/30 close"
 }
