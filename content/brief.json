@@ -4,8 +4,8 @@
     "weekEnd": "2026-12-04",
     "range": "November 30 – December 4, 2026",
     "kicker": "This week",
-    "updated": "2026-11-29T23:44:00Z",
-    "dataAsOf": "Fri 11/27 close · Sun 11/29 evening futures"
+    "updated": "2026-11-30T13:58:00Z",
+    "dataAsOf": "Mon 11/30 pre-market"
   },
   "mainEvent": {
     "kicker": "The main event",
@@ -36,8 +36,8 @@
       "amc": [
         "RBRK"
       ],
-      "note": "Fed in its pre-meeting quiet period · Spain: PP wins Sunday's election, PP + Vox above the 176-seat majority (provisional) · China's official PMIs out Sunday night (mfg est 49.4)",
-      "premarket": "Sun 6:26p: S&P 500 futures **+0.3%** (7,328.75), Nasdaq 100 futures **+0.4%**, Dow futures +0.1% · WTI $83.33, +0.3% · gold ≈ $3,727 · bitcoin ≈ $59.7K, +0.6% · OPEC+ deferred its 2027 quota decision to June"
+      "note": "Fed in its pre-meeting quiet period · Spain: PP wins Sunday's election, PP + Vox above the 176-seat majority (provisional) · China's official manufacturing PMI 49.4 (prior 49.3), below 50 for a second month",
+      "premarket": "8:37a: S&P 500 futures **+0.2%** (7,325.50), Nasdaq 100 futures **+0.5%**, Dow futures flat, off early highs (S&P +0.4%, NDX +1.0% at 6:38a) · 10Y 4.94% · WTI $84.29, +1.5% · Kospi **+6.2%** on stabilization-fund hopes, Nikkei +2.3% back above 60,000, Shanghai +1.9% · Nvidia −1%, Tesla +1.6% early pre-market · Chagee Q3 revenue +25.1%, new CEO"
     },
     {
       "date": "2026-12-01",
@@ -259,7 +259,7 @@
     },
     {
       "title": "SpaceX and Tesla are reported to be nearing an all-stock merger, days before Tesla's annual meeting.",
-      "body": "The Wall Street Journal reported over the weekend that the two Musk companies are closing in on an all-stock merger that would be the largest corporate deal ever, with a deal possible near the end of 2026 or early 2027; each is valued at more than $1.6 trillion and talks could still change or fall apart (CNBC via KhanList, JBizNews). Both companies formed special committees of independent directors, and a Tesla vote would need support from half of all outstanding shares, which Musk has called \"quite a high hurdle\" (Bloomberg via Not a Tesla App). Tesla's annual meeting is **Thu 12/3 at 4:00p** at Giga Texas; the ballot re-elects Musk, Robyn Denholm and JB Straubel, holds a say-on-pay vote and ratifies the auditor, with no merger proposal (Not a Tesla App). Polymarket gives about **16.5%** to an official announcement by Dec 31 and 47% by Jan 31.",
+      "body": "The Wall Street Journal reported over the weekend that the two Musk companies are closing in on an all-stock merger that would be the largest corporate deal ever, with a deal possible near the end of 2026 or early 2027; each is valued at more than $1.6 trillion and talks could still change or fall apart (CNBC via KhanList, JBizNews). Both companies formed special committees of independent directors, and a Tesla vote would need support from half of all outstanding shares, which Musk has called \"quite a high hurdle\" (Bloomberg via Not a Tesla App). Tesla's annual meeting is **Thu 12/3 at 4:00p** at Giga Texas; the ballot re-elects Musk, Robyn Denholm and JB Straubel, holds a say-on-pay vote and ratifies the auditor, with no merger proposal (Not a Tesla App). Tesla rose 1.6% and SpaceX fell 1% in early pre-market trading Monday (Forbes). Polymarket gives about **16.5%** to an official announcement by Dec 31 and 47% by Jan 31.",
       "odds": [
         {
           "source": "polymarket",
@@ -316,6 +316,16 @@
     }
   ],
   "earningsOdds": {
+    "RBRK": [
+      {
+        "source": "polymarket",
+        "kind": "beat",
+        "label": "Beats non-GAAP EPS est. $0.08",
+        "prob": 98.8,
+        "slug": "rbrk-quarterly-earnings-nongaap-eps-11-30-2026-0pt08",
+        "url": "https://polymarket.com/event/rbrk-quarterly-earnings-nongaap-eps-11-30-2026-0pt08"
+      }
+    ],
     "MRVL": [
       {
         "source": "polymarket",
@@ -523,7 +533,31 @@
     {
       "label": "Political.org · Oil posts first weekly gain of November (Nov 27)",
       "url": "https://political.org/2026/11/27/oil-posts-first-weekly-gain-of-november-as-attacks-on-tankers-and-saudi-facilities-revive-supply-fears/"
+    },
+    {
+      "label": "JBizNews · Dow futures +113, Nasdaq-100 futures +0.95% on Cyber Monday (6:38a futures, Asia closes)",
+      "url": "https://jbiznews.com/dow-futures-point-to-a-113-point-gain-nasdaq-100-futures-up-0-95-as-wall-street-opens-cyber-monday-after-last-weeks-rally/"
+    },
+    {
+      "label": "Forbes · Stock futures rise as AI shares extend recovery, Nvidia dips (Nov 30 pre-market movers)",
+      "url": "https://www.forbes.com/sites/siladityaray/2026/11/30/stock-futures-rise-as-ai-shares-extend-recovery-but-nvidia-dips-ahead-of-ceo-congressional-testimony/"
+    },
+    {
+      "label": "Korea Times · Seoul stocks surge more than 6% on stabilization fund hopes (Nov 30)",
+      "url": "https://www.koreatimes.co.kr/economy/others/20261130/seoul-stocks-surge-more-than-6-on-foreign-buying-stabilization-fund-hopes"
+    },
+    {
+      "label": "Finexus · Asia markets: Kospi jumps, Nikkei reclaims 60,000 (Nov 30)",
+      "url": "https://api.finexus.net/api/news/earnings/130496/html"
+    },
+    {
+      "label": "Xinhua · China's manufacturing PMI edges up to 49.4 in November",
+      "url": "https://english.news.cn/20261130/1e10788f7b2c41d5b7074293f7ad66a1/c.html"
+    },
+    {
+      "label": "Chagee · Third quarter 2026 unaudited financial results (via StockTitan)",
+      "url": "https://www.stocktitan.net/news/CHA/chagee-announces-third-quarter-2026-unaudited-financial-bacy0hfr49du.html"
     }
   ],
-  "oddsAsOf": "Sun 11/29 evening"
+  "oddsAsOf": "Mon 11/30 pre-market"
 }
