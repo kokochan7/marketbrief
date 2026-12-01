@@ -4,8 +4,8 @@
     "weekEnd": "2026-12-04",
     "range": "November 30 – December 4, 2026",
     "kicker": "This week",
-    "updated": "2026-11-30T22:47:00Z",
-    "dataAsOf": "Mon 11/30 close"
+    "updated": "2026-12-01T14:05:00Z",
+    "dataAsOf": "Tue 12/1 pre-market"
   },
   "mainEvent": {
     "kicker": "The main event",
@@ -53,12 +53,12 @@
         {
           "time": "10:00a",
           "level": "high",
-          "text": "ISM manufacturing (Nov) est **55.0–55.2**, prior 55.5 · prices paid est 71.1, prior 75.2"
+          "text": "ISM manufacturing (Nov) est **54.9–55.2**, prior 55.5 · prices paid est 71.1, prior 75.2"
         },
         {
           "time": "10:00a",
           "level": "medium",
-          "text": "JOLTS job openings (Oct) est 7.49–7.5M, prior 7.52M · construction spending (Oct) est +0.8%, prior −1.9%"
+          "text": "JOLTS job openings (Oct) est 7.33–7.5M, prior 7.52M · construction spending (Oct) est +0.8%, prior −1.9%"
         }
       ],
       "bmo": [
@@ -75,7 +75,8 @@
         "TCOM",
         "BOX"
       ],
-      "note": "Huang sits for a closed-door interview with three House committees · auto sales (Nov) through the day"
+      "note": "Huang sits for a closed-door interview with three House committees · auto sales (Nov) through the day",
+      "premarket": "8:37a: S&P 500 futures **+0.4%** (7,379.50), Nasdaq 100 futures **+0.4%**, Dow futures +0.1%, off 7:20a highs (S&P +0.6%, NDX +0.9%) · 10Y **5.01%**, up about 8bp and back above 5% · WTI $84.89, **+3%** as Houthi attacks on Saudi energy sites and Hormuz shipping add risk · Kospi +1.2% (record Nov exports), Nikkei +0.5%, Hang Seng −0.7%, Shanghai −0.6% · Nvidia **+4.2%** at 7:20a ahead of Huang's House interviews, Cerebras +19.5% on an Nvidia deal, Amazon −1% on a $13B convertible offering · Copart Q1 EPS $0.35 vs $0.41 a year ago, revenue +4.8% · NIO Q3 revenue +55.8% with an adjusted profit, but guides Q4 deliveries down 17–19%"
     },
     {
       "date": "2026-12-02",
@@ -219,7 +220,7 @@
   "stories": [
     {
       "title": "Friday's jobs report is the last big data point before a Fed hike that markets see as nearly certain.",
-      "body": "November payrolls are expected to rise about **90,000** after October's 165,000, with unemployment at **4.1%** and wages up 0.3% on the month (Newsquawk, FXEmpire); Barclays sees 100,000. The three-month average is 137,000 and the six-month average 83,000 (Newsquawk). Monday's regional data was mixed: the Chicago PMI rose 2.1 points to **57.4**, above forecasts, with backlogs at their highest since May 2022, while new orders fell 10.5 points (MNI via Breitbart); the Dallas Fed manufacturing index slipped to 6.8 from 13.4 (investingLive). Next: ISM manufacturing (est 55.0–55.2) and JOLTS openings (est 7.5M) Tuesday, ADP (est 80,000) Wednesday, and ISM services (est 54.6) and claims Thursday. Inflation is the Fed's worry: October core PCE ran at 3.3%, and the Fed held at 3.75%–4% in October with two officials dissenting in favor of a hike (JoltJournal). A 25bp hike on Dec 9 is priced at **94%** on Kalshi and 93.5% on Polymarket; Kalshi puts a payrolls print above 90,000 at about 50%. The Fed's quiet period means no policy speeches before the meeting.",
+      "body": "November payrolls are expected to rise about **90,000** after October's 165,000, with unemployment at **4.1%** and wages up 0.3% on the month (Newsquawk, FXEmpire); Barclays sees 100,000. The three-month average is 137,000 and the six-month average 83,000 (Newsquawk). Monday's regional data was mixed: the Chicago PMI rose 2.1 points to **57.4**, above forecasts, with backlogs at their highest since May 2022, while new orders fell 10.5 points (MNI via Breitbart); the Dallas Fed manufacturing index slipped to 6.8 from 13.4 (investingLive). Next: ISM manufacturing (est 55.0–55.2) and JOLTS openings (est 7.5M) Tuesday, ADP (est 80,000) Wednesday, and ISM services (est 54.6) and claims Thursday. Inflation is the Fed's worry: October core PCE ran at 3.3%, and the Fed held at 3.75%–4% in October with two officials dissenting in favor of a hike (JoltJournal). A 25bp hike on Dec 9 is priced at **94%** on Kalshi and 93.5% on Polymarket; Kalshi puts a payrolls print above 90,000 at about 50%. The Fed's quiet period means no policy speeches before the meeting. Tuesday morning the 10-year yield rose about 8bp to back above **5%** (site feed at 8:32a, TokenPost, Global Eye 24); the 2-year was 4.76% overnight (AP).",
       "odds": [
         {
           "source": "kalshi",
@@ -243,7 +244,7 @@
     },
     {
       "title": "Jensen Huang faces Congress this week, starting with closed-door House interviews and ending with a public Senate hearing Thursday.",
-      "body": "Huang, who resigned as Nvidia's CEO on Nov 12 and was reinstated Nov 23, sits for a closed-door interview with the House Intelligence, Foreign Affairs and China select committees on Tuesday; Nvidia general counsel Tim Teter follows Wednesday (GameBeacon, The National). On **Thursday at 10:00a** he testifies publicly before the Senate Banking Committee at a hearing titled \"Protecting America's AI Advantage: Oversight of U.S. Export Controls,\" his first public testimony to Congress (GameBeacon). Ahead of the hearings Nvidia expanded its export-control compliance on Monday, naming a chief compliance officer and requiring non-US cloud providers to use a chip-location tool (StockTitan, Vista Partners). On Sunday the White House's Kevin Hassett defended the reinstatement on CNN, while Sen. Pete Ricketts said Huang \"should have been fired\" (The National). Nvidia rose 1.4% to $152.55 Monday, still about 25% below its Oct 30 close, as Morgan Stanley swapped it for Broadcom as its top chip pick (Company Chronicle, Vista Partners). Its delayed 10-Q is due **Dec 4** (FourWeekMBA). Polymarket gives about 5% to Huang being out again by Dec 31 and 36% to Nvidia ending 2026 above $4T with him as CEO.",
+      "body": "Huang, who resigned as Nvidia's CEO on Nov 12 and was reinstated Nov 23, sits for a closed-door interview with the House Intelligence, Foreign Affairs and China select committees on Tuesday; Nvidia general counsel Tim Teter follows Wednesday (GameBeacon, The National). On **Thursday at 10:00a** he testifies publicly before the Senate Banking Committee at a hearing titled \"Protecting America's AI Advantage: Oversight of U.S. Export Controls,\" his first public testimony to Congress (GameBeacon). Ahead of the hearings Nvidia expanded its export-control compliance on Monday, naming a chief compliance officer and requiring non-US cloud providers to use a chip-location tool (StockTitan, Vista Partners). On Sunday the White House's Kevin Hassett defended the reinstatement on CNN, while Sen. Pete Ricketts said Huang \"should have been fired\" (The National). Nvidia rose 1.4% to $152.55 Monday, still about 25% below its Oct 30 close, as Morgan Stanley swapped it for Broadcom as its top chip pick (Company Chronicle, Vista Partners). Its delayed 10-Q is due **Dec 4** (FourWeekMBA). Tuesday before the open Nvidia was up **4.2%** at 7:20a and Cerebras 19.5% after a multi-year collaboration with Nvidia (Reuters). Polymarket gives about 5% to Huang being out again by Dec 31 and 36% to Nvidia ending 2026 above $4T with him as CEO.",
       "odds": [
         {
           "source": "polymarket",
@@ -282,13 +283,13 @@
       ]
     },
     {
-      "title": "Marvell, Salesforce and Snowflake lead a heavy week of software and chip earnings.",
-      "body": "Marvell reports Tuesday after the close with revenue expected around $3.15B (FXEmpire); it rose about 7% Monday (Vista Partners), and Polymarket's odds that it beats its $1.11 non-GAAP EPS estimate rose to about **59%**, from 45% Sunday. Credo, MongoDB, Okta, NetApp and GitLab report the same evening, with MongoDB and Okta seen as likely beats (about 96%). Salesforce reports Wednesday after the close (beat odds **91.5%** on a $3.47 estimate) alongside Snowflake, after software names including Salesforce fell Monday on Amodei's comments; DocuSign, Veeva, Samsara, UiPath and SentinelOne follow Thursday. Monday evening Rubrik kicked off the week with revenue of $461.5M, up 32%, non-GAAP EPS of $0.27 and a raised full-year outlook, but the stock fell about 8% after hours (company release, StockTitan at 4:18p).",
+      "title": "Marvell, Salesforce and Snowflake lead a heavy week of software and chip earnings; Copart's profit falls and NIO posts an adjusted profit.",
+      "body": "Marvell reports Tuesday after the close with revenue expected around $3.15B (FXEmpire); it rose about 7% Monday (Vista Partners), and Polymarket's odds that it beats its $1.11 non-GAAP EPS estimate was about **57.5%** Tuesday morning, from 45% Sunday. Credo, MongoDB, Okta, NetApp and GitLab report the same evening, with MongoDB and Okta seen as likely beats (about 96%), GitLab at 98.5% and Box at 86.5%. Salesforce reports Wednesday after the close (beat odds **91.5%** on a $3.47 estimate) alongside Snowflake and Five Below (96.5%), after software names including Salesforce fell Monday on Amodei's comments; DocuSign, Veeva, Samsara, UiPath and SentinelOne follow Thursday. Monday evening Rubrik kicked off the week with revenue of $461.5M, up 32%, non-GAAP EPS of $0.27 and a raised full-year outlook, but the stock fell about 8% after hours (company release, StockTitan at 4:18p). Tuesday morning Copart's fiscal Q1 revenue rose 4.8% to $1.21B, including $32M from newly acquired ACV Auctions, but EPS fell to $0.35 from $0.41 ($0.37 adjusted) on $17.3M of deal costs; it bought back $720M of stock (8-K via AnalystLens, Trend & Ticker). NIO's Q3 revenue rose **55.8%** to RMB34.0B with an adjusted net profit of RMB838M and a GAAP net loss of only RMB33M, but it guided Q4 deliveries to 101,000–104,000, down 17–19% from a year earlier (company release).",
       "odds": [
         {
           "source": "polymarket",
           "label": "Marvell beats non-GAAP EPS est. $1.11",
-          "prob": 59,
+          "prob": 57.5,
           "slug": "mrvl-quarterly-earnings-nongaap-eps-12-01-2026-1pt11",
           "url": "https://polymarket.com/event/mrvl-quarterly-earnings-nongaap-eps-12-01-2026-1pt11"
         },
@@ -321,7 +322,7 @@
         "source": "polymarket",
         "kind": "beat",
         "label": "Beats non-GAAP EPS est. $1.11",
-        "prob": 59,
+        "prob": 57.5,
         "slug": "mrvl-quarterly-earnings-nongaap-eps-12-01-2026-1pt11",
         "url": "https://polymarket.com/event/mrvl-quarterly-earnings-nongaap-eps-12-01-2026-1pt11"
       }
@@ -346,6 +347,26 @@
         "url": "https://polymarket.com/event/mdb-quarterly-earnings-nongaap-eps-12-01-2026-1pt63"
       }
     ],
+    "GTLB": [
+      {
+        "source": "polymarket",
+        "kind": "beat",
+        "label": "Beats non-GAAP EPS est. $0.20",
+        "prob": 98.5,
+        "slug": "gtlb-quarterly-earnings-nongaap-eps-12-01-2026-0pt20",
+        "url": "https://polymarket.com/event/gtlb-quarterly-earnings-nongaap-eps-12-01-2026-0pt20"
+      }
+    ],
+    "BOX": [
+      {
+        "source": "polymarket",
+        "kind": "beat",
+        "label": "Beats non-GAAP EPS est. $0.39",
+        "prob": 86.5,
+        "slug": "box-quarterly-earnings-nongaap-eps-12-01-2026-0pt39",
+        "url": "https://polymarket.com/event/box-quarterly-earnings-nongaap-eps-12-01-2026-0pt39"
+      }
+    ],
     "CRM": [
       {
         "source": "polymarket",
@@ -354,6 +375,16 @@
         "prob": 91.5,
         "slug": "crm-quarterly-earnings-nongaap-eps-12-02-2026-3pt47",
         "url": "https://polymarket.com/event/crm-quarterly-earnings-nongaap-eps-12-02-2026-3pt47"
+      }
+    ],
+    "FIVE": [
+      {
+        "source": "polymarket",
+        "kind": "beat",
+        "label": "Beats non-GAAP EPS est. $1.20",
+        "prob": 96.5,
+        "slug": "five-quarterly-earnings-nongaap-eps-12-02-2026-1pt20",
+        "url": "https://polymarket.com/event/five-quarterly-earnings-nongaap-eps-12-02-2026-1pt20"
       }
     ],
     "DOCU": [
@@ -591,7 +622,43 @@
     {
       "label": "Reuters via Yahoo Finance · Oil heads for first monthly loss in five (Nov 30)",
       "url": "https://finance.yahoo.com/markets/commodities/articles/oil-heads-first-monthly-loss-041909534.html"
+    },
+    {
+      "label": "NIO · Unaudited third quarter 2026 financial results (6-K exhibit, SEC)",
+      "url": "https://www.sec.gov/Archives/edgar/data/0001736541/000110465926133029/tm2630826d1_ex99-1.htm"
+    },
+    {
+      "label": "AnalystLens · Copart 8-K: Q1 fiscal 2027 results (Dec 1)",
+      "url": "https://www.analystlens.com/stocks/cprt/8k/2026-12-01"
+    },
+    {
+      "label": "Trend & Ticker · Copart Q1 net income falls 19% (Dec 1)",
+      "url": "https://trendandticker.com/news/markets/autos/2026-12-01/copart-cprt-q1-net-income-falls-19-percent-acv-buyback"
+    },
+    {
+      "label": "Reuters via WHTC · Wall St futures gain as AI stocks extend recovery (Dec 1, 7:20a futures, movers)",
+      "url": "https://whtc.com/2026/12/01/wall-st-futures-gain-as-ai-stocks-extend-recovery/"
+    },
+    {
+      "label": "Yahoo Finance · Stock market today live, Dec 1 (futures, oil, Houthi attacks, calendar)",
+      "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-1-dow-sp-500-nasdaq-nvidia-091513322.html"
+    },
+    {
+      "label": "PreMarket Daily · Senate hearing puts Huang under the spotlight as oil surges (Dec 1)",
+      "url": "https://premarketdaily.com/2026/12/01/senate-hearing-puts-huang-under-the-spotlight-as-oil-surges/"
+    },
+    {
+      "label": "AP via KSAT · Asian shares are mixed after technology stocks led gains (Dec 1)",
+      "url": "https://www.ksat.com/business/2026/12/01/asian-shares-are-mixed-after-technology-stocks-led-gains-on-wall-street/"
+    },
+    {
+      "label": "TokenPost · U.S. 10-year Treasury yield returns above 5% (Dec 1)",
+      "url": "https://www.tokenpost.com/news/investing/66059"
+    },
+    {
+      "label": "Global Eye 24 · US 10-year Treasury yield back above 5% (Dec 1)",
+      "url": "https://globaleye24.com/news/us-10-year-treasury-yield-back-above-5-pct-4012"
     }
   ],
-  "oddsAsOf": "Mon 11/30 close"
+  "oddsAsOf": "Tue 12/1 pre-market"
 }
