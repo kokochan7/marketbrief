@@ -4,13 +4,13 @@
     "weekEnd": "2026-12-04",
     "range": "November 30 – December 4, 2026",
     "kicker": "This week",
-    "updated": "2026-12-02T14:20:00Z",
-    "dataAsOf": "Wed 12/2 pre-market"
+    "updated": "2026-12-02T22:47:00Z",
+    "dataAsOf": "Wed 12/2 close"
   },
   "mainEvent": {
     "kicker": "The main event",
     "title": "Fri 12/4 · The November jobs report is the last big test before an expected Fed hike on Dec 9",
-    "body": "Economists expect November payrolls to rise about **90,000** after October's 165,000, with unemployment steady at **4.1%** and average hourly earnings up 0.3% on the month and 3.0% on the year (Newsquawk, FXEmpire, The Company Chronicle); FactSet's consensus is 85,000 (CNBC via KhanList). Kalshi traders put the odds of a print above 90,000 at about a coin flip. Tuesday's data ran hot: October job openings jumped to **7.74M**, the most since May 2024, and ISM manufacturing held at 55.4 with its employment gauge at the highest since August 2022, pushing the 10-year yield back above **5%**. It is the last payrolls report before the Fed's Dec 8–9 meeting, where a 25bp hike is almost fully priced: Kalshi **94%** on Tuesday evening. The Fed is in its pre-meeting quiet period, so the data does the talking: ADP private payrolls rose **76,000** in November Wednesday, about as expected, with October revised down to 67,000; ISM services and jobless claims come Thursday. Also Thursday: Jensen Huang testifies publicly before the Senate Banking Committee at 10:00a, and Tesla holds its annual meeting at 4:00p. Earnings continue with Salesforce and Snowflake (Wed), and Dollar General, Kroger and Ulta (Thu)."
+    "body": "Economists expect November payrolls to rise about **90,000** after October's 165,000, with unemployment steady at **4.1%** and average hourly earnings up 0.3% on the month and 3.0% on the year (Newsquawk, FXEmpire, The Company Chronicle); FactSet's consensus is 85,000 (CNBC via KhanList). Kalshi traders put the odds of a print above 90,000 at about a coin flip. Tuesday's data ran hot: October job openings jumped to **7.74M**, the most since May 2024, and ISM manufacturing held at 55.4 with its employment gauge at the highest since August 2022, pushing the 10-year yield back above **5%**. It is the last payrolls report before the Fed's Dec 8–9 meeting, where a 25bp hike is almost fully priced: Kalshi **95%** on Wednesday evening. The Fed is in its pre-meeting quiet period, so the data does the talking: ADP private payrolls rose **76,000** in November Wednesday, about as expected, with October revised down to 67,000; ISM services and jobless claims come Thursday. Also Thursday: Jensen Huang testifies publicly before the Senate Banking Committee at 10:00a, and Tesla holds its annual meeting at 4:00p. Earnings continue Thursday with Dollar General and Kroger before the open and Ulta, DocuSign and Samsara after the close, after Salesforce fell about 10% late Wednesday on a soft outlook."
   },
   "days": [
     {
@@ -106,7 +106,7 @@
         "NTSK"
       ],
       "note": "Nvidia general counsel Tim Teter interviewed by House committees (closed-door) · Brazil Q3 GDP",
-      "premarket": "8:37a: S&P 500 futures **+0.2%** (7,433.25), Nasdaq 100 futures **−0.3%**, Dow futures +0.6%, Nasdaq up from its 5a low (−1.0%) · 10Y **5.06%**, little changed · WTI $87.12, **+0.8%** · Kospi +1.2%, Nikkei +0.5%, Shanghai +0.4%, Hang Seng −0.6%; DAX +0.7%, FTSE +0.6% at 7:29a · **Warren Buffett died Tuesday at 96** · chips slip after earnings: Marvell about **−7%** on Lumentum deal worries, Credo −10%, MongoDB −12%, Okta −5 to −7%, Nvidia about −2% · Macy's beat and raised its outlook again, Signet adjusted EPS $1.32 vs $0.88 est, Cracker Barrel raised its outlook, BMO +2.4% on a dividend hike"
+      "result": "S&P 500 **−0.04%** (7,401.26), Nasdaq **−0.45%** (24,689.01), Dow **+0.63%** (51,257.32), Russell 2000 +0.55% (2,781.24) · rotation out of chips into defensives: health care (XLV) **+1.7%**, utilities +1.4%, staples +1.3%; tech (XLK) −0.9%, Philadelphia semiconductor index **−2.6%** · ADP private payrolls 76K vs est 75–80K · 10Y **5.08%**, +2–3bp · Jan WTI settled **$86.99, +0.7%**, Feb Brent $95.33, +0.6%, after two more tankers hit mines in Hormuz · VIX **18.38**, −4.6% (Cboe) · gold about **+1.6%** to $3,686 · bitcoin about $59.1K · MongoDB **−19.4%** to $270.88, Macy's about −15%, Ford −6.9% after a 704K-vehicle recall, NetApp −6.8%, Astera Labs −8.3%, Nvidia −3.2% to $151.72, Credo −3.4%; Marvell ended about flat (+0.2%) after a ~7% pre-market drop · Amgen +3.4%, Summit Therapeutics +17.9%, Moderna +5.9%, Humana +5.3%; Berkshire B +0.4% to $575.96 the day after Buffett's death · after hours: Salesforce adj. EPS $4.14 vs $3.45 est, revenue $11.63B vs $11.46B, but Q4 guide below est, shares about **−10%**; Snowflake product revenue +45% to $1.68B, about **+9%**; Five Below comps +15.9%, EPS $1.55, raised outlook; American Eagle revenue $1.43B vs $1.45B est; Netskope about +11%"
     },
     {
       "date": "2026-12-03",
@@ -184,34 +184,34 @@
     }
   ],
   "mood": {
-    "asOf": "Tue 12/1 close",
+    "asOf": "Wed 12/2 close",
     "fearGreed": {
-      "score": 34.97,
+      "score": 32.43,
       "label": "Fear",
-      "asOf": "Tue 12/1 5:26p",
-      "weekAgo": 10.96,
-      "monthAgo": 26.32,
-      "yearAgo": 22.09
+      "asOf": "Wed 12/2 5:23p",
+      "weekAgo": 20.91,
+      "monthAgo": 19.39,
+      "yearAgo": 23.26
     },
     "regime": {
-      "label": "Rebound",
-      "tone": "green",
-      "text": "The S&P 500 rose for a third straight day as chips and AI infrastructure led again: the Nasdaq gained 1.31% and tech (XLK) 2.3%, while health care and staples fell. Stocks shrugged off a 10-year yield back above 5% after hot job-openings data and a near-5% jump in oil on Hormuz tanker attacks. The VIX fell 12% to 19.26, and CNN's Fear & Greed rose to 35, from 11 a week ago.",
-      "url": "https://vistapglobal.com/wall-street-opens-december-higher-as-ai-rebound-lifts-the-nasdaq-1-3-and-the-10-year-yield-tops-5-amd-ant-be-cbrs-eprx-hood-modd-nvda-pltr-ser-spcx-tsla/"
+      "label": "Rotation",
+      "tone": "orange",
+      "text": "Investors rotated out of chips and into defensives: the Dow rose 0.63% for its longest winning streak since May 2025 and the Russell 2000 gained 0.55%, while the Nasdaq slipped 0.45% and the semiconductor index fell 2.6% as Nvidia drew more scrutiny in Washington and MongoDB sank 19%. Health care, utilities and staples led. The S&P 500 was flat, the VIX eased to 18.38 and CNN's Fear & Greed dipped to 32 from 35, still well above 21 a week ago.",
+      "url": "https://thecompanychronicle.com/story/stocks-close-dow-up-0-6-percent-nasdaq-down-0-4-chips-sink-2-6-10-year-5-08-december-2-2026"
     },
     "vix": {
-      "value": "19.26",
+      "value": "18.38",
       "label": "Easing",
       "tone": "orange",
-      "text": "Tue 12/1 close, −2.70 (−12.3%) (Cboe) · 21.96 on Mon 11/30 · peaked at 35.89 on Fri 11/20 · 19.42 at the Oct 30 close (The Company Chronicle)"
+      "text": "Wed 12/2 close, −0.88 (−4.57%) (Cboe) · 19.26 on Tue 12/1 · peaked at 35.89 on Fri 11/20 · below the Oct 30 close of 19.42 (The Company Chronicle)"
     },
     "breadth": {
-      "value": "Mixed",
-      "text": "Tue 12/1: 6 of 11 sector funds rose, led by tech (XLK) +2.3%, industrials +1.8%, communication services +1.5% and energy +1.4%; health care −1.4% and staples −0.8% lagged (sector ETFs)"
+      "value": "Defensive",
+      "text": "Wed 12/2: 7 of 11 sector funds rose, led by health care (XLV) +1.7%, utilities +1.4% and staples +1.3%; tech (XLK) −0.9%, communication services −0.3% and materials −0.3% lagged (sector ETFs)"
     },
     "havens": {
-      "value": "Dollar",
-      "text": "Tue 12/1: dollar index ≈ 104.7, +0.3%, near a 19-month high (site feed, Vista Partners) · gold fell about 0.9% to roughly $3,632 (Vista Partners, Yahoo Finance) · Treasuries sold off: 10Y about **5.05%**, +13bp; 2Y about 4.85% (site feed, Vista Partners) · bitcoin about +2% to roughly $60K (Vista Partners, Yahoo Finance)"
+      "value": "Gold",
+      "text": "Wed 12/2: gold rose about 1.6% to roughly $3,686 (Vista Partners, The Company Chronicle) · dollar index ≈ 104.8, +0.1%, near a 21-month high (site feed, Vista Partners) · Treasuries slipped again: 10Y about **5.08%**, +2–3bp; 2Y about 4.86% (site feed, The Company Chronicle) · bitcoin about $59.1K (Vista Partners, site feed)"
     },
     "fedwatch": {
       "text": "25bp hike in Dec ≈95% · 50bp ≈5% (CME FedWatch via Yahoo Finance)",
@@ -220,13 +220,13 @@
   },
   "stories": [
     {
-      "title": "Private payrolls rise 76,000 as expected and October is revised lower, two days before the jobs report and a week before a likely Fed hike.",
-      "body": "October job openings rose to **7.74M** from 7.53M, above estimates of 7.33–7.5M and the most since May 2024; quits fell to 3.30M and layoffs to 1.57M (BLS via Fat Tail, uCapital). ISM manufacturing slipped to **55.4** from 55.5, a touch above forecasts, as prices paid cooled to 70.2 from 75.2 while new orders rose to 56.9 and employment to 54.2, the highest since August 2022 (Fat Tail, Tilt). Construction spending rose 1.7%, more than double the forecast. The 10-year Treasury yield climbed about 13bp to **5.05%**, back above 5% for the first time in nearly two weeks, with the 2-year near 4.85% (site feed, Vista Partners, Unusual Whales). Friday's November payrolls are expected at about **90,000** after October's 165,000, with unemployment at **4.1%** (Newsquawk, FXEmpire); Kalshi puts a print above 90,000 at about 50%. ADP said Wednesday that private employers added **76,000** jobs in November, close to estimates of 75,000–80,000, while October was revised down to 67,000 from 86,000; education and health services added 40,000 and leisure 18,000, while manufacturing shed 5,000 (ADP via StockTitan, FXEmpire). Next: ISM services (est 54.6) and claims Thursday. October core PCE ran at 3.3%, and the Fed held at 3.75%–4% in October with two officials dissenting for a hike (JoltJournal). A 25bp hike on Dec 9 is priced at **94%** on Kalshi, and some traders now price a chance of a 50bp move (Reuters); the Fed's quiet period means no policy speeches before the meeting.",
+      "title": "Private payrolls rose 76,000 as expected; Friday's jobs report is the last big test before a Fed hike priced at 95%.",
+      "body": "ADP said private employers added **76,000** jobs in November, close to estimates of 75,000–80,000, while October was revised down to 67,000 from 86,000; education and health services added 40,000 and leisure 18,000, while manufacturing shed 5,000 (ADP via StockTitan, FXEmpire). That follows Tuesday's hot data: October job openings rose to **7.74M**, the most since May 2024, and ISM manufacturing's employment gauge hit its highest since August 2022 (BLS via Fat Tail, Tilt). The 10-year Treasury yield edged up to about **5.08%** Wednesday, with the 2-year near 4.86% (The Company Chronicle, Vista Partners, site feed). Friday's November payrolls are expected at about **90,000** after October's 165,000, with unemployment at **4.1%** (Newsquawk, FXEmpire); Kalshi puts a print above 90,000 at about 50%. ISM services (est 54.6) and jobless claims come Thursday. October core PCE ran at 3.3%, and the Fed held at 3.75%–4% in October with two officials dissenting for a hike (JoltJournal). A 25bp hike on Dec 9 is priced at **95%** on Kalshi, with about 5% on a larger move; the Fed's quiet period means no policy speeches before the meeting.",
       "odds": [
         {
           "source": "kalshi",
           "label": "Fed hikes 25bp on Dec 9",
-          "prob": 94,
+          "prob": 95,
           "ticker": "KXFEDDECISION-26DEC-H25",
           "url": "https://kalshi.com/markets/kxfeddecision/fed-meeting/kxfeddecision-26dec"
         },
@@ -240,16 +240,28 @@
       ]
     },
     {
-      "title": "Oil jumps almost 5% after three tankers hit mines leaving the Strait of Hormuz and Houthi attacks on Saudi Arabia escalate.",
-      "body": "January WTI settled at **$86.41**, up $4.01 (+4.9%), and February Brent at **$94.79**, up $4.35 (+4.8%), after rising as much as 5.4% intraday (Reuters via The Circuitry, Bloomberg via US News America). Iran's Revolutionary Guards navy said three tankers struck mines while leaving the Strait of Hormuz, and the Saudi-led coalition said it intercepted two cruise missiles aimed at the Riyadh region and six drones over the Eastern Province; the Houthis have stepped up attacks on Saudi energy sites in recent weeks (Reuters). Offsetting that, Gulf crude exports had recovered to about 12.5M barrels a day by late last week (ANZ via Reuters), and both benchmarks still fell about 19–21% in November. Energy stocks (XLE) rose 1.4%. US gasoline dipped below $3.50 a gallon for the first time since March (US News America). Wednesday morning WTI added about **0.8%** to $87.12 at 8:37a after topping $87.8 earlier, and Brent firmed toward $95.50 (site feed, JBizNews, PreMarket Daily); Chevron and Exxon rose more than 1% before the bell (Reuters)."
+      "title": "Salesforce falls about 10% after hours on a soft outlook despite a big beat; Snowflake jumps, and MongoDB and Macy's sank in the session.",
+      "body": "Salesforce earned an adjusted **$4.14** a share vs $3.45 expected, on revenue of $11.63B (+13%) vs $11.46B, and raised its full-year EPS guide to $17.31–$17.33; but it guided fiscal Q4 to revenue of $12.14B–$12.29B and EPS of $3.39–$3.41, below estimates of $12.34B and $3.56, with current RPO growth slowing to about 9% vs 11% expected. Shares fell about **10%** after hours, to $172.94 at 4:16p, after a 27% drop this year (StockAnalysis, Vista Partners, Unusual Whales). Snowflake rose about **9%** after hours as product revenue jumped 45% to $1.68B and it raised its full-year product revenue guide to $6.23B, though Q4 product growth is guided to slow to 40–41% (GuruFocus, Unusual Whales). Five Below's comparable sales rose **15.9%**, nearly double its guide, with EPS of $1.55 vs Polymarket's $1.20 line, and it raised its full-year EPS outlook to $10.57–$10.81 (Trend & Ticker). American Eagle's revenue of $1.43B missed estimates of about $1.45B, with Aerie comps up 18% and the namesake brand down 1% (GuruFocus). Netskope rose about 11% after hours (Unusual Whales). In the session, MongoDB fell **19.4%** to $270.88 despite beating and raising, and Macy's lost about **15%** as its namesake-store sales were flat even after it raised its outlook (Unusual Whales, StockTitan, Vista Partners). Marvell recovered from a 7% pre-market drop to close about flat (+0.2%), while NetApp fell 6.8% and Credo 3.4% (StockTitan). Next: Dollar General (beat odds **94.5%**) and Kroger (61.5%) Thursday morning; Ulta, DocuSign (96.5%), Veeva and Samsara (97%) Thursday evening.",
+      "odds": [
+        {
+          "source": "polymarket",
+          "label": "Dollar General beats GAAP EPS est. $1.46",
+          "prob": 94.5,
+          "slug": "dg-quarterly-earnings-gaap-eps-12-03-2026-1pt46",
+          "url": "https://polymarket.com/event/dg-quarterly-earnings-gaap-eps-12-03-2026-1pt46"
+        },
+        {
+          "source": "polymarket",
+          "label": "DocuSign beats non-GAAP EPS est. $1.20",
+          "prob": 96.5,
+          "slug": "docu-quarterly-earnings-nongaap-eps-12-03-2026-1pt20",
+          "url": "https://polymarket.com/event/docu-quarterly-earnings-nongaap-eps-12-03-2026-1pt20"
+        }
+      ]
     },
     {
-      "title": "Warren Buffett, who built Berkshire Hathaway over more than five decades, dies at 96.",
-      "body": "Berkshire Hathaway said Buffett \"passed away peacefully\" on Tuesday; his son Howard Buffett, Berkshire's chairman, issued a family statement, and CEO Greg Abel, his successor, said \"history will record Warren as the greatest investor of all time\" (ABC News, Yahoo Finance). Buffett was Berkshire's chairman from 1970 until he stepped down in September (ABC News). Tributes came from Bill Gates, Barack Obama, Tim Cook, Satya Nadella and the heads of Goldman Sachs, Citi and American Express, among others (Yahoo Finance). Berkshire's Class B shares slipped about 0.9% after hours to $569.10 (Trading and Investment News). The news landed as Tuesday's AI rally paused: Nasdaq 100 futures fell as much as 1% overnight before trimming losses, while Dow futures rose about 0.6% (PreMarket Daily, site feed)."
-    },
-    {
-      "title": "Huang's Senate testimony is Thursday; a Nvidia VP reported to have had an affair with him is on leave, as the White House weighs a stake.",
-      "body": "In Tuesday's closed-door interview with House committees, Huang said \"NVIDIA has complied with all applicable export control and national security laws\" and had not sold restricted chips to any customer it believed was diverting them to China; he denied that Alice Huang, a former executive at Singapore's Megaspeed, was a Chinese intelligence asset, and apologized for \"mistakes\" in his personal affairs (IBTimes via Yahoo Finance, Azat TV). Megaspeed is under federal criminal investigation over export controls, with $13.3B of contracts tied to Nvidia hardware, according to Reuters records (Azat TV). Separately, Semafor and the New York Post reported that White House officials say Trump is seriously considering a government equity stake in Nvidia, similar to the 9.9% Intel stake; Trump has not formally approached the company (Yahoo Finance, Azat TV). Nvidia rose about **3%** (Yahoo Finance, Vista Partners). Huang, who resigned as CEO on Nov 12 and was reinstated in late November, testifies publicly before the Senate Banking Committee **Thursday at 10:00a**, his first public testimony to Congress; general counsel Tim Teter is interviewed by House committees Wednesday. Bloomberg reported Tuesday evening that Kimberly Powell, Nvidia's vice president of health care, who is said to have had an affair with Huang, is on leave (Bloomberg via Bloomberg Law, Korea JoongAng Daily). Nvidia fell about 1.7–2.2% before the bell Wednesday after three days of gains (Reuters via Yahoo Finance, Trading and Investment News). Nvidia's delayed 10-Q is due **Dec 4** (FourWeekMBA). Polymarket gives about 5% to Huang being out again by Dec 31 and 36% to Nvidia ending 2026 above $4T with him as CEO.",
+      "title": "Nvidia isn't a target of the chip-smuggling probe, the attorney general says, as its top lawyer faces Congress a day before Huang's Senate testimony.",
+      "body": "Attorney General Todd Blanche said Wednesday that Nvidia is not a target of the Justice Department's investigations into illegal chip sales: \"They're not a target of an investigation, and they haven't been,\" adding that the company is cooperating with subpoenas for records (Washington Examiner, Dispatch Times). General counsel Tim Teter was interviewed by House committees Wednesday about export-control compliance; the committee said Huang had testified that Teter handled compliance and customer due diligence (Reuters via Al Jazeera). After Huang's roughly 12-hour closed-door session on Tuesday, House Foreign Affairs Chairman Brian Mast said he was \"certainly not satisfied\" with his answers; Huang said Megaspeed, the Singapore firm under criminal investigation over export controls, \"did not divert chips to China, to the best of my knowledge\" (Washington Examiner, Al Jazeera). Separately, Semafor and the New York Post reported that the White House is weighing a government equity stake in Nvidia, similar to its 9.9% Intel stake (Yahoo Finance, Azat TV), and Bloomberg reported that Kimberly Powell, Nvidia's VP of health care, who is said to have had an affair with Huang, is on leave. Nvidia fell **3.2%** to $151.72 Wednesday and the semiconductor index 2.6% (The Company Chronicle, StockTitan). Huang testifies publicly before the Senate Banking Committee **Thursday at 10:00a**, his first public testimony to Congress, and Nvidia's delayed 10-Q is due **Dec 4** (FourWeekMBA). Polymarket gives about 5% to Huang being out again by Dec 31 and 36% to Nvidia ending 2026 above $4T with him as CEO.",
       "odds": [
         {
           "source": "polymarket",
@@ -268,28 +280,12 @@
       ]
     },
     {
-      "title": "Marvell, MongoDB and Credo sink before the bell despite beats; Macy's, Signet and Cracker Barrel raise outlooks, and Salesforce reports tonight.",
-      "body": "Marvell's fiscal Q3 revenue rose 52% to a record **$3.16B**, in line with estimates, with adjusted EPS of $1.11 vs $1.10 expected and Q4 revenue guided to **$3.9B** ±5% vs $3.75B expected (TheStreet, Conservative Daily News citing Reuters); yet the stock fell about **7%** before the bell Wednesday, from a $153.67 close, on worries over its $115B all-stock Lumentum deal announced Nov 2 (Unusual Whales, Reuters via Yahoo Finance, Bloomberg). Lumentum fell 5.9%, Astera Labs 10.7% and the iShares Semiconductor ETF 2.9% (Reuters). MongoDB fell about **12%** at 7:45a despite beating estimates ($1.68 EPS on $781.7M revenue) and raising its outlook; Credo fell about 10%, NetApp 4.8% and Okta 4.6–7.3% after Q4 EPS guidance trailed estimates (Unusual Whales, Reuters). This morning, Macy's posted an adjusted loss of $0.06 a share, better than its guidance and Polymarket's −$0.18 estimate, with comparable sales up **1.0%** (Bloomingdale's +5.8%), and raised its 2026 outlook for a third time to adjusted EPS of $2.20–$2.35 and comps of 1.2%–1.6% (company release, GuruFocus). Signet earned an adjusted **$1.32** a share vs $0.88 expected, on sales of $1.35B that missed estimates, with same-store sales down 2.2%; it raised the midpoint of its full-year EPS guidance to $11.20–$11.85 but cut its same-store sales range (GuruFocus, StockTitan). Cracker Barrel's adjusted EPS of $0.60 and revenue of $827M topped estimates, with restaurant comps up 5.8%, and it raised its full-year revenue and EBITDA outlook (GuruFocus, StockTitan). Bank of Montreal rose 2.4% at 7:45a after adjusted EPS of C$3.74 and a dividend increase to C$1.77, while Scotiabank (adjusted EPS C$2.16) fell 1.6% (rallies.ai, Trend & Ticker, Unusual Whales). Donaldson holds its call at 10:00a. Next: Salesforce tonight (beat odds **93.5%** on a $3.47 estimate) with Snowflake and Five Below (92%); Dollar General (85.5%), Kroger and PVH Thursday morning; Ulta, DocuSign (90%), Veeva and Samsara (95.5%) Thursday evening.",
-      "odds": [
-        {
-          "source": "polymarket",
-          "label": "Salesforce beats non-GAAP EPS est. $3.47",
-          "prob": 93.5,
-          "slug": "crm-quarterly-earnings-nongaap-eps-12-02-2026-3pt47",
-          "url": "https://polymarket.com/event/crm-quarterly-earnings-nongaap-eps-12-02-2026-3pt47"
-        },
-        {
-          "source": "polymarket",
-          "label": "Dollar General beats GAAP EPS est. $1.46",
-          "prob": 85.5,
-          "slug": "dg-quarterly-earnings-gaap-eps-12-03-2026-1pt46",
-          "url": "https://polymarket.com/event/dg-quarterly-earnings-gaap-eps-12-03-2026-1pt46"
-        }
-      ]
+      "title": "Oil extends its rally after two more tankers hit mines in the Strait of Hormuz, and Iran threatens Gulf energy sites.",
+      "body": "January WTI settled at **$86.99**, up 58 cents (+0.7%), and February Brent at **$95.33**, up 54 cents (+0.6%), after Brent touched $96.55 earlier; gains faded into the US close (Reuters via The Circuitry; Vista Partners, The Company Chronicle). Iran's Revolutionary Guards navy said two tankers caught fire after striking sea mines in the strait Tuesday night, one near Oman's port of Khasab, after three tankers hit mines the day before; armed forces chief of staff Ali Abdollahi said Tehran would target regional energy infrastructure, including oil terminals, if its own were attacked (Reuters via The Circuitry, rallies.ai). Offsetting that, Gulf oil exports stayed above 80% of pre-war levels in November, US crude inventories rose 3.3M barrels last week, and ING sees a growing supply surplus in 2027 (rallies.ai). On Tuesday WTI had jumped **4.9%** to $86.41, though both benchmarks still fell about 19–21% in November. Energy stocks (XLE) rose 0.9% Wednesday."
     },
     {
       "title": "SpaceX and Tesla are reported to be nearing an all-stock merger, days before Tesla's annual meeting.",
-      "body": "The Wall Street Journal reported over the weekend that the two Musk companies are closing in on an all-stock merger that would be the largest corporate deal ever, with a deal possible near the end of 2026 or early 2027; each is valued at more than $1.6 trillion and talks could still change or fall apart (CNBC via KhanList, JBizNews). Both companies formed special committees of independent directors, and a Tesla vote would need support from half of all outstanding shares, which Musk has called \"quite a high hurdle\" (Bloomberg via Not a Tesla App). Tesla's annual meeting is **Thu 12/3 at 4:00p** at Giga Texas; the ballot re-elects Musk, Robyn Denholm and JB Straubel, holds a say-on-pay vote and ratifies the auditor, with no merger proposal (Not a Tesla App). On Monday Tesla rose **3.4%** to $413.73 and SpaceX 3.2% to $137.92, and CLSA upgraded Tesla to outperform (StockTitan, Company Chronicle). On Tuesday Tesla rose another **2.6%** to $424.46, its highest close since July, while SpaceX slipped 0.3% to $137.50 (Vista Partners); Bloomberg reported SpaceX will use Bloom Energy fuel cells at a Texas computing site. Polymarket odds of an official announcement by Dec 31 were about **42.5%** Tuesday, from 16.5% Sunday and a peak near 50% Monday, and about 76% by Jan 31.",
+      "body": "The Wall Street Journal reported over the weekend that the two Musk companies are closing in on an all-stock merger that would be the largest corporate deal ever, with a deal possible near the end of 2026 or early 2027; each is valued at more than $1.6 trillion and talks could still change or fall apart (CNBC via KhanList, JBizNews). Both companies formed special committees of independent directors, and a Tesla vote would need support from half of all outstanding shares, which Musk has called \"quite a high hurdle\" (Bloomberg via Not a Tesla App). Tesla's annual meeting is **Thu 12/3 at 4:00p** at Giga Texas; the ballot re-elects Musk, Robyn Denholm and JB Straubel, holds a say-on-pay vote and ratifies the auditor, with no merger proposal (Not a Tesla App). On Monday Tesla rose **3.4%** to $413.73 and SpaceX 3.2% to $137.92, and CLSA upgraded Tesla to outperform (StockTitan, Company Chronicle). On Tuesday Tesla rose another **2.6%** to $424.46, its highest close since July, while SpaceX slipped 0.3% to $137.50 (Vista Partners); Bloomberg reported SpaceX will use Bloom Energy fuel cells at a Texas computing site. Polymarket odds of an official announcement by Dec 31 were about **42.5%** Wednesday, from 16.5% Sunday and a peak near 50% Monday; odds for Jan 31 eased to about 66.5% from 76.5%.",
       "odds": [
         {
           "source": "polymarket",
@@ -301,40 +297,24 @@
         {
           "source": "polymarket",
           "label": "Announced by Jan 31, 2027",
-          "prob": 76.5,
+          "prob": 66.5,
           "slug": "tesla-and-spacex-merger-officially-announced-by-january-31-2027",
           "url": "https://polymarket.com/event/tesla-and-spacex-merger-officially-announced-by-june-30"
         }
       ]
+    },
+    {
+      "title": "Warren Buffett, who built Berkshire Hathaway over more than five decades, dies at 96.",
+      "body": "Berkshire Hathaway said Buffett \"passed away peacefully\" on Tuesday; his son Howard Buffett, Berkshire's chairman, issued a family statement, and CEO Greg Abel, his successor, said \"history will record Warren as the greatest investor of all time\" (ABC News, Yahoo Finance). Buffett was Berkshire's chairman from 1970 until he stepped down in September (ABC News). Tributes came from Bill Gates, Barack Obama, Tim Cook, Satya Nadella and the heads of Goldman Sachs, Citi and American Express, among others (Yahoo Finance), and the NYSE held tributes on its trading floor Wednesday (Vista Partners). Berkshire's Class B shares, which slipped about 0.9% after hours Tuesday, closed **up 0.4%** at $575.96 Wednesday (The Company Chronicle); investors are watching how Abel handles Berkshire's dividend, buyback and cash policy (Vista Partners)."
     }
   ],
   "earningsOdds": {
-    "CRM": [
-      {
-        "source": "polymarket",
-        "kind": "beat",
-        "label": "Beats non-GAAP EPS est. $3.47",
-        "prob": 93.5,
-        "slug": "crm-quarterly-earnings-nongaap-eps-12-02-2026-3pt47",
-        "url": "https://polymarket.com/event/crm-quarterly-earnings-nongaap-eps-12-02-2026-3pt47"
-      }
-    ],
-    "FIVE": [
-      {
-        "source": "polymarket",
-        "kind": "beat",
-        "label": "Beats non-GAAP EPS est. $1.20",
-        "prob": 92,
-        "slug": "five-quarterly-earnings-nongaap-eps-12-02-2026-1pt20",
-        "url": "https://polymarket.com/event/five-quarterly-earnings-nongaap-eps-12-02-2026-1pt20"
-      }
-    ],
     "DOCU": [
       {
         "source": "polymarket",
         "kind": "beat",
         "label": "Beats non-GAAP EPS est. $1.20",
-        "prob": 90,
+        "prob": 96.5,
         "slug": "docu-quarterly-earnings-nongaap-eps-12-03-2026-1pt20",
         "url": "https://polymarket.com/event/docu-quarterly-earnings-nongaap-eps-12-03-2026-1pt20"
       }
@@ -344,7 +324,7 @@
         "source": "polymarket",
         "kind": "beat",
         "label": "Beats GAAP EPS est. $1.46",
-        "prob": 85.5,
+        "prob": 94.5,
         "slug": "dg-quarterly-earnings-gaap-eps-12-03-2026-1pt46",
         "url": "https://polymarket.com/event/dg-quarterly-earnings-gaap-eps-12-03-2026-1pt46"
       }
@@ -354,7 +334,7 @@
         "source": "polymarket",
         "kind": "beat",
         "label": "Beats non-GAAP EPS est. $1.19",
-        "prob": 42.5,
+        "prob": 61.5,
         "slug": "kr-quarterly-earnings-nongaap-eps-12-03-2026-1pt19",
         "url": "https://polymarket.com/event/kr-quarterly-earnings-nongaap-eps-12-03-2026-1pt19"
       }
@@ -364,19 +344,9 @@
         "source": "polymarket",
         "kind": "beat",
         "label": "Beats non-GAAP EPS est. $0.19",
-        "prob": 95.5,
+        "prob": 96.75,
         "slug": "iot-quarterly-earnings-nongaap-eps-12-03-2026-0pt19",
         "url": "https://polymarket.com/event/iot-quarterly-earnings-nongaap-eps-12-03-2026-0pt19"
-      }
-    ],
-    "M": [
-      {
-        "source": "polymarket",
-        "kind": "beat",
-        "label": "Beats non-GAAP EPS est. −$0.18",
-        "prob": 99.9,
-        "slug": "m-quarterly-earnings-nongaap-eps-12-03-2026-neg0pt18",
-        "url": "https://polymarket.com/event/m-quarterly-earnings-nongaap-eps-12-03-2026-neg0pt18"
       }
     ]
   },
@@ -776,7 +746,67 @@
     {
       "label": "Scotiabank via TradingView · Fourth quarter and 2026 results (Dec 2)",
       "url": "https://www.tradingview.com/news/prnewswire:8536ca91dda45:0-scotiabank-reports-fourth-quarter-and-2026-results/"
+    },
+    {
+      "label": "Vista Partners · Stock Market Today closing scorecard (Dec 2)",
+      "url": "https://vistapglobal.com/dow-hits-51257-as-healthcare-and-defensives-lead-tech-slips-on-nvidia-scrutiny-and-salesforce-sinks-after-the-bell-wednesday-december-2-2026-ant-crm-eprx-evr-googl-ibb-ko-lly-modd/"
+    },
+    {
+      "label": "The Company Chronicle · Dow rises 0.6% to 51,257 while chip stocks sink 2.6% (Dec 2)",
+      "url": "https://thecompanychronicle.com/story/stocks-close-dow-up-0-6-percent-nasdaq-down-0-4-chips-sink-2-6-10-year-5-08-december-2-2026"
+    },
+    {
+      "label": "ad-hoc-news · Russell 2000 closes 0.55% higher (Dec 2)",
+      "url": "https://www.ad-hoc-news.de/boerse/news/marktberichte/russell-2000-closes-0-55-prozent-higher-as-small-caps-advance/70590843"
+    },
+    {
+      "label": "Reuters via The Circuitry · Brent settles at $95.33, WTI at $86.99 (Dec 2)",
+      "url": "https://thecircuitry.to/article/brent-settles-at-9533-and-wti-at-8699-as-oil-extends-its-rally-mx6na76q"
+    },
+    {
+      "label": "rallies.ai · Oil extends rally as attacks on Gulf shipping mount (Dec 2)",
+      "url": "https://rallies.ai/news/oil-extends-rally-as-mounting-attacks-on-gulf-shipping-raise-supply-concerns-0b7af6372b878bea"
+    },
+    {
+      "label": "Unusual Whales · Market close: MongoDB slides, defensives lead (Dec 2)",
+      "url": "https://unusualwhales.com/news/stock-market-close-mongodb-slides-defensives-lead-2026-12-02"
+    },
+    {
+      "label": "StockTitan · Stock Market Today Live, December 2, 2026",
+      "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-2-2026"
+    },
+    {
+      "label": "Motley Fool via Yahoo Finance · Stock Market Today, Dec. 2",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-2-174028639.html"
+    },
+    {
+      "label": "StockAnalysis · Salesforce Q3 FY2027 results, weak Q4 forecast (Dec 2)",
+      "url": "https://stockanalysis.com/news/crm-q3-fy2027-earnings-weak-forecast/"
+    },
+    {
+      "label": "GuruFocus · Snowflake Q3 FY2027 results (Dec 2)",
+      "url": "https://www.gurufocus.com/news/9235937/snowflake-snow-q3-fy2027-earnings-revenue-of-174b-beats-estimates-gaap-eps-of-065-misses"
+    },
+    {
+      "label": "Trend & Ticker · Five Below Q3 comps +15.9%, raises outlook (Dec 2)",
+      "url": "https://trendandticker.com/news/markets/retail/2026-12-02/five-below-five-q3-comparable-sales-beat-raises-outlook"
+    },
+    {
+      "label": "GuruFocus · American Eagle Outfitters Q3 2026 results (Dec 2)",
+      "url": "https://www.gurufocus.com/news/9235934/american-eagle-outfitters-aeo-q3-2026-earnings-revenue-hits-143-billion-misses-estimates-gaap-eps-of-044-falls-short"
+    },
+    {
+      "label": "Washington Examiner · Blanche says Nvidia is not the target of DOJ chip-sales probes (Dec 2)",
+      "url": "https://www.washingtonexaminer.com/news/justice/4820792/todd-blanche-doj-illegal-microchip-sales-investigations-not-include-nvidia/"
+    },
+    {
+      "label": "Reuters via Al Jazeera · Nvidia CEO back on Capitol Hill as top lawyer is questioned (Dec 2)",
+      "url": "https://www.aljazeera.com/economy/2026/12/2/nvidia-ceo-back-on-us-capitol-hill-as-companys-top-lawyer-is-questioned"
+    },
+    {
+      "label": "Dispatch Times · Nvidia subpoenaed as US widens China chip smuggling probe (Dec 2)",
+      "url": "https://dispatchtimes.com/nvidia-subpoenaed-as-us-widens-china-chip-smuggling-probe/"
     }
   ],
-  "oddsAsOf": "Wed 12/2 pre-market"
+  "oddsAsOf": "Wed 12/2 close"
 }
