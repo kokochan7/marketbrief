@@ -4,13 +4,13 @@
     "weekEnd": "2026-12-04",
     "range": "November 30 – December 4, 2026",
     "kicker": "This week",
-    "updated": "2026-12-04T14:00:00Z",
-    "dataAsOf": "Fri 12/4 pre-market"
+    "updated": "2026-12-04T22:47:55Z",
+    "dataAsOf": "Fri 12/4 close"
   },
   "mainEvent": {
     "kicker": "The main event",
-    "title": "Fri 12/4 · Payrolls fell 6,000 in November, a soft last read before an expected Fed hike on Dec 9",
-    "body": "Employers cut **6,000** jobs in November, far short of forecasts of 80,000–92,000, and September and October were revised down a combined 78,000, to 3,000 and 144,000 (BLS, Unusual Whales, Newsquawk). Unemployment slipped to **4.0%** from 4.1%, and average hourly earnings rose 0.2% on the month, below the 0.3% expected, and 3.0% on the year. Health care added 17,000 and manufacturing 13,000, while transportation and warehousing lost 13,000 and financial activities 5,000; the 12-month average gain is now 67,000. The rest of the week's data ran hot: ISM services at **55.8**, ISM manufacturing at 55.4, job openings at 7.74M and jobless claims at 181,000. A 25bp hike at the Fed's Dec 8–9 meeting stayed priced at about **93%** on Polymarket right after the report, from 94% Thursday, with 6% on a larger move (Unusual Whales); Kalshi had it at 95% Thursday evening. Stock futures edged up after the release, and the 10-year yield eased to about **5.05%**, down 3bp, at 8:33a (site feed). The Fed is in its quiet period. UMich sentiment follows at 10:00a, and Nvidia's delayed 10-Q is due today."
+    "title": "Fri 12/4 · Nvidia's late 10-Q and an OpenAI revenue report sink tech, leaving the S&P 500 flat for the week",
+    "body": "The S&P 500 fell **1.47%** Friday and the Nasdaq **2.37%**, erasing the week's gains: the S&P 500 ended the week down 0.42 points (−0.01%), the Nasdaq up 0.2%, the Dow down 0.03% and the Russell 2000 up about 0.8% (Yahoo Finance, Motley Fool). Nvidia slid **7.8%** to $138.81 after Semafor reported it would miss its 10-Q deadline; after the close it filed a late-filing notice saying it found **material weaknesses** in its internal controls, tied to the board's investigation of Jensen Huang, and that earlier control conclusions, including PwC's report on them, should no longer be relied on (TipRanks, The Circuitry). A Wall Street Journal report that OpenAI's revenue run rate is about 20% below its internal target also hit AI infrastructure names, and tech (XLK) lost 3.8% (site feed). Payrolls fell 6,000 in November and unemployment dipped to 4.0%, while UMich sentiment rose to a 10-month high of 55.7. The VIX jumped 17% to 21.67 (Cboe) and bitcoin broke below $50,000. Next up is the Fed's Dec 8–9 meeting: Kalshi gave a 25bp hike **96%** after the close (site feed)."
   },
   "days": [
     {
@@ -165,7 +165,7 @@
     {
       "date": "2026-12-04",
       "label": "Fri 12/4",
-      "tag": "November jobs report",
+      "tag": "Jobs report, Nvidia 10-Q delay",
       "tone": "red",
       "macro": [
         {
@@ -176,44 +176,44 @@
         {
           "time": "10:00a",
           "level": "medium",
-          "text": "UMich sentiment (Dec prelim) est 53.1, prior 51.5 · 1-yr inflation expectations prior 3.7%"
+          "text": "UMich sentiment (Dec prelim) **55.7** vs est 53.0–53.1, prior 51.5, a 10-month high · current conditions 50.8, expectations 58.8 · 1-yr inflation expectations 3.5% (prior 3.7%), long-run 3.2% (prior 3.3%)"
         }
       ],
       "bmo": [],
       "amc": [],
-      "note": "Nvidia's delayed 10-Q is due · Abroad: RBI decision (25bp hike to 5.75% expected), Canada jobs report",
-      "premarket": "8:38a: S&P futures **−0.4%**, Nasdaq 100 futures **−1.5%**, Dow futures +0.3%, a small bounce after a soft jobs report (S&P futures were −0.6% at 8:11a) · payrolls **−6K** vs est ~90K, unemployment 4.0% · 10Y **5.05%**, −3bp · WTI about **$82.2, −2.5%** · AI stocks slide on a WSJ report that OpenAI's revenue run rate is about 20% below its internal target: Nvidia down more than 4% at 8:11a, AMD and Micron over 3% · Kospi **−5.0%** (SK Hynix −6.2%, Samsung −6%), Nikkei about −2.6% · bitcoin near $51K–$52K"
+      "note": "Nvidia filed a late-filing notice for its 10-Q after the close (five-day extension) · Anthropic to join the Nasdaq-100 before the open on Dec 21 · Abroad: RBI decision, Canada jobs report",
+      "result": "S&P 500 **−1.47%** (7,297.07), Nasdaq **−2.37%** (24,186.78), Dow −0.77% (50,760.79), Russell 2000 about −0.2% (2,772.90, Yahoo Finance) · week: S&P 500 flat (−0.01%), Nasdaq +0.2%, Dow −0.03%, Russell 2000 about +0.8% · Nvidia **−7.8%** to $138.81 on a report it would miss its 10-Q deadline; after the close it filed a late notice citing **material weaknesses** in internal controls, and was about −2.7% at $135.08 after hours · AI names sank on a WSJ report that OpenAI's revenue is running about 20% below plan: CoreWeave **−12.2%**, Nebius −11.5%, Oracle −9.4%, AMD −8.0%, Broadcom −7.8%, Micron −4.5%, Microsoft −3.7%, Tesla −3.3%, SpaceX −4.9% · tech (XLK) **−3.8%**; health care +1.6%, real estate +1.1%, staples +1.0% · payrolls **−6K** vs est 80–92K, unemployment 4.0% · UMich sentiment **55.7** vs est 53.0, 1-yr inflation expectations 3.5% · VIX **21.67**, +17.4% (Cboe) · 10Y about **5.02%**, −5bp; 2Y about 4.81% · Jan WTI settled **$83.15, −1.4%**, Feb Brent $91.63, −1.4% · gold about +1.2% to ~$3,815 · bitcoin about **−10%** to ~$47.4K, lowest since Feb 2024; Strategy −9.2%, Coinbase −6.2% · gainers: SentinelOne **+20.0%** and DocuSign +15.1% after their results (Yahoo Finance), Ulta **+5.9%**, its best day in a year, Anthropic +4.1% to $126.00, Samsara +2.9%, Veeva +2.7%"
     }
   ],
   "mood": {
-    "asOf": "Thu 12/3 close",
+    "asOf": "Fri 12/4 close",
     "fearGreed": {
-      "score": 47.17,
-      "label": "Neutral",
-      "asOf": "Thu 12/3 5:24p",
-      "weekAgo": 21.34,
-      "monthAgo": 23.54,
-      "yearAgo": 24.77
+      "score": 39.83,
+      "label": "Fear",
+      "asOf": "Fri 12/4 5:24p",
+      "weekAgo": 29.46,
+      "monthAgo": 34.17,
+      "yearAgo": 36.03
     },
     "regime": {
-      "label": "Mixed",
-      "tone": "orange",
-      "text": "Stocks shook off a morning dip: bitcoin's roughly 9% slide on quantum-encryption fears sank crypto names (Strategy −15.5%, Coinbase −9.9%), but cybersecurity stocks jumped 13–14% and tech (XLK) rose 1.8%, lifting the Nasdaq 0.34% and the S&P 500 0.06% while the Dow slipped 0.20%, ending its winning streak. ISM services rose to 55.8, the 10Y held near 5.08% and CNN's Fear & Greed jumped to 47 (Neutral) from 32.",
-      "url": "https://www.fool.com/coverage/stock-market-today/2026/12/03/stock-market-today-dec-3-cybersecurity-stocks-soar-as-nvidia-faces-congress-and-the-dow-slips/"
+      "label": "Risk-off",
+      "tone": "red",
+      "text": "Tech sold off: Nvidia's 10-Q delay and a report that OpenAI's revenue is running about 20% below plan sent tech (XLK) down 3.8% and the Nasdaq down 2.37%, while health care, real estate and staples rose. Bitcoin broke below $50,000, the VIX jumped 17% to 21.67 and CNN's Fear & Greed slipped to 40 (Fear) from 47. The S&P 500 ended the week flat.",
+      "url": "https://www.fool.com/coverage/stock-market-today/2026/12/04/stock-market-today-dec-4-nvidia-stock-sinks-8-as-sec-filing-fears-spark-a-semiconductor-sell-off/"
     },
     "vix": {
-      "value": "18.46",
-      "label": "Steady",
-      "tone": "orange",
-      "text": "Thu 12/3 close, +0.08 (+0.44%) (Cboe) · 18.38 on Wed 12/2 · peaked at 35.89 on Fri 11/20"
+      "value": "21.67",
+      "label": "Jumped",
+      "tone": "red",
+      "text": "Fri 12/4 close, +3.21 (+17.39%) (Cboe) · 18.46 on Thu 12/3 · peaked at 35.89 on Fri 11/20"
     },
     "breadth": {
-      "value": "Tech-led",
-      "text": "Thu 12/3: 6 of 11 sector funds rose, led by tech (XLK) +1.8%, materials +1.2% and industrials +0.8%; communication services −1.8%, energy −1.3% and financials −1.1% lagged (sector ETFs)"
+      "value": "Defensive",
+      "text": "Fri 12/4: 5 of 11 sector funds rose, led by health care (XLV) +1.6%, real estate +1.1% and staples +1.0%; tech (XLK) −3.8% and industrials −1.0% lagged (sector ETFs)"
     },
     "havens": {
-      "value": "Gold",
-      "text": "Thu 12/3: gold rose about 2.2–2.4% to roughly $3,760 (site feed, Motley Fool, Kitco) · dollar index ≈ 105.1, +0.2% (site feed) · Treasuries steady: 10Y about **5.08%** (Yahoo Finance, site feed); 2Y about 4.88% (CNBC via site feed) · bitcoin about $53.7K, −9% (site feed, Yahoo Finance)"
+      "value": "Gold, Treasuries",
+      "text": "Fri 12/4: gold rose about 1.2–1.3% to roughly $3,815–3,820 after dipping near $3,630 intraday (Yahoo Finance, site feed, HKEJ via Longbridge) · Treasuries rallied: 10Y about **5.02%**, −5bp (Yahoo Finance, CNBC via site feed); 2Y about 4.81% · dollar index ≈ 104.9, −0.1% (site feed) · bitcoin about $47.4K, −10% (site feed)"
     },
     "fedwatch": {
       "text": "25bp hike in Dec ≈95% · 50bp ≈5% (CME FedWatch via Yahoo Finance)",
@@ -222,29 +222,8 @@
   },
   "stories": [
     {
-      "title": "Bitcoin slides about 9% and cybersecurity stocks jump 13–14% after US agencies and big tech urge a fast move to quantum-resistant encryption.",
-      "body": "On Wednesday the NSA, CISA and the White House Office of the National Cyber Director said AI companies had disclosed \"discoveries\" affecting some cryptographic systems in use, while stressing there was no \"immediate and widespread threat,\" and urged a faster migration; the NSA told owners of national security systems to \"immediately accelerate\" post-quantum protections (CoinDesk, The Block). Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle backed the guidance, calling for NIST's post-quantum standards to be adopted \"as soon as possible\" (CoinDesk, Reuters via WHBL). Bitcoin fell as much as 11% to about **$52,200**, its lowest since 2024, and more than $2B of crypto positions were liquidated in 24 hours (CoinDesk, CoinGlass via The Block); it was about **$53.7K**, down roughly 9%, after the US close (site feed, Yahoo Finance). There is no public evidence the bitcoin network has been compromised (CoinDesk), and Coinbase CEO Brian Armstrong said in a \"Code Red\" note that \"there is no immediate threat\" (Yahoo Finance). Strategy closed **−15.5%** and Coinbase −9.9% (StockTitan), while Zscaler rose **14.3%**, Palo Alto 14.2%, CrowdStrike 13.5%, Cloudflare about 13% and Fortinet 11.4% (StockTitan, 24/7 Wall St., Motley Fool). SentinelOne added about 12% after hours on 22% revenue growth (StockTitan). Gold rose about 2.2% to roughly $3,760 (site feed, Kitco). Overnight bitcoin extended its slide to about $51,000, down about 3%, and tested $50,000 (AP via BNN Bloomberg, CoinDesk, Newsquawk); it was about $52.3K at 8:48a (site feed)."
-    },
-    {
-      "title": "AI stocks slide before the open on a report that OpenAI's revenue run rate is about $50 billion, roughly 20% below its internal target.",
-      "body": "The Wall Street Journal reported that OpenAI ended November at an annualized revenue run rate of about **$50 billion**, roughly flat over two months and about 20% below its internal outlook, with part of the shortfall tied to a muted response to GPT-6.2 (Yahoo Finance, Newsquawk, TipRanks). OpenAI's IPO is now planned for 2027 (Yahoo Finance). Nvidia fell more than 4% before the open (AP via BNN Bloomberg), and AMD and Micron were each down more than 3% (Yahoo Finance); Anthropic, which listed in November, slipped about 3%. The selling started in Asia: the Kospi closed down **5.0%** with trading curbs triggered, as SK Hynix fell 6.2% and Samsung 6%, and the Nikkei lost about 2.6%, with Kioxia down 6% (Newsquawk, site feed, TipRanks). Nasdaq 100 futures were down **1.5%** at 8:38a while Dow futures were up 0.3% (site feed). Bill Gates also wrote to Congress that AI will soon be \"substantially better than people at most tasks\" (Yahoo Finance)."
-    },
-    {
-      "title": "Payrolls fell 6,000 in November and earlier months were revised down 78,000, but unemployment dipped to 4.0% and a Dec 9 hike stays priced.",
-      "body": "The economy lost **6,000** jobs in November vs forecasts of 80,000–92,000; October was cut to 144,000 from 165,000 and September to 3,000 from 60,000 (BLS, Unusual Whales). Unemployment fell to **4.0%** from 4.1% and the participation rate held at 61.8%; average hourly earnings rose 0.2% to $38.10, 3.0% from a year earlier. Health care (+17,000) and manufacturing (+13,000) gained, while couriers lost 22,000 and finance 5,000 (BLS). It follows a run of strong data: ISM services rose to **55.8** Thursday with new orders at 61.9, though its employment gauge fell to 48.9, and jobless claims dropped to 181,000 (ISM via Kitco, Labor Department). Futures bounced slightly after the release: SPY rose about 0.3% in the first minute (Unusual Whales) and the 10-year yield was about **5.05%**, down 3bp, at 8:33a (site feed). Polymarket priced a 25bp hike on Dec 9 at **93%** at 8:31a, with 6% on 50bp or more; Kalshi had 95% Thursday evening. The Fed held at 3.75%–4% in October with two dissents for a hike (JoltJournal).",
-      "odds": [
-        {
-          "source": "kalshi",
-          "label": "Fed hikes 25bp on Dec 9",
-          "prob": 95,
-          "ticker": "KXFEDDECISION-26DEC-H25",
-          "url": "https://kalshi.com/markets/kxfeddecision/fed-meeting/kxfeddecision-26dec"
-        }
-      ]
-    },
-    {
-      "title": "Huang told senators Nvidia chips are being smuggled and that he \"should have been more careful\"; Nvidia ended down 0.8%.",
-      "body": "At his first public testimony to Congress, before the Senate Banking Committee on Thursday, Jensen Huang acknowledged that \"computers are being smuggled with our chips in them,\" said he learned of it \"from reports in the media just as you are,\" and added \"I should have been more careful\"; he said President Trump called him twice and Vice President Vance once during his hiatus, and that Nvidia's board \"is serious\" about succession, with a \"deep bench\" approach (Yahoo Finance). Nvidia fell as much as about 3% before trimming losses to close **−0.8%** at $150.57 (Yahoo Finance, Motley Fool). A day earlier Attorney General Todd Blanche said Nvidia \"is not a target\" of the Justice Department's chip-smuggling investigations and is cooperating with subpoenas (Washington Examiner). After Huang's closed-door House session on Tuesday, Foreign Affairs Chairman Brian Mast said he was \"certainly not satisfied\" with his answers (Al Jazeera). Semafor and the New York Post reported that the White House is weighing a government equity stake in Nvidia (Yahoo Finance). Other chipmakers rallied Thursday: AMD about +6% and Intel about +4% (Yahoo Finance). Nvidia's delayed 10-Q is due **Dec 4** (FourWeekMBA). Polymarket gives about 5% to Huang being out again by Dec 31 and 36% to Nvidia ending 2026 above $4T with him as CEO.",
+      "title": "Nvidia fell 7.8%, then disclosed material weaknesses in its internal controls as it delayed its quarterly report.",
+      "body": "Shares fell as much as 9.3% after Semafor's Rohan Goswami reported Friday morning that Nvidia would miss its 10-Q deadline, and closed **−7.8%** at $138.81 on about 329M shares, roughly 70% above average (Motley Fool, HKEJ via Longbridge). After the close Nvidia filed a Form 12b-25 late notice for the quarter ended Oct 25, saying an independent board investigation opened Nov 8, covering Huang's relationships, possible policy or legal violations and potential export-control breaches, had found **material weaknesses**, including a weak tone at the top and relationships not reported under its code of conduct (TipRanks, The Circuitry). On Dec 3 it decided that management's fiscal 2026 control conclusions, PwC's report on them and the disclosure-control conclusions for the April and July quarters should no longer be relied on; it says no past financial statements were misstated and it intends to file within the five-day extension (The Circuitry). It is Nvidia's first late quarterly filing since 2006 (The Circuitry). Semafor also reported that at least one director urged Huang to resign before a November board meeting (Kiosk News). The stock was about **−2.7%** at $135.08 after hours (Yahoo Finance via site feed). Polymarket odds of Nvidia ending 2026 above $4T with Huang as CEO fell to about **17%** from 36% Thursday.",
       "odds": [
         {
           "source": "polymarket",
@@ -256,35 +235,56 @@
         {
           "source": "polymarket",
           "label": "Nvidia above $4T at end of 2026 (Huang CEO)",
-          "prob": 36.3,
+          "prob": 16.7,
           "slug": "jensen-huang-named-nvidia-ceo-and-nvidia-4t-end-of-2026-named-over",
           "url": "https://polymarket.com/event/jensen-huang-named-nvidia-ceo-and-nvidia-market-cap-above-4t-end-of-2026"
         }
       ]
     },
     {
-      "title": "Oil drops 3% as a fourth weekly US crude build and record output outweigh tanker mine strikes in Hormuz.",
-      "body": "January WTI settled at **$84.36**, down $2.63 (−3.0%), and February Brent at **$92.94**, down $2.39 (−2.5%), ending a two-day rally of more than 5% (DTN via The Library, Reuters via OK Energy Today, site feed). The EIA said commercial crude inventories rose 3.3M barrels to 422.2M in the week ended Nov 27, a fourth straight build, and US output hit a record for a sixth straight week, while Strategic Petroleum Reserve stocks fell to 270.5M barrels, the lowest since August 1982 (Wisevoter, OK Energy Today, rallies.ai). That outweighed fresh Gulf risk: Iran's Revolutionary Guards said another tanker exploded after hitting a sea mine leaving the Strait of Hormuz, after five tankers were hit earlier in the week, and Tehran has threatened regional energy sites if its own are attacked (rallies.ai, Reuters via The Circuitry). On Tuesday WTI had jumped 4.9% to $86.41, though both benchmarks still fell about 19–21% in November. Energy (XLE) fell 1.3% Thursday (site feed)."
+      "title": "AI stocks sank on a report that OpenAI's revenue run rate is about $50 billion, roughly 20% below its internal target.",
+      "body": "The Wall Street Journal reported that OpenAI ended November at an annualized revenue run rate of about **$50 billion**, roughly flat since late September and about 20% below an internal fourth-quarter target, with part of the shortfall tied to a muted response to GPT-6.2 (Yahoo Finance, Kiplinger, Newsquawk). Names tied to OpenAI's spending took the biggest hits: CoreWeave closed **−12.2%**, Nebius −11.5% and Oracle, which signed a $300 billion data-center deal with OpenAI, −9.4%; AMD fell 8.0%, Broadcom 7.8%, Micron 4.5% and Microsoft 3.7% (Kiplinger, Motley Fool, Yahoo Finance). The Philadelphia chip index fell as much as 7.2% intraday (HKEJ via Longbridge), and the tech sector fund (XLK) lost **3.8%** while health care, real estate and staples gained (site feed). Anthropic bucked the slide, rising 4.1% to $126.00, and will join the Nasdaq-100 before the open on Dec 21 under the fast-entry rule (Yahoo Finance, Motley Fool). The selling began in Asia, where the Kospi fell **5.0%** and the Nikkei about 2.6% (Newsquawk, site feed). OpenAI's IPO is now planned for 2027 (Yahoo Finance)."
+    },
+    {
+      "title": "Payrolls fell 6,000 in November, but unemployment dipped to 4.0% and sentiment hit a 10-month high; a Dec 9 hike stays priced at about 96%.",
+      "body": "The economy lost **6,000** jobs in November vs forecasts of 80,000–92,000; October was cut to 144,000 from 165,000 and September to 3,000 from 60,000 (BLS, Unusual Whales). Unemployment fell to **4.0%** from 4.1% as people left the workforce, and average hourly earnings rose 0.2% on the month and 3.0% on the year (BLS, Kiplinger). The University of Michigan's sentiment index rose to **55.7** in early December from 51.5, above the 53.0 expected and the highest in 10 months, and year-ahead inflation expectations eased to 3.5% from 3.7% (Yahoo Finance, FinChannel). The rest of the week's data ran hot: ISM services 55.8, ISM manufacturing 55.4, job openings 7.74M and jobless claims 181,000. Treasuries rallied, with the 10-year yield down about 5bp to **5.02%** (Yahoo Finance, CNBC via site feed). Kalshi gave a 25bp hike at the Dec 8–9 meeting **96%** after the close (site feed), and an RSM economist said markets had \"already priced in a rate hike\" (Yahoo Finance). The Fed held at 3.75%–4% in October with two dissents for a hike (JoltJournal).",
+      "odds": [
+        {
+          "source": "kalshi",
+          "label": "Fed hikes 25bp on Dec 9",
+          "prob": 96,
+          "ticker": "KXFEDDECISION-26DEC-H25",
+          "url": "https://kalshi.com/markets/kxfeddecision/fed-meeting/kxfeddecision-26dec"
+        }
+      ]
+    },
+    {
+      "title": "Bitcoin broke below $50,000 for the first time since 2024, down about 10% Friday, as quantum-encryption fears deepened the crypto rout.",
+      "body": "Bitcoin fell as low as about **$47,400** on Coinbase, its lowest since February 2024 and roughly 62% below its October 2025 record above $126,000, taking its market value below $1 trillion (The Defiant, CryptoNews, Yahoo Finance); it was about $47.4K, down roughly 10% on the day, at 5:41p (site feed). The slide follows Wednesday's guidance from the NSA, CISA and the White House cyber office, backed by Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle, urging a fast move to quantum-resistant encryption after AI companies disclosed \"discoveries\" affecting some cryptographic systems, though officials stressed there was no immediate, widespread threat (CoinDesk, The Block). About $1.25B of leveraged positions were liquidated in 24 hours and the crypto Fear & Greed index fell to 6 (CryptoNews). Strategy closed **−9.2%** and Coinbase −6.2% (Yahoo Finance), after falling 15.5% and 9.9% Thursday. A group of bitcoin developers made quantum-resistant signatures their top priority, with proposals planned by the end of January (CryptoNews)."
     },
     {
       "title": "Tesla shareholders re-elected Musk and Denholm; the chair says SpaceX merger talks are advancing but no deal has been reached.",
-      "body": "At Thursday's annual meeting at Giga Texas, shareholders re-elected Elon Musk, board chair Robyn Denholm and JB Straubel to three-year terms, approved the advisory vote on 2025 executive pay and ratified PwC as auditor, all on a preliminary basis; ISS and Glass Lewis had recommended against Denholm (Drive Tesla, Wallstreetcn via Longbridge). Denholm said merger \"negotiations are advancing\" but \"no agreement has been reached,\" and Tesla took no merger questions at the meeting; Musk has said he recused himself from the talks (Longbridge). Earlier Thursday CNBC's David Faber reported the two companies are in \"heated negotiations\" toward a deal \"prior to Christmas,\" with a combined value of about $3.6 trillion (Yahoo Finance). The Wall Street Journal first reported the all-stock merger talks, and a Tesla vote would need support from half of all outstanding shares (CNBC via KhanList, Bloomberg via Not a Tesla App). Tesla closed about flat at $424.76 and SpaceX fell 0.8% to $138.74 (Motley Fool quote bar). Polymarket odds of an official announcement by Dec 31 were about **48.5%** Thursday, up from 42.5% Wednesday; Jan 31 odds held at about 66.5%.",
+      "body": "At Thursday's annual meeting at Giga Texas, shareholders re-elected Elon Musk, board chair Robyn Denholm and JB Straubel to three-year terms, approved the advisory vote on 2025 executive pay and ratified PwC as auditor, all on a preliminary basis; ISS and Glass Lewis had recommended against Denholm (Drive Tesla, Wallstreetcn via Longbridge). Denholm said merger \"negotiations are advancing\" but \"no agreement has been reached,\" and Tesla took no merger questions at the meeting; Musk has said he recused himself from the talks (Longbridge). Earlier Thursday CNBC's David Faber reported the two companies are in \"heated negotiations\" toward a deal \"prior to Christmas,\" with a combined value of about $3.6 trillion (Yahoo Finance). The Wall Street Journal first reported the all-stock merger talks, and a Tesla vote would need support from half of all outstanding shares (CNBC via KhanList, Bloomberg via Not a Tesla App). Tesla fell 3.3% Friday to $410.65 and SpaceX 4.9% to $132.01 in the tech selloff (Motley Fool quote bar). Polymarket odds of an official announcement by Dec 31 rose to about **62%** after Thursday's meeting, from 48.5%; Jan 31 odds were about 70.5%.",
       "odds": [
         {
           "source": "polymarket",
           "label": "Tesla–SpaceX merger announced by Dec 31",
-          "prob": 48.5,
+          "prob": 62,
           "slug": "tesla-and-spacex-merger-officially-announced-by-december-31",
           "url": "https://polymarket.com/event/tesla-and-spacex-merger-officially-announced-by-june-30"
         },
         {
           "source": "polymarket",
           "label": "Announced by Jan 31, 2027",
-          "prob": 66.5,
+          "prob": 70.5,
           "slug": "tesla-and-spacex-merger-officially-announced-by-january-31-2027",
           "url": "https://polymarket.com/event/tesla-and-spacex-merger-officially-announced-by-june-30"
         }
       ]
+    },
+    {
+      "title": "Oil slipped 1.4% after the payrolls miss, but WTI ended the week flat as record US output offset tanker mine strikes in Hormuz.",
+      "body": "January WTI settled at **$83.15**, down $1.21 (−1.4%), and February Brent at **$91.63**, down $1.31 (−1.4%), a second daily loss as the payrolls miss added to demand worries (DTN via The Library, HKEJ via Longbridge). WTI still ended the week up 7 cents, snapping a four-week losing streak, and Brent gained 1.6% (DTN). The EIA said commercial crude inventories rose 3.3M barrels to 422.2M in the week ended Nov 27, a fourth straight build, and US output hit a record 14.09M barrels a day, while Strategic Petroleum Reserve stocks fell to the lowest since August 1982 (DTN, Wisevoter, OK Energy Today). That outweighed Gulf risk: Iran's Revolutionary Guards said another tanker exploded after hitting a sea mine leaving the Strait of Hormuz, after five tankers were hit earlier in the week (rallies.ai, Reuters via The Circuitry). Energy (XLE) edged up 0.1% Friday (site feed)."
     }
   ],
   "earningsOdds": {},
@@ -940,7 +940,67 @@
     {
       "label": "Market Brief site feed /api/live · ES, NQ, YM, 10Y, WTI, bitcoin, Kospi at Fri 12/4 8:33–8:48a",
       "url": "https://marketbrief.kennykao.workers.dev/api/live"
+    },
+    {
+      "label": "Yahoo Finance · Stocks plummet as OpenAI and Nvidia drag the market (Dec 4 close, quote panel incl. Russell 2000, VIX, 10Y, gold)",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/stocks-plummet-openai-nvidia-drag-210308008.html"
+    },
+    {
+      "label": "Yahoo Finance · Stock market today live blog, Fri Dec 4 (AI sell-off, bitcoin below $50K, UMich, Anthropic Nasdaq-100)",
+      "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-november-jobs-report-140951828.html"
+    },
+    {
+      "label": "Motley Fool · Stock Market Today, Dec. 4: Nvidia sinks 8% (closes, movers)",
+      "url": "https://www.fool.com/coverage/stock-market-today/2026/12/04/stock-market-today-dec-4-nvidia-stock-sinks-8-as-sec-filing-fears-spark-a-semiconductor-sell-off/"
+    },
+    {
+      "label": "Kiplinger · Nasdaq drops 586 points as tech stocks sink (Dec 4)",
+      "url": "https://www.kiplinger.com/investing/stocks/nasdaq-drops-586-points-as-openai-sinks-tech-stocks-stock-market-today"
+    },
+    {
+      "label": "HKEJ via Longbridge · US market trends, Dec 4 (Dow, intraday lows, oil settles)",
+      "url": "https://longbridge.com/en/news/307795323"
+    },
+    {
+      "label": "DTN via The Library · Oil settles lower for a second day (Dec 4 WTI/Brent settles, weekly)",
+      "url": "https://thelibraryestate.com/futures-options-market-report-oil-settles-lower-for-a-second-day-as-swelling-u-s-supply-and-a-payrolls-miss-weigh-dec-4-2026/"
+    },
+    {
+      "label": "TipRanks · Nvidia reports delay in quarterly filing amid reviews (Form 12b-25, Dec 4)",
+      "url": "https://www.tipranks.com/news/company-announcements/nvidia-reports-delay-in-quarterly-filing-amid-reviews"
+    },
+    {
+      "label": "The Circuitry · Nvidia delays 10-Q, citing Huang probe and control weaknesses (Dec 4)",
+      "url": "https://thecircuitry.to/article/nvidia-delays-10-q-citing-huang-probe-and-control-weaknesses-mx9k9obz"
+    },
+    {
+      "label": "The Company Chronicle · Nvidia shares drop 8% on report it will miss 10-Q deadline (Dec 4)",
+      "url": "https://thecompanychronicle.com/story/nvidia-10-q-delay-semafor-nasdaq-december-4-2026"
+    },
+    {
+      "label": "Kiosk News · Nvidia 10-Q may be delayed; director reportedly urged Huang to resign (Dec 4)",
+      "url": "https://kiosknews.app/article/76e001ba6c8737fb"
+    },
+    {
+      "label": "Yahoo Finance · Consumer sentiment improves in December (UMich prelim, Dec 4)",
+      "url": "https://finance.yahoo.com/economy/article/consumer-sentiment-improves-in-december-but-remains-below-pre-iran-war-levels-154737616.html"
+    },
+    {
+      "label": "FinChannel · US consumer sentiment rises to 55.7 (components, consensus)",
+      "url": "https://finchannel.com/u-s-consumer-sentiment-rises-to-55-7-as-expectations-improve/144219/american-business-trends/markets/2026/12/"
+    },
+    {
+      "label": "The Defiant · Bitcoin falls below $48,000 to lowest since February 2024 (Dec 4)",
+      "url": "https://thedefiant.io/news/markets/bitcoin-falls-below-48-000-to-lowest-since-february-2024"
+    },
+    {
+      "label": "CryptoNews · Bitcoin loses $1 trillion market cap as quantum fears deepen selloff (Dec 4)",
+      "url": "https://cryptonews.net/news/finance/33853089/"
+    },
+    {
+      "label": "Market Brief site feed /api/mood and /api/quote · sector ETFs, Kalshi Fed odds, 2s10s, stock closes and after-hours (Fri 12/4 4:00–5:45p)",
+      "url": "https://marketbrief.kennykao.workers.dev/api/mood"
     }
   ],
-  "oddsAsOf": "Thu 12/3 close"
+  "oddsAsOf": "Fri 12/4 close"
 }
