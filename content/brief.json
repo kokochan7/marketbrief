@@ -4,13 +4,13 @@
     "weekEnd": "2026-12-04",
     "range": "November 30 – December 4, 2026",
     "kicker": "This week",
-    "updated": "2026-12-03T22:46:00Z",
-    "dataAsOf": "Thu 12/3 close"
+    "updated": "2026-12-04T14:00:00Z",
+    "dataAsOf": "Fri 12/4 pre-market"
   },
   "mainEvent": {
     "kicker": "The main event",
-    "title": "Fri 12/4 · The November jobs report is the last big test before an expected Fed hike on Dec 9",
-    "body": "Economists expect November payrolls to rise about **90,000** after October's 165,000, with unemployment steady at **4.1%** and average hourly earnings up 0.3% on the month and 3.0% on the year (Newsquawk, FXEmpire, The Company Chronicle); FactSet's consensus is 85,000 (CNBC via KhanList). Kalshi traders put the odds of a print above 90,000 at about a coin flip. This week's data has run mostly hot: October job openings jumped to **7.74M**, the most since May 2024, ISM manufacturing held at 55.4, and jobless claims fell to **181,000** Thursday, below forecasts of 192,000–195,000. ISM services rose to **55.8** in November from 54.5, with new orders at 61.9, though its employment gauge slipped into contraction at 48.9 (ISM via Kitco, FatTail). ADP private payrolls rose 76,000, about as expected. The 10-year yield is holding near **5.08%**. It is the last payrolls report before the Fed's Dec 8–9 meeting, where a 25bp hike is almost fully priced: Kalshi **95%** Thursday evening. The Fed is in its pre-meeting quiet period, so the data does the talking. UMich sentiment follows at 10:00a, and Nvidia's delayed 10-Q is due Friday."
+    "title": "Fri 12/4 · Payrolls fell 6,000 in November, a soft last read before an expected Fed hike on Dec 9",
+    "body": "Employers cut **6,000** jobs in November, far short of forecasts of 80,000–92,000, and September and October were revised down a combined 78,000, to 3,000 and 144,000 (BLS, Unusual Whales, Newsquawk). Unemployment slipped to **4.0%** from 4.1%, and average hourly earnings rose 0.2% on the month, below the 0.3% expected, and 3.0% on the year. Health care added 17,000 and manufacturing 13,000, while transportation and warehousing lost 13,000 and financial activities 5,000; the 12-month average gain is now 67,000. The rest of the week's data ran hot: ISM services at **55.8**, ISM manufacturing at 55.4, job openings at 7.74M and jobless claims at 181,000. A 25bp hike at the Fed's Dec 8–9 meeting stayed priced at about **93%** on Polymarket right after the report, from 94% Thursday, with 6% on a larger move (Unusual Whales); Kalshi had it at 95% Thursday evening. Stock futures edged up after the release, and the 10-year yield eased to about **5.05%**, down 3bp, at 8:33a (site feed). The Fed is in its quiet period. UMich sentiment follows at 10:00a, and Nvidia's delayed 10-Q is due today."
   },
   "days": [
     {
@@ -171,7 +171,7 @@
         {
           "time": "8:30a",
           "level": "high",
-          "text": "Nonfarm payrolls (Nov) est **90K** (FactSet 85K), prior 165K · unemployment est **4.1%**, prior 4.1% · avg hourly earnings est +0.3% m/m, 3.0% y/y (prior 0.4%, 3.1%)"
+          "text": "Nonfarm payrolls (Nov) **−6K** vs est 80–92K, Oct revised to 144K from 165K, Sep to 3K from 60K (−78K combined) · unemployment **4.0%** vs est 4.1% · avg hourly earnings +0.2% m/m vs est +0.3%, 3.0% y/y as expected · workweek 34.4 hrs, participation 61.8%"
         },
         {
           "time": "10:00a",
@@ -181,7 +181,8 @@
       ],
       "bmo": [],
       "amc": [],
-      "note": "Nvidia's delayed 10-Q is due · Abroad: RBI decision (25bp hike to 5.75% expected), Canada jobs report"
+      "note": "Nvidia's delayed 10-Q is due · Abroad: RBI decision (25bp hike to 5.75% expected), Canada jobs report",
+      "premarket": "8:38a: S&P futures **−0.4%**, Nasdaq 100 futures **−1.5%**, Dow futures +0.3%, a small bounce after a soft jobs report (S&P futures were −0.6% at 8:11a) · payrolls **−6K** vs est ~90K, unemployment 4.0% · 10Y **5.05%**, −3bp · WTI about **$82.2, −2.5%** · AI stocks slide on a WSJ report that OpenAI's revenue run rate is about 20% below its internal target: Nvidia down more than 4% at 8:11a, AMD and Micron over 3% · Kospi **−5.0%** (SK Hynix −6.2%, Samsung −6%), Nikkei about −2.6% · bitcoin near $51K–$52K"
     }
   ],
   "mood": {
@@ -222,11 +223,15 @@
   "stories": [
     {
       "title": "Bitcoin slides about 9% and cybersecurity stocks jump 13–14% after US agencies and big tech urge a fast move to quantum-resistant encryption.",
-      "body": "On Wednesday the NSA, CISA and the White House Office of the National Cyber Director said AI companies had disclosed \"discoveries\" affecting some cryptographic systems in use, while stressing there was no \"immediate and widespread threat,\" and urged a faster migration; the NSA told owners of national security systems to \"immediately accelerate\" post-quantum protections (CoinDesk, The Block). Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle backed the guidance, calling for NIST's post-quantum standards to be adopted \"as soon as possible\" (CoinDesk, Reuters via WHBL). Bitcoin fell as much as 11% to about **$52,200**, its lowest since 2024, and more than $2B of crypto positions were liquidated in 24 hours (CoinDesk, CoinGlass via The Block); it was about **$53.7K**, down roughly 9%, after the US close (site feed, Yahoo Finance). There is no public evidence the bitcoin network has been compromised (CoinDesk), and Coinbase CEO Brian Armstrong said in a \"Code Red\" note that \"there is no immediate threat\" (Yahoo Finance). Strategy closed **−15.5%** and Coinbase −9.9% (StockTitan), while Zscaler rose **14.3%**, Palo Alto 14.2%, CrowdStrike 13.5%, Cloudflare about 13% and Fortinet 11.4% (StockTitan, 24/7 Wall St., Motley Fool). SentinelOne added about 12% after hours on 22% revenue growth (StockTitan). Gold rose about 2.2% to roughly $3,760 (site feed, Kitco)."
+      "body": "On Wednesday the NSA, CISA and the White House Office of the National Cyber Director said AI companies had disclosed \"discoveries\" affecting some cryptographic systems in use, while stressing there was no \"immediate and widespread threat,\" and urged a faster migration; the NSA told owners of national security systems to \"immediately accelerate\" post-quantum protections (CoinDesk, The Block). Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle backed the guidance, calling for NIST's post-quantum standards to be adopted \"as soon as possible\" (CoinDesk, Reuters via WHBL). Bitcoin fell as much as 11% to about **$52,200**, its lowest since 2024, and more than $2B of crypto positions were liquidated in 24 hours (CoinDesk, CoinGlass via The Block); it was about **$53.7K**, down roughly 9%, after the US close (site feed, Yahoo Finance). There is no public evidence the bitcoin network has been compromised (CoinDesk), and Coinbase CEO Brian Armstrong said in a \"Code Red\" note that \"there is no immediate threat\" (Yahoo Finance). Strategy closed **−15.5%** and Coinbase −9.9% (StockTitan), while Zscaler rose **14.3%**, Palo Alto 14.2%, CrowdStrike 13.5%, Cloudflare about 13% and Fortinet 11.4% (StockTitan, 24/7 Wall St., Motley Fool). SentinelOne added about 12% after hours on 22% revenue growth (StockTitan). Gold rose about 2.2% to roughly $3,760 (site feed, Kitco). Overnight bitcoin extended its slide to about $51,000, down about 3%, and tested $50,000 (AP via BNN Bloomberg, CoinDesk, Newsquawk); it was about $52.3K at 8:48a (site feed)."
     },
     {
-      "title": "ISM services jumped to 55.8 and jobless claims fell to 181,000, a day before the November jobs report and a week before an expected Fed hike.",
-      "body": "The ISM services index rose to **55.8** in November from 54.5, above estimates of 54.5–54.6; business activity climbed to 59.4 and new orders to 61.9, while the employment gauge fell into contraction at **48.9** from 51.4 and prices paid eased to 68.5 from 73.0 (ISM via Kitco, FatTail). October factory orders rose 1.0% vs an expected 0.4% (FatTail). Initial jobless claims dropped to **181,000** in the week ended Nov 28 from a revised 191,000, below estimates of 192,000–195,000; continuing claims rose to 1.73M (Labor Department, ActionForex, AP via WSLS). ADP said private employers added 76,000 jobs in November, close to estimates, and October job openings rose to 7.74M, the most since May 2024 (ADP via StockTitan, BLS via Fat Tail). The 10-year Treasury yield held near **5.08%** Thursday (Yahoo Finance, site feed). Friday's November payrolls are expected at about **90,000** after October's 165,000, with unemployment at **4.1%** (Newsquawk, FXEmpire); Kalshi puts a print above 90,000 at about 50%. The Fed held at 3.75%–4% in October with two officials dissenting for a hike (JoltJournal). A 25bp hike on Dec 9 is priced at **95%** on Kalshi, with about 5% on a larger move; the Fed's quiet period means no policy speeches before the meeting.",
+      "title": "AI stocks slide before the open on a report that OpenAI's revenue run rate is about $50 billion, roughly 20% below its internal target.",
+      "body": "The Wall Street Journal reported that OpenAI ended November at an annualized revenue run rate of about **$50 billion**, roughly flat over two months and about 20% below its internal outlook, with part of the shortfall tied to a muted response to GPT-6.2 (Yahoo Finance, Newsquawk, TipRanks). OpenAI's IPO is now planned for 2027 (Yahoo Finance). Nvidia fell more than 4% before the open (AP via BNN Bloomberg), and AMD and Micron were each down more than 3% (Yahoo Finance); Anthropic, which listed in November, slipped about 3%. The selling started in Asia: the Kospi closed down **5.0%** with trading curbs triggered, as SK Hynix fell 6.2% and Samsung 6%, and the Nikkei lost about 2.6%, with Kioxia down 6% (Newsquawk, site feed, TipRanks). Nasdaq 100 futures were down **1.5%** at 8:38a while Dow futures were up 0.3% (site feed). Bill Gates also wrote to Congress that AI will soon be \"substantially better than people at most tasks\" (Yahoo Finance)."
+    },
+    {
+      "title": "Payrolls fell 6,000 in November and earlier months were revised down 78,000, but unemployment dipped to 4.0% and a Dec 9 hike stays priced.",
+      "body": "The economy lost **6,000** jobs in November vs forecasts of 80,000–92,000; October was cut to 144,000 from 165,000 and September to 3,000 from 60,000 (BLS, Unusual Whales). Unemployment fell to **4.0%** from 4.1% and the participation rate held at 61.8%; average hourly earnings rose 0.2% to $38.10, 3.0% from a year earlier. Health care (+17,000) and manufacturing (+13,000) gained, while couriers lost 22,000 and finance 5,000 (BLS). It follows a run of strong data: ISM services rose to **55.8** Thursday with new orders at 61.9, though its employment gauge fell to 48.9, and jobless claims dropped to 181,000 (ISM via Kitco, Labor Department). Futures bounced slightly after the release: SPY rose about 0.3% in the first minute (Unusual Whales) and the 10-year yield was about **5.05%**, down 3bp, at 8:33a (site feed). Polymarket priced a 25bp hike on Dec 9 at **93%** at 8:31a, with 6% on 50bp or more; Kalshi had 95% Thursday evening. The Fed held at 3.75%–4% in October with two dissents for a hike (JoltJournal).",
       "odds": [
         {
           "source": "kalshi",
@@ -234,19 +239,8 @@
           "prob": 95,
           "ticker": "KXFEDDECISION-26DEC-H25",
           "url": "https://kalshi.com/markets/kxfeddecision/fed-meeting/kxfeddecision-26dec"
-        },
-        {
-          "source": "kalshi",
-          "label": "November payrolls above 90K",
-          "prob": 50,
-          "ticker": "KXPAYROLLS-26NOV-T90000",
-          "url": "https://kalshi.com/markets/kxpayrolls"
         }
       ]
-    },
-    {
-      "title": "Samsara and DocuSign beat and raise after the close, Ulta lifts its outlook, and Veeva slides more than 7% on a flat Q4 guide.",
-      "body": "Samsara's revenue rose 30% to **$541.2M**, above the $515M estimate, with adjusted EPS of $0.24 vs $0.19 and ARR up 30% to $2.26B; it guided Q4 revenue to $547M–$549M and raised its full-year outlook (Samsara 8-K via secwatch, 24/7 Wall St., Panabee). DocuSign earned an adjusted **$1.25** a share vs $1.18 expected on revenue of $896.9M vs $888.8M and raised its full-year revenue and ARR growth guidance; shares rose about 2.6% after hours after falling 5.4% to $76.72 in the session (AskTraders). Ulta's EPS of **$5.90** topped the $5.67 estimate on sales up 7.8% to $3.08B, and it raised its full-year EPS guide to $29.05–$29.25 from $28.70–$29.00; shares were up 1.1% at 4:48p (AskTraders). Veeva's revenue rose 18% to $953.4M, but it guided Q4 revenue to $950M–$953M, about flat, and shares fell more than **7%** after hours (Motley Fool). SentinelOne rose about 12% after hours on revenue of $314.7M, up 22% (StockTitan). In the session, C3.ai fell about **34%** after withdrawing its fiscal 2027 guidance and DexCom 15.9% on a proposed Medicare policy for glucose monitors (Motley Fool, StockTitan). Before the open, Kroger earned an adjusted $1.23 and raised its guide, Dollar General's EPS rose 16% to $1.49, Hormel missed at $0.34 vs $0.37 and guided below consensus, and Salesforce was down about 10% after a soft Q4 outlook (Kroger, Business Wire, Newsquawk, Reuters via WHBL)."
     },
     {
       "title": "Huang told senators Nvidia chips are being smuggled and that he \"should have been more careful\"; Nvidia ended down 0.8%.",
@@ -918,6 +912,34 @@
     {
       "label": "Wallstreetcn via Longbridge · Tesla shareholders back pay, Denholm on SpaceX talks (Dec 3)",
       "url": "https://longbridge.com/en/news/307667522"
+    },
+    {
+      "label": "BLS · Employment Situation, November 2026 (Dec 4)",
+      "url": "https://www.bls.gov/news.release/empsit.nr0.htm"
+    },
+    {
+      "label": "Unusual Whales · November payrolls fall 6,000 vs 80,000 forecast; market and Polymarket reaction at 8:31a (Dec 4)",
+      "url": "https://unusualwhales.com/news/november-jobs-report-payrolls-fall-below-forecast-2026-12-04"
+    },
+    {
+      "label": "Newsquawk · Daily US Opening News, Dec 4 (Asia closes, OpenAI, crypto, Hormuz)",
+      "url": "https://www.newsquawk.com/headlines/newsquawk-daily-us-opening-news---4th-december-2026"
+    },
+    {
+      "label": "AP via BNN Bloomberg · US futures mixed as cryptocurrencies extend losses (Dec 4, 8:11a)",
+      "url": "https://www.bnnbloomberg.ca/markets/2026/12/04/us-futures-mixed-as-cryptocurrencies-extend-losses-ahead-of-november-jobs-report/"
+    },
+    {
+      "label": "TipRanks · Stock Market Today, Dec. 4: OpenAI revenue miss weighs (Asia closes)",
+      "url": "https://www.tipranks.com/news/stock-market-today-dec-4-markets-await-jobs-report-openai-revenue-miss-weighs-on-sentiment"
+    },
+    {
+      "label": "Yahoo Finance · Stock market today live blog, Fri Dec 4 (OpenAI report, pre-market movers)",
+      "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-jobs-090432413.html"
+    },
+    {
+      "label": "Market Brief site feed /api/live · ES, NQ, YM, 10Y, WTI, bitcoin, Kospi at Fri 12/4 8:33–8:48a",
+      "url": "https://marketbrief.kennykao.workers.dev/api/live"
     }
   ],
   "oddsAsOf": "Thu 12/3 close"
