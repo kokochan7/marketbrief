@@ -1,253 +1,200 @@
 {
   "edition": {
-    "weekStart": "2026-11-30",
-    "weekEnd": "2026-12-04",
-    "range": "November 30 – December 4, 2026",
+    "weekStart": "2026-12-07",
+    "weekEnd": "2026-12-11",
+    "range": "December 7 – 11, 2026",
     "kicker": "This week",
-    "updated": "2026-12-04T22:47:55Z",
-    "dataAsOf": "Fri 12/4 close"
+    "updated": "2026-12-06T23:55:00Z",
+    "dataAsOf": "Fri 12/4 close · Sun 12/6 evening futures"
   },
   "mainEvent": {
     "kicker": "The main event",
-    "title": "Fri 12/4 · Nvidia's late 10-Q and an OpenAI revenue report sink tech, leaving the S&P 500 flat for the week",
-    "body": "The S&P 500 fell **1.47%** Friday and the Nasdaq **2.37%**, erasing the week's gains: the S&P 500 ended the week down 0.42 points (−0.01%), the Nasdaq up 0.2%, the Dow down 0.03% and the Russell 2000 up about 0.8% (Yahoo Finance, Motley Fool). Nvidia slid **7.8%** to $138.81 after Semafor reported it would miss its 10-Q deadline; after the close it filed a late-filing notice saying it found **material weaknesses** in its internal controls, tied to the board's investigation of Jensen Huang, and that earlier control conclusions, including PwC's report on them, should no longer be relied on (TipRanks, The Circuitry). A Wall Street Journal report that OpenAI's revenue run rate is about 20% below its internal target also hit AI infrastructure names, and tech (XLK) lost 3.8% (site feed). Payrolls fell 6,000 in November and unemployment dipped to 4.0%, while UMich sentiment rose to a 10-month high of 55.7. The VIX jumped 17% to 21.67 (Cboe) and bitcoin broke below $50,000. Next up is the Fed's Dec 8–9 meeting: Kalshi gave a 25bp hike **96%** after the close (site feed)."
+    "title": "Wed 12/9 · The Fed is expected to raise rates to 4.00–4.25%, with the dot plot and Warsh's guidance for 2027 the real test",
+    "body": "All 93 economists in a Reuters poll expect a quarter-point hike at 2:00p Wednesday, the Fed's second this year, taking the target range to **4.00%–4.25%** from 3.75%–4% (Newsquawk, CMC Markets). Kalshi gives a 25bp hike **96%** Sunday evening and CME FedWatch about 95.6% (site feed, Stocktwits); Governor Waller has floated a 50bp move that markets largely dismiss, and Waller, Cook and Logan could dissent in favour of a bigger step (Newsquawk). The focus is the new dot plot and Chair Kevin Warsh's 2:30p press conference: futures price about two more hikes in 2027, down from three before Friday's payrolls drop, and AllianceBernstein's Eric Winograd said more than two would read as hawkish (Reuters via Kitco, regardsofwallstreet). President Trump said Thursday that rates should be lower \"because our country is strong\" (Politico via Times of Oman). November CPI follows at 8:30a Thursday, with headline seen flat to −0.1% on the month and core +0.2–0.3%. Broadcom and Adobe report after Wednesday's close, Costco Thursday, and government funding runs out at the end of Friday."
   },
   "days": [
     {
-      "date": "2026-11-30",
-      "label": "Mon 11/30",
-      "tag": "Cyber Monday, Chicago PMI",
+      "date": "2026-12-07",
+      "label": "Mon 12/7",
+      "tag": "Toll Brothers, overnight trading begins",
       "tone": "grey",
       "macro": [
         {
-          "time": "9:45a",
+          "time": "3:00p",
           "level": "low",
-          "text": "Chicago PMI (Nov) **57.4** vs est 54.2–55.0, prior 55.3"
-        },
-        {
-          "time": "10:30a",
-          "level": "low",
-          "text": "Dallas Fed manufacturing (Nov) 6.8 vs est 10.2, prior 13.4"
+          "text": "Consumer credit (Oct)"
         }
       ],
-      "bmo": [
-        "CHA"
-      ],
+      "bmo": [],
       "amc": [
-        "RBRK"
+        "TOL"
       ],
-      "note": "Fed in its pre-meeting quiet period · Spain: PP wins Sunday's election, PP + Vox above the 176-seat majority (provisional) · China's official manufacturing PMI 49.4 (prior 49.3), below 50 for a second month",
-      "result": "S&P 500 **+0.65%** (7,344.73), Nasdaq **+1.45%** (24,479.21), Dow +0.10% (50,823.73), Russell 2000 +0.03% (2,751.26) · November: S&P 500 −3.10%, Nasdaq −3.77%, Dow −1.83%, Russell 2000 −2.15%, the S&P's and Nasdaq's worst November since 2008 · AI names rebounded: Anthropic **+15.9%** to $106.45, Alphabet **+7.35%** to $295.16, Broadcom +3.8%, Nvidia +1.4% to $152.55, Western Digital +10.1%, Seagate +10.6% · software lagged after Amodei said Anthropic will replace many outside tools with in-house ones; Microsoft −1.2% · Summit Therapeutics **+92%** on a Phase 3 lung-cancer win over Keytruda, Palo Alto +10.1%, Cloudflare about +11–12%, Bloom Energy +18%; Tesla +3.4%, SpaceX +3.2% on merger reports · VIX **21.96**, −7.8% (Cboe) · 10Y about 4.93–4.95%, little changed; 2Y up about 5–6bp · Jan WTI about $82.5, −0.7%, down about 20% in November · gold about −0.2% to −0.6% · bitcoin about $58.7K, −2% · Chicago PMI 57.4 vs est 54.2–55.0 · after hours: Rubrik revenue $461.5M (+32%), non-GAAP EPS $0.27, raised full-year outlook; shares about −8% at 4:18p"
+      "note": "Fed in its pre-meeting quiet period · Nasdaq and NYSE Arca opened a 9:00p–4:00a overnight session Sunday night, the first exchange-run 23-hour trading in US stocks · Abroad: Japan Q3 GDP (2nd prelim), euro-area Q3 GDP (3rd est.), German factory orders",
+      "premarket": "Sun 6:23p: S&P 500 futures **+0.1%** (7,314), Nasdaq 100 futures **+0.3%**, Dow futures +0.1% · WTI $83.08, −0.1% · gold ≈ $3,827, +1.2% · bitcoin ≈ $46.2K (site feed) · CNBC: Nasdaq futures gain as traders wait for the Fed"
     },
     {
-      "date": "2026-12-01",
-      "label": "Tue 12/1",
-      "tag": "ISM, JOLTS, Marvell",
+      "date": "2026-12-08",
+      "label": "Tue 12/8",
+      "tag": "Fed meeting begins, Lululemon, SpaceX unlock",
       "tone": "orange",
       "macro": [
         {
-          "time": "9:45a",
+          "time": "6:00a",
           "level": "low",
-          "text": "S&P Global final manufacturing PMI (Nov) est 54.5, flash 54.5"
-        },
-        {
-          "time": "10:00a",
-          "level": "high",
-          "text": "ISM manufacturing (Nov) **55.4** vs est 54.9–55.2, prior 55.5 · prices paid 70.2 vs est 71.1, prior 75.2 · employment 54.2, highest since Aug 2022"
-        },
-        {
-          "time": "10:00a",
-          "level": "medium",
-          "text": "JOLTS job openings (Oct) **7.74M** vs est 7.33–7.5M, prior 7.53M, highest since May 2024 · construction spending (Oct) +1.7% vs est +0.7–0.8%, prior −1.9%"
-        }
-      ],
-      "bmo": [
-        "CPRT",
-        "NIO"
-      ],
-      "amc": [
-        "MRVL",
-        "CRDO",
-        "OKTA",
-        "MDB",
-        "NTAP",
-        "GTLB",
-        "TCOM",
-        "BOX"
-      ],
-      "note": "Huang sits for a closed-door interview with three House committees · auto sales (Nov) through the day",
-      "result": "S&P 500 **+0.81%** (7,404.20), Nasdaq **+1.31%** (24,800.05), Dow +0.22% (50,935.33), Russell 2000 +0.54% (2,766.06), a third straight gain for the S&P · ISM manufacturing **55.4** vs est 54.9–55.2 · JOLTS openings **7.74M** vs est 7.33–7.5M · construction spending +1.7% vs est +0.7–0.8% · 10Y **5.05%**, +13bp, back above 5% · Jan WTI settled **$86.41, +4.9%**, Feb Brent $94.79, +4.8%, after three tankers hit mines leaving Hormuz · VIX **19.26**, −12.3% (Cboe) · gold about −0.9% to $3,632 · bitcoin about $60K, +2% · chips and AI infrastructure led (XLK +2.3%): Bloom Energy **+18.1%** on a SpaceX data-center report, Cerebras +17.3%, Vertiv +7.5%, Corning +7.3%, Dell about +7%, Marvell +6.0% to $153.67, Nvidia about +3% on reports the White House is weighing a government stake, Anthropic +4.1% to $110.76, Tesla +2.6% to $424.46 · health care lagged (XLV −1.4%): Cardinal Health −5.5%, HCA about −5%; Rubrik −13.6% after its results · after hours: Marvell revenue $3.16B (+52%), adj. EPS $1.11 vs $1.10 est, Q4 guide $3.9B vs $3.75B est, shares down about 2–4%; Okta beat but guided Q4 EPS below est, about −8–9%; MongoDB beat and raised, about −6–7%; Credo revenue doubled to $540M, about −7–8%"
-    },
-    {
-      "date": "2026-12-02",
-      "label": "Wed 12/2",
-      "tag": "ADP, Salesforce, Snowflake",
-      "tone": "orange",
-      "macro": [
-        {
-          "time": "8:15a",
-          "level": "medium",
-          "text": "ADP private payrolls (Nov) **76K** vs est 75–80K, prior revised to 67K from 86K · education and health +40K, leisure +18K, manufacturing −5K"
-        }
-      ],
-      "bmo": [
-        "M",
-        "BMO",
-        "BNS",
-        "SIG",
-        "CBRL",
-        "DCI"
-      ],
-      "amc": [
-        "CRM",
-        "SNOW",
-        "FIVE",
-        "AEO",
-        "NTSK"
-      ],
-      "note": "Nvidia general counsel Tim Teter interviewed by House committees (closed-door) · Brazil Q3 GDP",
-      "result": "S&P 500 **−0.04%** (7,401.26), Nasdaq **−0.45%** (24,689.01), Dow **+0.63%** (51,257.32), Russell 2000 +0.55% (2,781.24) · rotation out of chips into defensives: health care (XLV) **+1.7%**, utilities +1.4%, staples +1.3%; tech (XLK) −0.9%, Philadelphia semiconductor index **−2.6%** · ADP private payrolls 76K vs est 75–80K · 10Y **5.08%**, +2–3bp · Jan WTI settled **$86.99, +0.7%**, Feb Brent $95.33, +0.6%, after two more tankers hit mines in Hormuz · VIX **18.38**, −4.6% (Cboe) · gold about **+1.6%** to $3,686 · bitcoin about $59.1K · MongoDB **−19.4%** to $270.88, Macy's about −15%, Ford −6.9% after a 704K-vehicle recall, NetApp −6.8%, Astera Labs −8.3%, Nvidia −3.2% to $151.72, Credo −3.4%; Marvell ended about flat (+0.2%) after a ~7% pre-market drop · Amgen +3.4%, Summit Therapeutics +17.9%, Moderna +5.9%, Humana +5.3%; Berkshire B +0.4% to $575.96 the day after Buffett's death · after hours: Salesforce adj. EPS $4.14 vs $3.45 est, revenue $11.63B vs $11.46B, but Q4 guide below est, shares about **−10%**; Snowflake product revenue +45% to $1.68B, about **+9%**; Five Below comps +15.9%, EPS $1.55, raised outlook; American Eagle revenue $1.43B vs $1.45B est; Netskope about +11%"
-    },
-    {
-      "date": "2026-12-03",
-      "label": "Thu 12/3",
-      "tag": "ISM services, Huang testifies",
-      "tone": "red",
-      "macro": [
-        {
-          "time": "7:30a",
-          "level": "low",
-          "text": "Challenger job cuts (Nov)"
+          "text": "NFIB small business optimism (Nov)"
         },
         {
           "time": "8:30a",
           "level": "medium",
-          "text": "Jobless claims **181K** vs est 192–195K, prior revised to 191K · 4-week avg 194K · continuing claims 1.73M vs est 1.71M, prior 1.686M"
+          "text": "Trade balance (Oct): deficit expected to widen sharply on record imports"
         },
         {
-          "time": "10:00a",
-          "level": "high",
-          "text": "Huang testifies before the Senate Banking Committee: \"Protecting America's AI Advantage: Oversight of U.S. Export Controls\" · said computers \"are being smuggled with our chips in them\" and \"I should have been more careful\""
-        },
-        {
-          "time": "10:00a",
-          "level": "high",
-          "text": "ISM services (Nov) **55.8** vs est 54.5–54.6, prior 54.5 · business activity 59.4, new orders 61.9, employment 48.9 (from 51.4), prices 68.5 (from 73.0) · factory orders (Oct) +1.0% vs est +0.4%, prior revised to +2.0%"
-        },
-        {
-          "time": "4:00p",
-          "level": "medium",
-          "text": "Tesla annual meeting at Giga Texas: Musk, Denholm and Straubel re-elected, say-on-pay approved (preliminary); no merger proposal on the ballot"
+          "time": "8:30a",
+          "level": "low",
+          "text": "Productivity and unit labor costs (Q3, revised)"
         }
       ],
       "bmo": [
-        "DG",
-        "KR",
-        "RY",
-        "TD",
-        "CM",
-        "HRL",
-        "PVH"
+        "AZO",
+        "SAIL",
+        "OLLI",
+        "ASO",
+        "THO",
+        "UNFI"
       ],
       "amc": [
-        "ULTA",
-        "DOCU",
-        "VEEV",
-        "IOT",
-        "GWRE",
-        "PATH",
-        "S",
-        "COO"
+        "LULU",
+        "SNPS",
+        "GME",
+        "AVAV",
+        "CASY",
+        "BRZE"
       ],
-      "note": "S&P Global final services PMI at 9:45a, est 54.7",
-      "result": "S&P 500 **+0.06%** (7,405.98), Nasdaq **+0.34%** (24,773.02), Dow −0.20% (51,156.87), ending its longest winning streak since May 2025, Russell 2000 about −0.1% (2,778.70, Yahoo Finance) · stocks recovered from a morning dip (S&P down as much as 0.6%) · ISM services **55.8** vs est 54.5–54.6, employment 48.9 · factory orders +1.0% vs est +0.4% · jobless claims 181K vs est 192–195K · 10Y about **5.08%**, little changed · Jan WTI settled **$84.36, −3.0%**, Feb Brent $92.94, −2.5%, on a 3.3M-barrel US crude build and record output · VIX **18.46**, +0.4% (Cboe) · gold about **+2.2%** to ~$3,760 · bitcoin about **−9%** to ~$53.7K on quantum-encryption fears · cybersecurity soared: Zscaler **+14.3%**, Palo Alto +14.2%, CrowdStrike +13.5%, Cloudflare about +13%, Fortinet +11.4%, Cisco +7.5% · tech (XLK) +1.8%, materials +1.2%; communication services −1.8%, energy −1.3%, financials −1.1% · Strategy **−15.5%**, Coinbase −9.9%, C3.ai about −34% after withdrawing its fiscal 2027 guidance, DexCom −15.9% on a proposed Medicare CGM policy, DocuSign −5.4% before its report, Meta −2.9%, Microsoft −2.0%, Nvidia −0.8% to $150.57 as Huang testified; Anthropic **+8.3%** to a record $121.04 · after hours: Samsara revenue $541.2M (+30%) vs $515M est, adj. EPS $0.24 vs $0.19, raised its full-year outlook; DocuSign adj. EPS $1.25 vs $1.18, revenue $896.9M vs $888.8M, raised guidance, about +2.6%; Ulta EPS $5.90 vs $5.67, raised its full-year EPS guide to $29.05–$29.25, +1.1% at 4:48p; Veeva guided Q4 revenue to $950M–$953M, about flat with Q3, down more than 7%; SentinelOne revenue $314.7M (+22%), about +12% at 4:13p"
+      "note": "FOMC two-day meeting begins · SpaceX's final lock-up expiry: up to about 798M shares become eligible for sale · EIA short-term energy outlook · Abroad: RBA decision (hold at 4.85% expected), China trade (Nov)"
     },
     {
-      "date": "2026-12-04",
-      "label": "Fri 12/4",
-      "tag": "Jobs report, Nvidia 10-Q delay",
+      "date": "2026-12-09",
+      "label": "Wed 12/9",
+      "tag": "Fed decision, Broadcom, Adobe",
+      "tone": "red",
+      "macro": [
+        {
+          "time": "10:00a",
+          "level": "medium",
+          "text": "Existing home sales (Nov) est **3.68M**, prior 3.75M · wholesale inventories (Oct, final)"
+        },
+        {
+          "time": "2:00p",
+          "level": "high",
+          "text": "**FOMC decision** and projections: 25bp hike to **4.00–4.25%** expected (all 93 in Reuters poll) · dot plot for 2027"
+        },
+        {
+          "time": "2:30p",
+          "level": "high",
+          "text": "Fed Chair Warsh press conference"
+        }
+      ],
+      "bmo": [
+        "CHWY",
+        "CPB"
+      ],
+      "amc": [
+        "AVGO",
+        "ADBE",
+        "MTN"
+      ],
+      "note": "Nvidia's delayed 10-Q is due by the end of its five-day extension · EIA crude inventories 10:30a · Abroad: Bank of Canada (25bp hike to 2.75% expected), RBNZ (25bp hike to 3.00% expected), China CPI (Nov)"
+    },
+    {
+      "date": "2026-12-10",
+      "label": "Thu 12/10",
+      "tag": "CPI, Costco, Huang at House Intel",
       "tone": "red",
       "macro": [
         {
           "time": "8:30a",
           "level": "high",
-          "text": "Nonfarm payrolls (Nov) **−6K** vs est 80–92K, Oct revised to 144K from 165K, Sep to 3K from 60K (−78K combined) · unemployment **4.0%** vs est 4.1% · avg hourly earnings +0.2% m/m vs est +0.3%, 3.0% y/y as expected · workweek 34.4 hrs, participation 61.8%"
+          "text": "**CPI (Nov)** est 0.0% to −0.1% m/m, 3.7% y/y (prior +0.4%, 3.7%) · core est +0.2–0.3% m/m, 2.9% y/y (prior +0.3%, 2.6%)"
         },
         {
-          "time": "10:00a",
+          "time": "8:30a",
           "level": "medium",
-          "text": "UMich sentiment (Dec prelim) **55.7** vs est 53.0–53.1, prior 51.5, a 10-month high · current conditions 50.8, expectations 58.8 · 1-yr inflation expectations 3.5% (prior 3.7%), long-run 3.2% (prior 3.3%)"
+          "text": "Jobless claims (week to Dec 5), prior 181K"
+        },
+        {
+          "time": "2:00p",
+          "level": "low",
+          "text": "Treasury budget statement (Nov)"
+        }
+      ],
+      "bmo": [
+        "CIEN",
+        "BIRK",
+        "UEC"
+      ],
+      "amc": [
+        "COST",
+        "PL",
+        "RH"
+      ],
+      "note": "Jensen Huang's closed-door session with the House Intelligence Committee · USDA WASDE at 12:00p · Abroad: SNB decision (hold at 0% expected), Turkey rate decision"
+    },
+    {
+      "date": "2026-12-11",
+      "label": "Fri 12/11",
+      "tag": "Government funding deadline",
+      "tone": "orange",
+      "macro": [
+        {
+          "time": "Midnight",
+          "level": "high",
+          "text": "Federal funding expires at the end of the day; a lapse would start Sat 12/12 · no US data scheduled"
         }
       ],
       "bmo": [],
       "amc": [],
-      "note": "Nvidia filed a late-filing notice for its 10-Q after the close (five-day extension) · Anthropic to join the Nasdaq-100 before the open on Dec 21 · Abroad: RBI decision, Canada jobs report",
-      "result": "S&P 500 **−1.47%** (7,297.07), Nasdaq **−2.37%** (24,186.78), Dow −0.77% (50,760.79), Russell 2000 about −0.2% (2,772.90, Yahoo Finance) · week: S&P 500 flat (−0.01%), Nasdaq +0.2%, Dow −0.03%, Russell 2000 about +0.8% · Nvidia **−7.8%** to $138.81 on a report it would miss its 10-Q deadline; after the close it filed a late notice citing **material weaknesses** in internal controls, and was about −2.7% at $135.08 after hours · AI names sank on a WSJ report that OpenAI's revenue is running about 20% below plan: CoreWeave **−12.2%**, Nebius −11.5%, Oracle −9.4%, AMD −8.0%, Broadcom −7.8%, Micron −4.5%, Microsoft −3.7%, Tesla −3.3%, SpaceX −4.9% · tech (XLK) **−3.8%**; health care +1.6%, real estate +1.1%, staples +1.0% · payrolls **−6K** vs est 80–92K, unemployment 4.0% · UMich sentiment **55.7** vs est 53.0, 1-yr inflation expectations 3.5% · VIX **21.67**, +17.4% (Cboe) · 10Y about **5.02%**, −5bp; 2Y about 4.81% · Jan WTI settled **$83.15, −1.4%**, Feb Brent $91.63, −1.4% · gold about +1.2% to ~$3,815 · bitcoin about **−10%** to ~$47.4K, lowest since Feb 2024; Strategy −9.2%, Coinbase −6.2% · gainers: SentinelOne **+20.0%** and DocuSign +15.1% after their results (Yahoo Finance), Ulta **+5.9%**, its best day in a year, Anthropic +4.1% to $126.00, Samsara +2.9%, Veeva +2.7%"
+      "note": "Abroad: UK GDP (Oct) est +0.1% m/m, IEA oil market report · Anthropic joins the Nasdaq-100 before the open on Dec 21"
     }
   ],
   "mood": {
-    "asOf": "Fri 12/4 close",
+    "asOf": "Fri 12/4 close (last week)",
     "fearGreed": {
       "score": 39.83,
       "label": "Fear",
-      "asOf": "Fri 12/4 5:24p",
+      "asOf": "Fri 12/4 close",
       "weekAgo": 29.46,
       "monthAgo": 34.17,
       "yearAgo": 36.03
     },
     "regime": {
-      "label": "Risk-off",
-      "tone": "red",
-      "text": "Tech sold off: Nvidia's 10-Q delay and a report that OpenAI's revenue is running about 20% below plan sent tech (XLK) down 3.8% and the Nasdaq down 2.37%, while health care, real estate and staples rose. Bitcoin broke below $50,000, the VIX jumped 17% to 21.67 and CNN's Fear & Greed slipped to 40 (Fear) from 47. The S&P 500 ended the week flat.",
+      "label": "Fragile",
+      "tone": "orange",
+      "text": "Last week the S&P 500 ended flat (−0.01%, 7,297.07), the Nasdaq rose 0.2%, the Dow slipped 0.03% and the Russell 2000 gained about 0.8%. Gains through Wednesday were wiped out Friday when Nvidia's late 10-Q and a report that OpenAI's revenue is running about 20% below plan sent the Nasdaq down 2.37%. Industrials (+3.1%), energy and utilities led the week; financials (−1.2%) lagged. CNN's Fear & Greed rose to 40 (Fear) from 29 a week earlier. Futures edged higher Sunday evening.",
       "url": "https://www.fool.com/coverage/stock-market-today/2026/12/04/stock-market-today-dec-4-nvidia-stock-sinks-8-as-sec-filing-fears-spark-a-semiconductor-sell-off/"
     },
     "vix": {
       "value": "21.67",
-      "label": "Jumped",
-      "tone": "red",
-      "text": "Fri 12/4 close, +3.21 (+17.39%) (Cboe) · 18.46 on Thu 12/3 · peaked at 35.89 on Fri 11/20"
+      "label": "Elevated",
+      "tone": "orange",
+      "text": "Fri 12/4 close (Cboe), +17% on the day after Friday's tech selloff, but down from 23.81 a week earlier (about −9% on the week)"
     },
     "breadth": {
-      "value": "Defensive",
-      "text": "Fri 12/4: 5 of 11 sector funds rose, led by health care (XLV) +1.6%, real estate +1.1% and staples +1.0%; tech (XLK) −3.8% and industrials −1.0% lagged (sector ETFs)"
+      "value": "Mixed",
+      "text": "Last week: 8 of 11 sector funds rose, led by industrials (XLI) +3.1%, energy +2.0% and utilities +1.6%; financials −1.2%, staples −0.1% and discretionary flat; S&P 500 (SPY) flat (site feed, week to Fri 12/4)"
     },
     "havens": {
       "value": "Gold, Treasuries",
-      "text": "Fri 12/4: gold rose about 1.2–1.3% to roughly $3,815–3,820 after dipping near $3,630 intraday (Yahoo Finance, site feed, HKEJ via Longbridge) · Treasuries rallied: 10Y about **5.02%**, −5bp (Yahoo Finance, CNBC via site feed); 2Y about 4.81% · dollar index ≈ 104.9, −0.1% (site feed) · bitcoin about $47.4K, −10% (site feed)"
+      "text": "Last week: Dec gold futures settled $3,756.40 Friday, **+3.2%** on the week (DTN via The Library); about $3,827 Sunday evening (site feed) · Treasuries: 10Y about **5.02%** Friday, up about 8bp on the week from 4.94%; 2Y about 4.81%, up about 12bp (Treasury par yields, Yahoo Finance) · dollar index ≈ 105.0 · bitcoin ≈ $46.2K Sunday evening, below $50K since Friday (site feed)"
     },
     "fedwatch": {
-      "text": "25bp hike in Dec ≈95% · 50bp ≈5% (CME FedWatch via Yahoo Finance)",
-      "asOf": "Tue 11/24"
+      "text": "25bp hike in Dec ≈95.6% (CME FedWatch via Stocktwits)",
+      "asOf": "Sun 12/6"
     }
   },
   "stories": [
     {
-      "title": "Nvidia fell 7.8%, then disclosed material weaknesses in its internal controls as it delayed its quarterly report.",
-      "body": "Shares fell as much as 9.3% after Semafor's Rohan Goswami reported Friday morning that Nvidia would miss its 10-Q deadline, and closed **−7.8%** at $138.81 on about 329M shares, roughly 70% above average (Motley Fool, HKEJ via Longbridge). After the close Nvidia filed a Form 12b-25 late notice for the quarter ended Oct 25, saying an independent board investigation opened Nov 8, covering Huang's relationships, possible policy or legal violations and potential export-control breaches, had found **material weaknesses**, including a weak tone at the top and relationships not reported under its code of conduct (TipRanks, The Circuitry). On Dec 3 it decided that management's fiscal 2026 control conclusions, PwC's report on them and the disclosure-control conclusions for the April and July quarters should no longer be relied on; it says no past financial statements were misstated and it intends to file within the five-day extension (The Circuitry). It is Nvidia's first late quarterly filing since 2006 (The Circuitry). Semafor also reported that at least one director urged Huang to resign before a November board meeting (Kiosk News). The stock was about **−2.7%** at $135.08 after hours (Yahoo Finance via site feed). Polymarket odds of Nvidia ending 2026 above $4T with Huang as CEO fell to about **17%** from 36% Thursday.",
-      "odds": [
-        {
-          "source": "polymarket",
-          "label": "Huang out as CEO again by Dec 31",
-          "prob": 5.2,
-          "slug": "jensen-huang-announced-resignation-or-removal-again-by-december-31-2026",
-          "url": "https://polymarket.com/event/jensen-huang-out-as-nvidia-ceo-again-byptptpt"
-        },
-        {
-          "source": "polymarket",
-          "label": "Nvidia above $4T at end of 2026 (Huang CEO)",
-          "prob": 16.7,
-          "slug": "jensen-huang-named-nvidia-ceo-and-nvidia-4t-end-of-2026-named-over",
-          "url": "https://polymarket.com/event/jensen-huang-named-nvidia-ceo-and-nvidia-market-cap-above-4t-end-of-2026"
-        }
-      ]
-    },
-    {
-      "title": "AI stocks sank on a report that OpenAI's revenue run rate is about $50 billion, roughly 20% below its internal target.",
-      "body": "The Wall Street Journal reported that OpenAI ended November at an annualized revenue run rate of about **$50 billion**, roughly flat since late September and about 20% below an internal fourth-quarter target, with part of the shortfall tied to a muted response to GPT-6.2 (Yahoo Finance, Kiplinger, Newsquawk). Names tied to OpenAI's spending took the biggest hits: CoreWeave closed **−12.2%**, Nebius −11.5% and Oracle, which signed a $300 billion data-center deal with OpenAI, −9.4%; AMD fell 8.0%, Broadcom 7.8%, Micron 4.5% and Microsoft 3.7% (Kiplinger, Motley Fool, Yahoo Finance). The Philadelphia chip index fell as much as 7.2% intraday (HKEJ via Longbridge), and the tech sector fund (XLK) lost **3.8%** while health care, real estate and staples gained (site feed). Anthropic bucked the slide, rising 4.1% to $126.00, and will join the Nasdaq-100 before the open on Dec 21 under the fast-entry rule (Yahoo Finance, Motley Fool). The selling began in Asia, where the Kospi fell **5.0%** and the Nikkei about 2.6% (Newsquawk, site feed). OpenAI's IPO is now planned for 2027 (Yahoo Finance)."
-    },
-    {
-      "title": "Payrolls fell 6,000 in November, but unemployment dipped to 4.0% and sentiment hit a 10-month high; a Dec 9 hike stays priced at about 96%.",
-      "body": "The economy lost **6,000** jobs in November vs forecasts of 80,000–92,000; October was cut to 144,000 from 165,000 and September to 3,000 from 60,000 (BLS, Unusual Whales). Unemployment fell to **4.0%** from 4.1% as people left the workforce, and average hourly earnings rose 0.2% on the month and 3.0% on the year (BLS, Kiplinger). The University of Michigan's sentiment index rose to **55.7** in early December from 51.5, above the 53.0 expected and the highest in 10 months, and year-ahead inflation expectations eased to 3.5% from 3.7% (Yahoo Finance, FinChannel). The rest of the week's data ran hot: ISM services 55.8, ISM manufacturing 55.4, job openings 7.74M and jobless claims 181,000. Treasuries rallied, with the 10-year yield down about 5bp to **5.02%** (Yahoo Finance, CNBC via site feed). Kalshi gave a 25bp hike at the Dec 8–9 meeting **96%** after the close (site feed), and an RSM economist said markets had \"already priced in a rate hike\" (Yahoo Finance). The Fed held at 3.75%–4% in October with two dissents for a hike (JoltJournal).",
+      "title": "The Fed is all but certain to hike Wednesday; the dot plot will show how many more hikes Warsh's Fed expects in 2027.",
+      "body": "A quarter-point increase to **4.00%–4.25%** would be the Fed's second hike of 2026, after September's first increase in three years and an October hold at 3.75%–4% (Reuters via Kitco). All 93 economists in a Reuters poll expect it, and nearly 60% see another hike after December, mostly by the end of March (Newsquawk). Traders expect about two more hikes in 2027, down from three before Friday's payrolls drop (regardsofwallstreet); CMC Markets puts market pricing at two to three. Core PCE rose 3.3% from a year earlier in October (Reuters via Kitco). Waller has floated a 50bp move, and he, Cook and Logan are possible dissents for a larger hike (Newsquawk). Warsh holds his press conference at 2:30p. Trump said Thursday that Warsh called him \"just to say hello\" and that rates should come down \"because our country is strong\" (Politico via Times of Oman).",
       "odds": [
         {
           "source": "kalshi",
@@ -255,752 +202,303 @@
           "prob": 96,
           "ticker": "KXFEDDECISION-26DEC-H25",
           "url": "https://kalshi.com/markets/kxfeddecision/fed-meeting/kxfeddecision-26dec"
+        },
+        {
+          "source": "polymarket",
+          "label": "Two Fed hikes in 2026",
+          "prob": 96.7,
+          "slug": "will-2-fed-rate-hikes-happen-in-2026-20260623190852891",
+          "url": "https://polymarket.com/event/how-many-fed-rate-hikes-in-2026-20260623190717369"
         }
       ]
     },
     {
-      "title": "Bitcoin broke below $50,000 for the first time since 2024, down about 10% Friday, as quantum-encryption fears deepened the crypto rout.",
-      "body": "Bitcoin fell as low as about **$47,400** on Coinbase, its lowest since February 2024 and roughly 62% below its October 2025 record above $126,000, taking its market value below $1 trillion (The Defiant, CryptoNews, Yahoo Finance); it was about $47.4K, down roughly 10% on the day, at 5:41p (site feed). The slide follows Wednesday's guidance from the NSA, CISA and the White House cyber office, backed by Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle, urging a fast move to quantum-resistant encryption after AI companies disclosed \"discoveries\" affecting some cryptographic systems, though officials stressed there was no immediate, widespread threat (CoinDesk, The Block). About $1.25B of leveraged positions were liquidated in 24 hours and the crypto Fear & Greed index fell to 6 (CryptoNews). Strategy closed **−9.2%** and Coinbase −6.2% (Yahoo Finance), after falling 15.5% and 9.9% Thursday. A group of bitcoin developers made quantum-resistant signatures their top priority, with proposals planned by the end of January (CryptoNews)."
+      "title": "November CPI lands Thursday, the morning after the Fed, with headline prices seen flat or lower and core inflation at its highest since May.",
+      "body": "Economists polled by Newsquawk and Trading Economics expect headline CPI **0.0%** on the month after October's 0.4%, and **3.7%** from a year earlier; the Dow Jones consensus is −0.1% (Stocktwits). Core is seen up 0.2% (Dow Jones: 0.3%) after three straight 0.3% gains, lifting the annual rate to **2.9%** from 2.6%, the highest since May (Newsquawk, Trading Economics). The Cleveland Fed's nowcast shows headline −0.06% and core +0.21% (regardsofwallstreet). CMC Markets warns that this year's shutdown disrupted data collection and may distort the annual comparisons. The report comes out at 8:30a with real earnings (BLS)."
     },
     {
-      "title": "Tesla shareholders re-elected Musk and Denholm; the chair says SpaceX merger talks are advancing but no deal has been reached.",
-      "body": "At Thursday's annual meeting at Giga Texas, shareholders re-elected Elon Musk, board chair Robyn Denholm and JB Straubel to three-year terms, approved the advisory vote on 2025 executive pay and ratified PwC as auditor, all on a preliminary basis; ISS and Glass Lewis had recommended against Denholm (Drive Tesla, Wallstreetcn via Longbridge). Denholm said merger \"negotiations are advancing\" but \"no agreement has been reached,\" and Tesla took no merger questions at the meeting; Musk has said he recused himself from the talks (Longbridge). Earlier Thursday CNBC's David Faber reported the two companies are in \"heated negotiations\" toward a deal \"prior to Christmas,\" with a combined value of about $3.6 trillion (Yahoo Finance). The Wall Street Journal first reported the all-stock merger talks, and a Tesla vote would need support from half of all outstanding shares (CNBC via KhanList, Bloomberg via Not a Tesla App). Tesla fell 3.3% Friday to $410.65 and SpaceX 4.9% to $132.01 in the tech selloff (Motley Fool quote bar). Polymarket odds of an official announcement by Dec 31 rose to about **62%** after Thursday's meeting, from 48.5%; Jan 31 odds were about 70.5%.",
+      "title": "Nvidia's delayed 10-Q is due by Wednesday, and Huang faces the House Intelligence Committee behind closed doors Thursday.",
+      "body": "Nvidia fell **7.8%** Friday to $138.81 after it filed a late notice for its quarterly report citing **material weaknesses** in internal controls tied to the board's investigation of Jensen Huang (FourWeekMBA, TechCrunch). The five-day SEC extension runs to **Dec 9**, Fed day; Nvidia says it intends to file within it but gave no date (FourWeekMBA via CNBC). On Thursday Huang meets the House Permanent Select Committee on Intelligence in a closed session \"cleared for classified discussions,\" chairman Rick Crawford said, after a Senate Banking hearing last week where Elizabeth Warren pressed him on chip sales to Megaspeed, the former company of suspected Chinese spy Alice Huang (FourWeekMBA, Gigantum). Commerce Secretary Howard Lutnick testifies on chip exports to Senate Banking on Dec 17. Polymarket odds of Huang leaving as CEO again by Dec 31 rose to about **17%** Saturday from about 5% before the filing.",
+      "odds": [
+        {
+          "source": "polymarket",
+          "label": "Huang out as CEO again by Dec 31",
+          "prob": 17.3,
+          "slug": "jensen-huang-announced-resignation-or-removal-again-by-december-31-2026",
+          "url": "https://polymarket.com/event/jensen-huang-out-as-nvidia-ceo-again-byptptpt"
+        }
+      ]
+    },
+    {
+      "title": "Broadcom and Adobe report Wednesday night, the first big AI tests since a report that OpenAI's revenue is running 20% below plan.",
+      "body": "Broadcom fell 7.8% Friday as the Wall Street Journal reported that OpenAI's annualized revenue has stalled near **$50 billion**, about 20% below its internal fourth-quarter target (Kiplinger, StockAnalysis). For its fiscal fourth quarter Broadcom guided to about **$34.8B** in revenue vs a $34.9B consensus, with EPS estimates of $3.82–3.89, and options imply a move of about 10% either way (regardsofwallstreet, CMC Markets, Stocktwits). It has beaten EPS estimates in seven of the last eight quarters (PreMarket Daily). Adobe guided to $6.80B–$6.85B in revenue and adjusted EPS of $6.30–$6.35, vs estimates near $6.83B–$6.97B and $6.33–$6.46, and has beaten for 12 straight quarters (regardsofwallstreet, PreMarket Daily). Synopsys reports Tuesday, Ciena Thursday morning. Polymarket gives Broadcom a **55%** chance of beating $3.89 and Adobe about a coin flip on $6.46."
+    },
+    {
+      "title": "Government funding runs out at the end of Friday, with Iran war limits and a stopgap's length still in dispute.",
+      "body": "None of the 12 annual spending bills had become law as of Nov 30, so Congress needs a stopgap by **Dec 11** to avoid a lapse starting Saturday, which would be the third shutdown of 2026 (IBTimes, Newsweek). The White House has reportedly suggested extending funding through March 31, while some Democrats prefer February, and Senate leaders are discussing a stopgap through March (Newsweek, regardsofwallstreet). The main sticking point is Democratic language barring funds for offensive operations against Iran without congressional approval; Sen. Susan Collins is exploring a compromise that funds replacing Pentagon munitions separately (IBTimes). White House requests for $5B for Golden Dome missile defense and more than $21B for two submarine programs also complicate talks (IBTimes). Polymarket put the odds of a shutdown by Dec 12 at about **23%** Sunday, down from about 30% in mid-November.",
+      "odds": [
+        {
+          "source": "polymarket",
+          "label": "Government shutdown by Dec 12",
+          "prob": 23,
+          "slug": "government-shutdown-by-december-12",
+          "url": "https://polymarket.com/event/government-shutdown-by"
+        }
+      ]
+    },
+    {
+      "title": "US stocks start trading 23 hours a day tonight, and SpaceX's last lock-up of about 798 million shares expires Tuesday.",
+      "body": "Nasdaq and NYSE Arca open an overnight session from **9:00p to 4:00a** Sunday through Thursday nights, with an 8:00–9:00p maintenance pause, for every exchange-listed stock, ADR and ETF; trades after 9:00p count toward the next day's trade date (Axios, 24/7 Wall St., Massive). Until now overnight trading ran on alternative venues, such as the one Robinhood uses, and was under 1% of an average day's volume as of August (Axios, 24/7 Wall St.). On Tuesday SpaceX's 180-day lock-up ends with up to **797.6 million** shares, about 5.9% of shares outstanding, becoming eligible for sale (TIKR, regardsofwallstreet). SpaceX fell 4.9% Friday to $132.01 and Tesla 3.3% to $410.65 (Motley Fool). Tesla chair Robyn Denholm said last week \"we have not yet reached agreement, and we cannot guarantee that we will\" on a SpaceX merger, after CNBC reported a push to agree terms before Christmas (The Verge via Shattered, StockAnalysis). Polymarket odds of an announcement by Dec 31 fell to about **41%** Sunday from 62% Thursday night.",
       "odds": [
         {
           "source": "polymarket",
           "label": "Tesla–SpaceX merger announced by Dec 31",
-          "prob": 62,
+          "prob": 40.5,
           "slug": "tesla-and-spacex-merger-officially-announced-by-december-31",
-          "url": "https://polymarket.com/event/tesla-and-spacex-merger-officially-announced-by-june-30"
-        },
-        {
-          "source": "polymarket",
-          "label": "Announced by Jan 31, 2027",
-          "prob": 70.5,
-          "slug": "tesla-and-spacex-merger-officially-announced-by-january-31-2027",
           "url": "https://polymarket.com/event/tesla-and-spacex-merger-officially-announced-by-june-30"
         }
       ]
-    },
-    {
-      "title": "Oil slipped 1.4% after the payrolls miss, but WTI ended the week flat as record US output offset tanker mine strikes in Hormuz.",
-      "body": "January WTI settled at **$83.15**, down $1.21 (−1.4%), and February Brent at **$91.63**, down $1.31 (−1.4%), a second daily loss as the payrolls miss added to demand worries (DTN via The Library, HKEJ via Longbridge). WTI still ended the week up 7 cents, snapping a four-week losing streak, and Brent gained 1.6% (DTN). The EIA said commercial crude inventories rose 3.3M barrels to 422.2M in the week ended Nov 27, a fourth straight build, and US output hit a record 14.09M barrels a day, while Strategic Petroleum Reserve stocks fell to the lowest since August 1982 (DTN, Wisevoter, OK Energy Today). That outweighed Gulf risk: Iran's Revolutionary Guards said another tanker exploded after hitting a sea mine leaving the Strait of Hormuz, after five tankers were hit earlier in the week (rallies.ai, Reuters via The Circuitry). Energy (XLE) edged up 0.1% Friday (site feed)."
     }
   ],
-  "earningsOdds": {},
+  "earningsOdds": {
+    "AZO": [
+      {
+        "source": "polymarket",
+        "kind": "beat",
+        "label": "Beats GAAP EPS est. $35.62",
+        "prob": 58.5,
+        "slug": "azo-quarterly-earnings-gaap-eps-12-08-2026-35pt62",
+        "url": "https://polymarket.com/event/azo-quarterly-earnings-gaap-eps-12-08-2026-35pt62"
+      }
+    ],
+    "LULU": [
+      {
+        "source": "polymarket",
+        "kind": "beat",
+        "label": "Beats GAAP EPS est. $1.13",
+        "prob": 49,
+        "slug": "lulu-quarterly-earnings-gaap-eps-12-09-2026-1pt13",
+        "url": "https://polymarket.com/event/lulu-quarterly-earnings-gaap-eps-12-09-2026-1pt13"
+      }
+    ],
+    "GME": [
+      {
+        "source": "polymarket",
+        "kind": "beat",
+        "label": "Beats non-GAAP EPS est. $0.37",
+        "prob": 15.5,
+        "slug": "gme-quarterly-earnings-nongaap-eps-12-07-2026-0pt37",
+        "url": "https://polymarket.com/event/gme-quarterly-earnings-nongaap-eps-12-07-2026-0pt37"
+      }
+    ],
+    "CHWY": [
+      {
+        "source": "polymarket",
+        "kind": "beat",
+        "label": "Beats non-GAAP EPS est. $0.19",
+        "prob": 93.1,
+        "slug": "chwy-quarterly-earnings-nongaap-eps-12-09-2026-0pt19",
+        "url": "https://polymarket.com/event/chwy-quarterly-earnings-nongaap-eps-12-09-2026-0pt19"
+      }
+    ],
+    "AVGO": [
+      {
+        "source": "polymarket",
+        "kind": "beat",
+        "label": "Beats non-GAAP EPS est. $3.89",
+        "prob": 55.5,
+        "slug": "avgo-quarterly-earnings-nongaap-eps-12-09-2026-3pt89",
+        "url": "https://polymarket.com/event/avgo-quarterly-earnings-nongaap-eps-12-09-2026-3pt89"
+      }
+    ],
+    "ADBE": [
+      {
+        "source": "polymarket",
+        "kind": "beat",
+        "label": "Beats non-GAAP EPS est. $6.46",
+        "prob": 52.5,
+        "slug": "adbe-quarterly-earnings-nongaap-eps-12-09-2026-6pt46",
+        "url": "https://polymarket.com/event/adbe-quarterly-earnings-nongaap-eps-12-09-2026-6pt46"
+      }
+    ]
+  },
   "sources": [
     {
-      "label": "Newsquawk · Week in Focus Nov 30th–Dec 4th 2026 (NFP, ISM, NVDA hearings, Spanish election)",
-      "url": "https://www.newsquawk.com/headlines/week-in-focus-nov-30th-dec-4th-2026-highlights-include-us-nfp-ism-pmis-nvda-hearings-and-the-spanish-election"
+      "label": "Newsquawk · Week in Focus Dec 7–11, 2026 (FOMC, US CPI, RBA, RBNZ, SNB, BoC, UK GDP; Reuters poll, consensus)",
+      "url": "https://www.newsquawk.com/headlines/week-in-focus-december-7-11th-2026---highlights-include-fomc-us-cpi-rba-rbnz-snb-boc-and-uk-gdp"
     },
     {
-      "label": "FXEmpire · The Week Ahead: Jobs Report Tests S&P 500 Index Rebound (calendar, consensus, earnings)",
-      "url": "https://www.fxempire.com/forecasts/article/the-week-ahead-jobs-report-tests-sp-500-index-rebound-1648021"
+      "label": "Newsquawk · Weekly economic release, Dec 7–11, 2026 (US release list)",
+      "url": "https://www.newsquawk.com/headlines/newsquawk-weekly-economic-release-7th-11th-december-2026"
     },
     {
-      "label": "The Rio Times · Key market events, week of Nov 30–Dec 4, 2026",
-      "url": "https://www.riotimesonline.com/key-market-events-for-the-week-of-november-30-december-4-2026/"
+      "label": "Trading Economics · Week Ahead, Dec 7 (CPI forecast, existing home sales est, trade balance)",
+      "url": "https://tradingeconomics.com/articles/12042026175734.htm"
     },
     {
-      "label": "JoltJournal · Economic calendar Nov 30 to Dec 4: jobs report week (release times)",
-      "url": "https://www.joltjournal.com/finance/economic-calendar-nov-30-jobs-report/"
+      "label": "CMC Markets · The week ahead: Fed meeting, US CPI, Broadcom earnings (Dec 4)",
+      "url": "https://www.cmcmarkets.com/en-gb/news-and-analysis/the-week-ahead-fed-meeting-us-cpi-broadcom-earnings"
     },
     {
-      "label": "The Company Chronicle · Week ahead for futures traders, Nov 29 (weekly futures moves, Fed odds, consensus)",
-      "url": "https://thecompanychronicle.com/story/week-ahead-for-futures-traders-november-29-2026"
+      "label": "Schaeffer's via Finviz · The week ahead: Fed meeting, Broadcom earnings (US data and earnings list)",
+      "url": "https://finviz.com/news/429896/the-week-ahead-fed-meeting-broadcom-earnings"
     },
     {
-      "label": "CNBC via KhanList · Nasdaq futures rise slightly as Wall Street tries to build on last week's bounce (Sun 11/29)",
-      "url": "https://khanlist.com/story/nasdaq-futures-rise-slightly-as-wall-street-tries-to-build-4a778546"
+      "label": "Scotiabank · Calendar of economic release dates, December 2026 (US release times)",
+      "url": "https://www.scotiabank.com/ca/en/about/economics/economics-publications/post.other-publications.calendar-of-economic-release-dates.calendar-of-economic-release-dates--december-2026-.html"
     },
     {
-      "label": "Market Brief site feed /api/live · ES, NQ, YM, WTI, gold, bitcoin at Sun 11/29 6:26p",
+      "label": "BLS · Release schedule, December 2026 (CPI and real earnings Dec 10 8:30a, productivity Dec 8)",
+      "url": "https://www.bls.gov/schedule/2026/12_sched_list.htm"
+    },
+    {
+      "label": "regardsofwallstreet · Stock market week ahead Dec 7–11 (times, guidance, Cleveland Fed nowcast, SpaceX lock-up, funding deadline)",
+      "url": "https://www.regardsofwallstreet.com/news/stock-market-week-ahead-december-7-2026"
+    },
+    {
+      "label": "Reuters via Kitco · Wall St Week Ahead: Fed outlook set to test stocks' rebound (Dec 4)",
+      "url": "https://www.kitco.com/news/off-the-wire/2026-12-04/wall-st-week-ahead-fed-interest-rate-outlook-set-test-us-stock-markets"
+    },
+    {
+      "label": "Stocktwits via TradingView · What to expect this week: AVGO, GME, ADBE, LULU, COST, Fed, CPI (CME FedWatch, Dow Jones CPI consensus)",
+      "url": "https://www.tradingview.com/news/stocktwits:08ebd8e31094b:0-what-to-expect-in-markets-this-week-avgo-gme-adbe-lulu-cost-earnings-fed-meeting-cpi-and-more/"
+    },
+    {
+      "label": "Gigantum · A higher-stakes Fed meeting, chip earnings and more Nvidia fallout (Dec 6)",
+      "url": "https://gigantum.net/article/news/business/3f1b8034487d35"
+    },
+    {
+      "label": "Politico via Times of Oman · Trump urges lower interest rates ahead of Fed meeting (Dec 3 remarks)",
+      "url": "https://timesofoman.com/article/179918-trump-urges-lower-interest-rates-ahead-of-federal-reserve-meeting"
+    },
+    {
+      "label": "StockTitan · Earnings calendar for the week of December 7, 2026",
+      "url": "https://www.stocktitan.net/articles/earnings-calendar-week-of-december-7-2026"
+    },
+    {
+      "label": "Earnings Whispers · Most anticipated earnings, Dec 7–11, 2026",
+      "url": "https://www.earningswhispers.com/calweek/20261207"
+    },
+    {
+      "label": "PreMarket Daily · Fed decision and Broadcom earnings headline the week ahead (EPS/revenue consensus)",
+      "url": "https://premarketdaily.com/2026/12/06/fed-decision-and-broadcom-earnings-headline-a-defining-week-ahead/"
+    },
+    {
+      "label": "JournalArta · Stocks to watch: Broadcom and Costco as the Fed meets (Fri closes, report timing)",
+      "url": "https://journalarta.com/en/2026/12/06/stocks-to-watch-this-week-broadcom-and-costco-as-fed-meets"
+    },
+    {
+      "label": "StockAnalysis · OpenAI trails its internal Q4 revenue targets as run rate stalls near $50B",
+      "url": "https://stockanalysis.com/news/openai-trails-q4-revenue-targets/"
+    },
+    {
+      "label": "FourWeekMBA · Nvidia's week ahead: 10-Q deadline on Fed day, then Congress",
+      "url": "https://fourweekmba.com/ai-nvidias-week-ahead-10-q-deadline-on-fed-day-then-congress/"
+    },
+    {
+      "label": "TechCrunch · In new SEC filing, Nvidia faults its own bosses as Huang probe continues (Dec 4)",
+      "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/"
+    },
+    {
+      "label": "IBTimes · Congress faces Dec 11 shutdown deadline with Iran war funding limits in dispute (Dec 1)",
+      "url": "https://www.ibtimes.co.uk/congress-shutdown-deadline-iran-war-funding-dispute-1836057"
+    },
+    {
+      "label": "Newsweek · US government shutdown December deadline (Nov 30)",
+      "url": "https://newsweek.com/us-government-shutdown-december-deadline-12778991"
+    },
+    {
+      "label": "Axios · Overnight stock trading is coming: what to know (Dec 4)",
+      "url": "https://axios.com/2026/12/04/overnight-trading-stocks-sec"
+    },
+    {
+      "label": "24/7 Wall St. · Nasdaq and NYSE Arca set to launch 23-hour stock trading on Dec 6",
+      "url": "https://247wallst.com/investing/2026/11/30/nasdaq-and-nyse-arca-are-set-to-launch-23-hour-stock-trading-on-dec-6/"
+    },
+    {
+      "label": "Massive · US equities move to 23/5 trading on Dec 6, 2026 (session hours, trade dates)",
+      "url": "https://massive.com/blog/us-equities-move-to-23-5-trading"
+    },
+    {
+      "label": "TIKR · Will 798 million unlocked SpaceX shares on Dec 8 swamp Starship's catch?",
+      "url": "https://www.tikr.com/blog/will-798-million-unlocked-spacex-shares-on-december-8-swamp-starships-catch"
+    },
+    {
+      "label": "StockAnalysis · Tesla and SpaceX aim to agree merger terms before Christmas (Dec 3)",
+      "url": "https://stockanalysis.com/news/tesla-spacex-merger-terms-before-christmas/"
+    },
+    {
+      "label": "Shattered · Tesla–SpaceX merger talks: two special committees, no agreement (Denholm quote via The Verge)",
+      "url": "https://shattered.io/tesla-spacex-merger-talks-two-special-committees-no-agreement-dec-5/"
+    },
+    {
+      "label": "DTN via The Library · Oil holds Friday's settlement into the reopen as the Fed week begins (weekly oil and gold, week-ahead times, Dec 6)",
+      "url": "https://thelibraryestate.com/futures-options-market-report-oil-holds-fridays-settlement-into-tonights-reopen-as-the-fed-week-begins-dec-6-2026/"
+    },
+    {
+      "label": "Al Jazeera · Why are attacks intensifying in the Strait of Hormuz? (Dec 4)",
+      "url": "https://www.aljazeera.com/news/2026/12/4/why-are-attacks-intensifying-in-the-strait-of-hormuz-and-whats-next"
+    },
+    {
+      "label": "CNBC via MyAllies · Nasdaq futures rise as investors await Fed decision (Sun 12/6 evening)",
+      "url": "https://news.apps.myallies.com/article/641673/nasdaq-futures-rise-as-investors-await-federal-reserve-rate-decision-and"
+    },
+    {
+      "label": "Market Brief site feed /api/live · ES, NQ, YM, WTI, gold, bitcoin, DXY at Sun 12/6 6:23–6:33p; CNN Fear & Greed (Fri 12/4)",
       "url": "https://marketbrief.kennykao.workers.dev/api/live"
     },
     {
-      "label": "StockTitan · Earnings calendar for the week of November 30, 2026",
-      "url": "https://www.stocktitan.net/articles/earnings-calendar-week-of-november-30-2026"
+      "label": "Market Brief site feed /api/mood · Kalshi Fed odds (Sun 12/6 6:38p), sector ETF week % (week to Fri 12/4)",
+      "url": "https://marketbrief.kennykao.workers.dev/api/mood"
     },
     {
-      "label": "Earnings Whispers · Most anticipated earnings, Nov 30–Dec 4, 2026",
-      "url": "https://www.earningswhispers.com/calweek/20261130"
-    },
-    {
-      "label": "Traders Agency · OPEC+ defers 2027 oil quota decision to June (Nov 29)",
-      "url": "https://tradersagency.com/blog/opec-defers-2027-oil-quota-decision-to-june-after-reports-signaled-unchanged-targets"
-    },
-    {
-      "label": "AP via ABC News · Pakistan to send troops to Saudi Arabia after Houthi attacks (Nov 29)",
-      "url": "https://abcnews.com/International/wireStory/pakistan-send-troops-saudi-arabia-bolster-defenses-houthi-138510541"
-    },
-    {
-      "label": "GameBeacon · Jensen Huang Senate hearing: date, time and how to watch",
-      "url": "https://gamebeacon.co/jensen-huang-congress-senate-hearing-how-to-watch/"
-    },
-    {
-      "label": "The National · White House official defends Huang's reinstatement (Nov 29)",
-      "url": "https://www.thenationalnews.com/news/us/2026/11/29/jensen-huang-nvidia-kevin-hassett/"
-    },
-    {
-      "label": "FourWeekMBA · Nvidia holds its 10-Q; due Dec 4",
-      "url": "https://fourweekmba.com/ai-nvidia-holds-its-10-q-after-9-same-day-filings-due-dec-4/"
-    },
-    {
-      "label": "JBizNews · SpaceX and Tesla are reported to be nearing a merger (Nov 29)",
-      "url": "https://jbiznews.com/spacex-and-tesla-are-reported-to-be-nearing-a-merger/"
-    },
-    {
-      "label": "Not a Tesla App · Tesla and SpaceX merger could be announced in December (Bloomberg report)",
-      "url": "https://www.notateslaapp.com/news/5010/tesla-and-spacex-merger-could-be-announced-in-december-report"
-    },
-    {
-      "label": "Not a Tesla App · Tesla 2026 shareholder meeting: what's on the ballot",
-      "url": "https://www.notateslaapp.com/news/4943/tesla-2026-shareholder-meeting-whats-on-the-ballot"
-    },
-    {
-      "label": "The Boston Report · Adobe: Black Friday online sales hit record $13.1B",
-      "url": "https://thebostonreport.com/2026/11/29/adobe-black-friday-online-sales-record-13-1-billion-2026"
-    },
-    {
-      "label": "The Boston Report · Cyber Monday 2026: Adobe forecasts record $15.1B",
-      "url": "https://thebostonreport.com/2026/11/29/cyber-monday-2026-adobe-forecast-15-1-billion"
-    },
-    {
-      "label": "Euronews · Spain's Popular Party wins election, secures majority with Vox (Nov 29)",
-      "url": "https://www.euronews.com/2026/11/29/spains-popular-party-wins-election-secures-majority-with-far-right-vox"
-    },
-    {
-      "label": "Spain in English · PP wins Spain's general election as Vox surge gives right an absolute majority",
-      "url": "https://www.spainenglish.com/2026/11/30/pp-wins-spains-general-election-as-vox-surge-gives-right-an-absolute-majority/"
-    },
-    {
-      "label": "US Treasury · Daily par yield curve rates, November 2026",
-      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202611"
+      "label": "US Treasury · Daily par yield curve rates, 2026 (2Y/10Y through Dec 3; Nov 27 base)",
+      "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value=2026"
     },
     {
       "label": "Kalshi · Fed decision in Dec 2026 (KXFEDDECISION-26DEC)",
       "url": "https://kalshi.com/markets/kxfeddecision/fed-meeting/kxfeddecision-26dec"
     },
     {
-      "label": "Kalshi · Jobs numbers in Nov 2026 (KXPAYROLLS-26NOV)",
-      "url": "https://kalshi.com/markets/kxpayrolls"
+      "label": "Polymarket · How many Fed rate hikes in 2026?",
+      "url": "https://polymarket.com/event/how-many-fed-rate-hikes-in-2026-20260623190717369"
     },
     {
-      "label": "Polymarket · Fed decision in December 2026",
-      "url": "https://polymarket.com/event/fed-decision-in-december-20260729232808632"
-    },
-    {
-      "label": "Polymarket · Tesla and SpaceX merger officially announced by…?",
-      "url": "https://polymarket.com/event/tesla-and-spacex-merger-officially-announced-by-june-30"
+      "label": "Polymarket · Government shutdown by…? (Dec 12 market, Sun 12/6)",
+      "url": "https://polymarket.com/event/government-shutdown-by"
     },
     {
       "label": "Polymarket · Jensen Huang out as Nvidia CEO again by…?",
       "url": "https://polymarket.com/event/jensen-huang-out-as-nvidia-ceo-again-byptptpt"
     },
     {
-      "label": "Palma Futures · Sunday recap and week ahead (weekly moves, SOX, VIX)",
-      "url": "https://palmafutures.substack.com/p/sunday-post-recap-and-week-ahead-6d7"
+      "label": "Polymarket · Tesla and SpaceX merger officially announced by…?",
+      "url": "https://polymarket.com/event/tesla-and-spacex-merger-officially-announced-by-june-30"
     },
     {
-      "label": "CNN · Fear & Greed index",
-      "url": "https://www.cnn.com/markets/fear-and-greed"
-    },
-    {
-      "label": "Vista Partners · Weekly market summary, week ending Nov 27, 2026 (Fri closes, VIX, 10Y, gold, oil)",
-      "url": "https://vistapglobal.com/weekly-market-summary-stocks-stage-a-sharp-rebound-in-a-thanksgiving-holiday-shortened-week-ending-november-27-2026-ant-bby-eprx-gap-googl-ko-modd-mo-nvda-ser-sndk-skhy-spcx-wmt/"
-    },
-    {
-      "label": "AP via Political.org · Stocks surge in holiday-shortened session (Nov 27 closes, weekly changes, yields, oil)",
-      "url": "https://political.org/2026/11/27/stocks-surge-in-holiday-shortened-session-dow-gains-592-points-nasdaq-jumps-2-3/"
-    },
-    {
-      "label": "Cboe · VIX (Nov 30 close 21.96)",
-      "url": "https://www.cboe.com/tradable-products/vix/"
-    },
-    {
-      "label": "Bloomberg via Rigzone · Oil swings with rising Middle East attacks in focus (Nov 27 settles)",
-      "url": "https://www.rigzone.com/news/oil_swings_with_rising_me_attacks_in_focus-27-nov-2026-185191-article"
-    },
-    {
-      "label": "Political.org · Oil posts first weekly gain of November (Nov 27)",
-      "url": "https://political.org/2026/11/27/oil-posts-first-weekly-gain-of-november-as-attacks-on-tankers-and-saudi-facilities-revive-supply-fears/"
-    },
-    {
-      "label": "JBizNews · Dow futures +113, Nasdaq-100 futures +0.95% on Cyber Monday (6:38a futures, Asia closes)",
-      "url": "https://jbiznews.com/dow-futures-point-to-a-113-point-gain-nasdaq-100-futures-up-0-95-as-wall-street-opens-cyber-monday-after-last-weeks-rally/"
-    },
-    {
-      "label": "Forbes · Stock futures rise as AI shares extend recovery, Nvidia dips (Nov 30 pre-market movers)",
-      "url": "https://www.forbes.com/sites/siladityaray/2026/11/30/stock-futures-rise-as-ai-shares-extend-recovery-but-nvidia-dips-ahead-of-ceo-congressional-testimony/"
-    },
-    {
-      "label": "Korea Times · Seoul stocks surge more than 6% on stabilization fund hopes (Nov 30)",
-      "url": "https://www.koreatimes.co.kr/economy/others/20261130/seoul-stocks-surge-more-than-6-on-foreign-buying-stabilization-fund-hopes"
-    },
-    {
-      "label": "Finexus · Asia markets: Kospi jumps, Nikkei reclaims 60,000 (Nov 30)",
-      "url": "https://api.finexus.net/api/news/earnings/130496/html"
-    },
-    {
-      "label": "Xinhua · China's manufacturing PMI edges up to 49.4 in November",
-      "url": "https://english.news.cn/20261130/1e10788f7b2c41d5b7074293f7ad66a1/c.html"
-    },
-    {
-      "label": "Chagee · Third quarter 2026 unaudited financial results (via StockTitan)",
-      "url": "https://www.stocktitan.net/news/CHA/chagee-announces-third-quarter-2026-unaudited-financial-bacy0hfr49du.html"
-    },
-    {
-      "label": "Vista Partners · Stocks rally into month end, Nov 30 (closes, VIX, movers, Amodei essay)",
-      "url": "https://vistapglobal.com/stocks-rally-into-month-end-november-30-2026-nasdaq-jumps-1-45-as-ai-trade-rebounds-summit-therapeutics-soars-and-cybersecurity-climbs-on-way-to-jobs-data-ant-eprx-googl-modd-mu-nflx-n/"
-    },
-    {
-      "label": "Motley Fool · Stock market today, Nov 30: S&P 500 and Nasdaq post worst November since 2008",
-      "url": "https://www.fool.com/coverage/stock-market-today/2026/11/30/stock-market-today-nov-30-ai-stocks-rebound-but-s-and-p-500-and-nasdaq-post-worst-november-since-2008/"
-    },
-    {
-      "label": "Motley Fool · Alphabet jumps 7.35% (Nov 30 close)",
-      "url": "https://www.fool.com/coverage/stock-market-today/2026/11/30/stock-market-today-nov-30-alphabet-jumps-7-35-as-investors-rotate-back-into-ai-linked-mega-caps/"
-    },
-    {
-      "label": "Fox Business · Stocks end final trading session of November higher (Nov 30 closes)",
-      "url": "https://www.foxbusiness.com/markets/stocks-11-30-2026"
-    },
-    {
-      "label": "The Company Chronicle · Stocks close Nov 30 (closes, November changes, VIX, yields, WTI)",
-      "url": "https://thecompanychronicle.com/story/stocks-close-sp500-up-0-6-percent-nasdaq-1-4-percent-vix-falls-to-22-november-30-2026"
-    },
-    {
-      "label": "investingLive · Americas FX news wrap 30 Nov (closes, Russell 2000, yields, gold, Dallas Fed)",
-      "url": "https://investinglive.com/news/investinglive-americas-fx-news-wrap-30-nov-ai-stocks-lift-nasdaq-as-the-dollar-and-yields-rise/"
-    },
-    {
-      "label": "StockTitan · Stock market today live, Nov 30 (closing moves, Rubrik after hours)",
-      "url": "https://www.stocktitan.net/articles/stock-market-today-live-november-30-2026"
-    },
-    {
-      "label": "Breitbart · Chicago business activity picks up in November (MNI Chicago PMI 57.4)",
-      "url": "https://www.breitbart.com/economy/2026/11/30/chicago-business-activity-picks-up-in-november-beating-forecasts/"
-    },
-    {
-      "label": "Rubrik · Third quarter fiscal 2027 results (via StockTitan)",
-      "url": "https://www.stocktitan.net/news/RBRK/rubrik-reports-third-quarter-fiscal-year-2027-financial-appdclf7dbed.html"
-    },
-    {
-      "label": "SSBCrack · Google stock rises as it plans to turn Search into a personal AI agent (Nov 30)",
-      "url": "https://news.ssbcrack.com/google-stock-rises-as-it-plans-to-turn-search-into-a-personal-ai-agent/"
-    },
-    {
-      "label": "Reuters via Yahoo Finance · Oil heads for first monthly loss in five (Nov 30)",
-      "url": "https://finance.yahoo.com/markets/commodities/articles/oil-heads-first-monthly-loss-041909534.html"
-    },
-    {
-      "label": "NIO · Unaudited third quarter 2026 financial results (6-K exhibit, SEC)",
-      "url": "https://www.sec.gov/Archives/edgar/data/0001736541/000110465926133029/tm2630826d1_ex99-1.htm"
-    },
-    {
-      "label": "AnalystLens · Copart 8-K: Q1 fiscal 2027 results (Dec 1)",
-      "url": "https://www.analystlens.com/stocks/cprt/8k/2026-12-01"
-    },
-    {
-      "label": "Trend & Ticker · Copart Q1 net income falls 19% (Dec 1)",
-      "url": "https://trendandticker.com/news/markets/autos/2026-12-01/copart-cprt-q1-net-income-falls-19-percent-acv-buyback"
-    },
-    {
-      "label": "Reuters via WHTC · Wall St futures gain as AI stocks extend recovery (Dec 1, 7:20a futures, movers)",
-      "url": "https://whtc.com/2026/12/01/wall-st-futures-gain-as-ai-stocks-extend-recovery/"
-    },
-    {
-      "label": "Yahoo Finance · Stock market today live, Dec 1 (futures, oil, Houthi attacks, calendar)",
-      "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-1-dow-sp-500-nasdaq-nvidia-091513322.html"
-    },
-    {
-      "label": "PreMarket Daily · Senate hearing puts Huang under the spotlight as oil surges (Dec 1)",
-      "url": "https://premarketdaily.com/2026/12/01/senate-hearing-puts-huang-under-the-spotlight-as-oil-surges/"
-    },
-    {
-      "label": "AP via KSAT · Asian shares are mixed after technology stocks led gains (Dec 1)",
-      "url": "https://www.ksat.com/business/2026/12/01/asian-shares-are-mixed-after-technology-stocks-led-gains-on-wall-street/"
-    },
-    {
-      "label": "TokenPost · U.S. 10-year Treasury yield returns above 5% (Dec 1)",
-      "url": "https://www.tokenpost.com/news/investing/66059"
-    },
-    {
-      "label": "Global Eye 24 · US 10-year Treasury yield back above 5% (Dec 1)",
-      "url": "https://globaleye24.com/news/us-10-year-treasury-yield-back-above-5-pct-4012"
-    },
-    {
-      "label": "AP via The Library · US markets closing report (Dec 1, index closes, movers)",
-      "url": "https://thelibraryestate.com/united-states-markets-closing-report-nasdaq-leads-a-higher-close-as-chip-and-ai-names-surge-and-oil-jumps-dec-1-2026/"
-    },
-    {
-      "label": "Vista Partners · Stock market today, Dec 1 (closing scorecard: indexes, 10Y, VIX, gold, bitcoin, movers)",
-      "url": "https://vistapglobal.com/wall-street-opens-december-higher-as-ai-rebound-lifts-the-nasdaq-1-3-and-the-10-year-yield-tops-5-amd-ant-be-cbrs-eprx-hood-modd-nvda-pltr-ser-spcx-tsla/"
-    },
-    {
-      "label": "Motley Fool · Stock market today, Dec 1 (close, movers)",
-      "url": "https://www.fool.com/coverage/stock-market-today/2026/12/01/stock-market-today-dec-1-stocks-roar-back-after-a-brutal-november-is-wall-street-setting-up-for-a-december-rally/"
-    },
-    {
-      "label": "Unusual Whales · Nvidia leads chip rebound as stocks rise for a third day (Dec 1, movers, sectors, after hours)",
-      "url": "https://unusualwhales.com/news/stock-market-close-nvidia-chip-rebound-third-day-2026-12-01"
-    },
-    {
-      "label": "Cboe · VIX index (Dec 1 close)",
-      "url": "https://www.cboe.com/tradable-products/vix"
-    },
-    {
-      "label": "Fat Tail · ISM manufacturing 55.4; October JOLTS openings 7.74M (Dec 1)",
-      "url": "https://fattail.ai/ism-manufacturing-nov-jolts-oct-dec-9-hike/"
-    },
-    {
-      "label": "uCapital · US ISM manufacturing PMI at 55.4 in November (Dec 1)",
-      "url": "https://ucapital.com/en/news/macro/us-ism-manufacturing-pmi-november-55-4-6b0ee753c884248cf7d0029f"
-    },
-    {
-      "label": "Tilt · US job openings hit 2-year high as manufacturing data beats (Dec 1)",
-      "url": "https://tilt.now/news/story/2026-12-01-us-job-openings-hit-2-year-high-as-manufacturing-data-beats-0cp9st0cw2rsmaefhusql7r9t"
-    },
-    {
-      "label": "The Circuitry (Reuters) · Brent settles at $94.79, WTI at $86.41 (Dec 1)",
-      "url": "https://thecircuitry.to/article/brent-settles-at-9479-and-wti-at-8641-as-oil-jumps-nearly-5-mx57s6w6"
-    },
-    {
-      "label": "US News America (Bloomberg) · Hormuz tanker attacks lift oil nearly 5% (Dec 1)",
-      "url": "https://usnewsamerica.com/brent-settles-at-94-79-and-wti-at-86-41-as-hormuz-tanker-attacks-lift-oil-nearly-5/"
-    },
-    {
-      "label": "TheStreet · Marvell Q3 fiscal 2027 earnings live updates (Dec 1)",
-      "url": "https://www.thestreet.com/latest-news/marvell-technology-mrvl-stock-q3-2027-earnings-call-updates"
-    },
-    {
-      "label": "Motley Fool · Marvell surges 6% ahead of earnings (Dec 1)",
-      "url": "https://www.fool.com/coverage/stock-market-today/2026/12/01/stock-market-today-dec-1-marvell-technology-surges-6-ahead-of-earnings-on-ai-infrastructure-demand/"
-    },
-    {
-      "label": "Conservative Daily News · Marvell posts a record $3.16B quarter, stock slips after hours (Dec 1)",
-      "url": "https://conservativedailynews.com/2026/12/marvell-posts-a-record-3-16-billion-quarter-but-its-stock-slips-after-hours/"
-    },
-    {
-      "label": "Investing.com · MongoDB shares trade lower despite strong Q3 report (Dec 1)",
-      "url": "https://www.investing.com/news/earnings/mongodb-shares-trade-lower-despite-strong-q3-report-5059617"
-    },
-    {
-      "label": "FourWeekMBA · Credo doubles revenue to $540M, guides higher (Dec 1)",
-      "url": "https://fourweekmba.com/ai-credo-doubles-revenue-to-540m-guides-20-higher-for-q3/"
-    },
-    {
-      "label": "IBTimes via Yahoo Finance · Nvidia gains on report of Trump admin considering a stake (Dec 1)",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/stocks-climb-buoyed-ai-trade-212806797.html"
-    },
-    {
-      "label": "Azat TV · Nvidia shares climb as Washington weighs government equity stake (Dec 1)",
-      "url": "https://azat.tv/en/nvidia-shares-climb-washington-weighs-equity-stake/"
-    },
-    {
-      "label": "Reuters via Yahoo Finance · Nasdaq futures slip as AI rebound loses momentum (Dec 2)",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/nasdaq-futures-slip-ai-rebound-105440990.html"
-    },
-    {
-      "label": "JBizNews · Dow futures point to a 228-point gain, Nasdaq-100 futures down 0.44% (Dec 2)",
-      "url": "https://jbiznews.com/dow-futures-point-to-a-228-point-gain-nasdaq-100-futures-down-0-44-after-chip-led-rally/"
-    },
-    {
-      "label": "JournalArta · Dow futures rise as Nasdaq contracts fall, 8:01a table (Dec 2)",
-      "url": "https://journalarta.com/en/2026/12/02/stock-market-today-dow-futures-rise-as-nasdaq-contracts-fall/"
-    },
-    {
-      "label": "PreMarket Daily · Marvell's soft outlook and $95 oil put Nasdaq futures on the defensive (Dec 2)",
-      "url": "https://premarketdaily.com/2026/12/02/marvells-soft-outlook-and-95-oil-put-nasdaq-futures-on-the-defensive/"
-    },
-    {
-      "label": "Unusual Whales · Pre-market brief: MongoDB, Credo, Marvell (Dec 2)",
-      "url": "https://unusualwhales.com/news/premarket-brief-stocks-mongodb-credo-marvell-2026-12-02"
-    },
-    {
-      "label": "Trading and Investment News · US futures mixed after Buffett's death and Fed worries (Dec 2)",
-      "url": "https://www.tradingandinvestmentnews.co.uk/us-futures-mixed-on-2-dec-2026-dow-futures-rose-0-24-while-nasdaq-futures-slipped-0-93-after-warren-buffetts-death-at-96-and-fed-rate-rise-bets/"
-    },
-    {
-      "label": "ADP via StockTitan · ADP National Employment Report, November (Dec 2)",
-      "url": "https://www.stocktitan.net/news/ADP/adp-national-employment-report-private-sector-employment-increased-48b3ind5pqi6.html"
-    },
-    {
-      "label": "FXEmpire · ADP private payrolls rise 76,000 as October revised lower (Dec 2)",
-      "url": "https://www.fxempire.com/forecasts/article/adp-jobs-report-private-payrolls-rise-76000-as-october-gain-revised-lower-1649197"
-    },
-    {
-      "label": "ABC News · Warren Buffett dies at 96 (Dec 1)",
-      "url": "https://abcnews.com/US/warren-buffett-legendary-investor-philanthropist-dies-age-96/story?id=138581758"
-    },
-    {
-      "label": "Yahoo Finance · Tributes to Warren Buffett pour in (Dec 1)",
-      "url": "https://finance.yahoo.com/markets/live/warren-buffett-dies-tributes-and-reactions-mourning-the-oracle-of-omaha-pour-in-from-greg-abel-tim-cook-and-others-002204132.html"
-    },
-    {
-      "label": "Bloomberg Law · Nvidia VP said to have had affair with Huang is on leave (Dec 1)",
-      "url": "https://news.bloomberglaw.com/business-and-practice/nvidia-vp-who-is-said-to-have-had-affair-with-huang-is-on-leave"
-    },
-    {
-      "label": "Korea JoongAng Daily · Nvidia executive Kimberly Powell takes leave (Dec 2)",
-      "url": "https://www.koreajoongangdaily.com/business/nvidia-executive-kimberly-powell-takes-leave-after-reports-of-relationship-with-jensen-huang-report/13002063"
-    },
-    {
-      "label": "Bloomberg · Marvell to acquire Lumentum in $115B all-stock deal (Nov 2)",
-      "url": "https://www.bloomberg.com/news/articles/2026-11-02/marvell-reaches-115-billion-deal-for-lumentum-holdings"
-    },
-    {
-      "label": "Macy's, Inc. · Third quarter 2026 results, SEC exhibit 99.1 (Dec 2)",
-      "url": "https://www.sec.gov/Archives/edgar/data/794367/000162828026076604/m-20261202xexx991.htm"
-    },
-    {
-      "label": "GuruFocus · Macy's beats Q3 estimates and raises 2026 outlook (Dec 2)",
-      "url": "https://www.gurufocus.com/news/9234855/macys-m-beats-q3-estimates-and-raises-2026-comparable-sales-and-margin-outlook"
-    },
-    {
-      "label": "GuruFocus · Signet Q3 FY2027 adjusted EPS $1.32 vs $0.88 estimate (Dec 2)",
-      "url": "https://www.gurufocus.com/news/9234772/signet-jewelers-sig-q3-fy2027-earnings-adjusted-eps-of-132-beats-088-estimate-revenue-of-13463m-misses-139823m-estimate"
-    },
-    {
-      "label": "StockTitan · Signet Jewelers Q3 fiscal 2027 release (Dec 2)",
-      "url": "https://www.stocktitan.net/news/SIG/signet-jewelers-reports-third-quarter-fiscal-2027-coew9mt87hp1.html"
-    },
-    {
-      "label": "GuruFocus · Cracker Barrel Q1 FY2027 adjusted EPS $0.60 (Dec 2)",
-      "url": "https://www.gurufocus.com/news/9234848/cracker-barrel-cbrl-q1-fy2027-adjusted-eps-060-beats-009-estimate-revenue-8270m-tops-forecast"
-    },
-    {
-      "label": "StockTitan · Cracker Barrel Q1 fiscal 2027 release (Dec 2)",
-      "url": "https://www.stocktitan.net/news/CBRL/cracker-barrel-reports-first-quarter-fiscal-2027-results-and-377trlt4jlqu.html"
-    },
-    {
-      "label": "rallies.ai · Bank of Montreal beats Q4 profit estimates, raises dividend (Dec 2)",
-      "url": "https://rallies.ai/news/bank-of-montreal-beats-q4-profit-estimates-raises-dividend-5cb3326b8f540751"
-    },
-    {
-      "label": "Trend & Ticker · BMO Q4 adjusted EPS C$3.74, dividend C$1.77 (Dec 2)",
-      "url": "https://trendandticker.com/news/markets/banks/2026-12-02/bmo-bmo-q4-adjusted-eps-3-74-dividend-1-77"
-    },
-    {
-      "label": "Scotiabank via TradingView · Fourth quarter and 2026 results (Dec 2)",
-      "url": "https://www.tradingview.com/news/prnewswire:8536ca91dda45:0-scotiabank-reports-fourth-quarter-and-2026-results/"
-    },
-    {
-      "label": "Vista Partners · Stock Market Today closing scorecard (Dec 2)",
-      "url": "https://vistapglobal.com/dow-hits-51257-as-healthcare-and-defensives-lead-tech-slips-on-nvidia-scrutiny-and-salesforce-sinks-after-the-bell-wednesday-december-2-2026-ant-crm-eprx-evr-googl-ibb-ko-lly-modd/"
-    },
-    {
-      "label": "The Company Chronicle · Dow rises 0.6% to 51,257 while chip stocks sink 2.6% (Dec 2)",
-      "url": "https://thecompanychronicle.com/story/stocks-close-dow-up-0-6-percent-nasdaq-down-0-4-chips-sink-2-6-10-year-5-08-december-2-2026"
-    },
-    {
-      "label": "ad-hoc-news · Russell 2000 closes 0.55% higher (Dec 2)",
-      "url": "https://www.ad-hoc-news.de/boerse/news/marktberichte/russell-2000-closes-0-55-prozent-higher-as-small-caps-advance/70590843"
-    },
-    {
-      "label": "Reuters via The Circuitry · Brent settles at $95.33, WTI at $86.99 (Dec 2)",
-      "url": "https://thecircuitry.to/article/brent-settles-at-9533-and-wti-at-8699-as-oil-extends-its-rally-mx6na76q"
-    },
-    {
-      "label": "rallies.ai · Oil extends rally as attacks on Gulf shipping mount (Dec 2)",
-      "url": "https://rallies.ai/news/oil-extends-rally-as-mounting-attacks-on-gulf-shipping-raise-supply-concerns-0b7af6372b878bea"
-    },
-    {
-      "label": "Unusual Whales · Market close: MongoDB slides, defensives lead (Dec 2)",
-      "url": "https://unusualwhales.com/news/stock-market-close-mongodb-slides-defensives-lead-2026-12-02"
-    },
-    {
-      "label": "StockTitan · Stock Market Today Live, December 2, 2026",
-      "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-2-2026"
-    },
-    {
-      "label": "Motley Fool via Yahoo Finance · Stock Market Today, Dec. 2",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-2-174028639.html"
-    },
-    {
-      "label": "StockAnalysis · Salesforce Q3 FY2027 results, weak Q4 forecast (Dec 2)",
-      "url": "https://stockanalysis.com/news/crm-q3-fy2027-earnings-weak-forecast/"
-    },
-    {
-      "label": "GuruFocus · Snowflake Q3 FY2027 results (Dec 2)",
-      "url": "https://www.gurufocus.com/news/9235937/snowflake-snow-q3-fy2027-earnings-revenue-of-174b-beats-estimates-gaap-eps-of-065-misses"
-    },
-    {
-      "label": "Trend & Ticker · Five Below Q3 comps +15.9%, raises outlook (Dec 2)",
-      "url": "https://trendandticker.com/news/markets/retail/2026-12-02/five-below-five-q3-comparable-sales-beat-raises-outlook"
-    },
-    {
-      "label": "GuruFocus · American Eagle Outfitters Q3 2026 results (Dec 2)",
-      "url": "https://www.gurufocus.com/news/9235934/american-eagle-outfitters-aeo-q3-2026-earnings-revenue-hits-143-billion-misses-estimates-gaap-eps-of-044-falls-short"
-    },
-    {
-      "label": "Washington Examiner · Blanche says Nvidia is not the target of DOJ chip-sales probes (Dec 2)",
-      "url": "https://www.washingtonexaminer.com/news/justice/4820792/todd-blanche-doj-illegal-microchip-sales-investigations-not-include-nvidia/"
-    },
-    {
-      "label": "Reuters via Al Jazeera · Nvidia CEO back on Capitol Hill as top lawyer is questioned (Dec 2)",
-      "url": "https://www.aljazeera.com/economy/2026/12/2/nvidia-ceo-back-on-us-capitol-hill-as-companys-top-lawyer-is-questioned"
-    },
-    {
-      "label": "Dispatch Times · Nvidia subpoenaed as US widens China chip smuggling probe (Dec 2)",
-      "url": "https://dispatchtimes.com/nvidia-subpoenaed-as-us-widens-china-chip-smuggling-probe/"
-    },
-    {
-      "label": "Labor Department · Unemployment insurance weekly claims (Dec 3)",
-      "url": "https://www.dol.gov/ui/data.pdf"
-    },
-    {
-      "label": "ActionForex · US initial jobless claims fall to 181K (Dec 3)",
-      "url": "https://www.actionforex.com/live-comments/662985-us-initial-jobless-claims-fall-to-181k-lowest-this-year-as-layoffs-remain-subdued/"
-    },
-    {
-      "label": "AP via WSLS · US unemployment claims tumble to 181,000 (Dec 3)",
-      "url": "https://www.wsls.com/business/2026/12/03/us-unemployment-claims-tumble-to-181000-as-layoffs-remain-scarce/"
-    },
-    {
-      "label": "CoinDesk · US urges faster move to quantum-resistant encryption; bitcoin falls to $52,000 (Dec 3)",
-      "url": "https://www.coindesk.com/markets/2026/12/03/u-s-government-urges-faster-move-to-quantum-resistant-encryption-bitcoin-crashes-to-usd52-000"
-    },
-    {
-      "label": "The Block · Bitcoin plunges amid cryptography warnings as liquidations top $2B (Dec 3)",
-      "url": "https://www.theblock.co/news/markets/2026-12-03-bitcoin-plunges-15-amid-renewed-cryptography-warnings-as-liquidations-top-2-billion-449627"
-    },
-    {
-      "label": "Reuters via WHBL · Wall St futures fall as investors await Huang's Senate hearing (Dec 3)",
-      "url": "https://whbl.com/2026/12/03/wall-st-futures-fall-as-investors-await-huangs-senate-hearing/"
-    },
-    {
-      "label": "JBizNews · Dow futures drop 451 points as bitcoin sinks (Dec 3)",
-      "url": "https://jbiznews.com/dow-futures-drop-451-points-nasdaq-100-futures-fall-1-17-as-bitcoin-sinks-to-two-year-low/"
-    },
-    {
-      "label": "TradingKey · US pre-market: bitcoin, Salesforce, gold (Dec 3)",
-      "url": "https://www.tradingkey.com/analysis/stocks/us-stocks/262333276-us-pre-market-trump-jensen-huang-nvidia-ai-chips-xau-wti-oil-gold-btc-eth-adp-tradingkey"
-    },
-    {
-      "label": "Investing.com via Yahoo Finance · Huang to make public testimony; Salesforce slides (Dec 3)",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/huang-public-testimony-salesforce-shares-093519233.html"
-    },
-    {
-      "label": "Kroger · Third quarter 2026 results (Dec 3)",
-      "url": "https://www.prnewswire.com/news-releases/kroger-reports-third-quarter-2026-results-and-updates-guidance-for-2026-302956067.html"
-    },
-    {
-      "label": "Unusual Whales · Kroger raises EPS outlook, adds $2B buyback (Dec 3)",
-      "url": "https://unusualwhales.com/news/kroger-third-quarter-results-raises-eps-outlook-buyback-2026-12-03"
-    },
-    {
-      "label": "Business Wire · Dollar General third quarter 2026 results (Dec 3)",
-      "url": "https://www.financialcontent.com/article/bizwire-2026-12-3-dollar-general-corporation-reports-third-quarter-2026-results"
-    },
-    {
-      "label": "Seeking Alpha · Dollar General profit beat, sales miss (Dec 3)",
-      "url": "https://seekingalpha.com/news/4679092-dollar-general-profit-beat-overshadowed-by-sales-miss-cautious-outlook"
-    },
-    {
-      "label": "Quartz · Dollar General stock slips despite beat (Dec 3)",
-      "url": "https://qz.com/dollar-general-earnings-beat-stock-slips-2027-plan-120326"
-    },
-    {
-      "label": "Newsquawk · Hormel Q4 adj. EPS 0.34 (exp. 0.37) (Dec 3)",
-      "url": "https://www.newsquawk.com/headlines/hormel-foods-hrl-q4-2026-adj-eps-034-exp-037-revenue-31bln-exp-313bln"
-    },
-    {
-      "label": "StockTitan · Hormel Foods Q4 and fiscal 2026 results (Dec 3)",
-      "url": "https://www.stocktitan.net/news/HRL/hormel-foods-reports-fourth-quarter-and-full-year-fiscal-2026-arydrqbe2u12.html"
-    },
-    {
-      "label": "GuruFocus · Hormel guides FY2027 EPS below consensus (Dec 3)",
-      "url": "https://www.gurufocus.com/news/9237294/hormel-foods-hrl-guides-fy2027-eps-below-consensus-dividend-under-pressure"
-    },
-    {
-      "label": "GuruFocus · PVH Q3 2026 results beat (Dec 3)",
-      "url": "https://www.gurufocus.com/news/9237387/pvh-corp-pvh-q3-2026-earnings-revenue-of-2272b-beats-estimates-nongaap-eps-of-287-tops-260-forecast"
-    },
-    {
-      "label": "StockTitan · PVH third quarter 2026 results (Dec 3)",
-      "url": "https://www.stocktitan.net/news/PVH/pvh-corp-reports-2026-third-quarter-p5j6sfytan13.html"
-    },
-    {
-      "label": "Canadian Press via BNN Bloomberg · CIBC Q4 profit, dividend (Dec 3)",
-      "url": "https://www.bnnbloomberg.ca/business/2026/12/03/cibc-reports-q4-profit-up-from-year-ago-raises-quarterly-dividend/"
-    },
-    {
-      "label": "Canadian Press via BNN Bloomberg · RBC Q4 profit, dividend (Dec 3)",
-      "url": "https://www.bnnbloomberg.ca/business/company-news/2026/12/03/rbc-reports-q4-profit-up-from-year-ago-raises-quarterly-dividend/"
-    },
-    {
-      "label": "Trend & Ticker · TD Q4 adjusted EPS C$2.44 (Dec 3)",
-      "url": "https://trendandticker.com/news/markets/banks/2026-12-03/td-td-q4-adjusted-eps-2-44-insurance-claims-wealth-unit"
-    },
-    {
-      "label": "rallies.ai · RBC, TD record rare earnings miss (Dec 3)",
-      "url": "https://rallies.ai/news/canadas-top-banks-rbc-td-record-rare-earnings-miss-dfb54acf8634f8c9"
-    },
-    {
-      "label": "The Boston Report · Bitcoin falls 11% to lowest since August 2024 (Dec 3)",
-      "url": "https://thebostonreport.com/2026/12/03/bitcoin-falls-11-to-its-lowest-since-august-2024-as-the-nsas-encryption-warning-rattles-crypto"
-    },
-    {
-      "label": "Yahoo Finance · Stock market today live blog, Thu Dec 3 (closes, Huang hearing, Tesla/SpaceX)",
-      "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-3-dow-sp-500-nasdaq-crypto-encryption-nvidia-ceo-jensen-huang-173424234.html"
-    },
-    {
-      "label": "Motley Fool · Stock Market Today, Dec. 3: cybersecurity stocks soar (closes, movers)",
-      "url": "https://www.fool.com/coverage/stock-market-today/2026/12/03/stock-market-today-dec-3-cybersecurity-stocks-soar-as-nvidia-faces-congress-and-the-dow-slips/"
-    },
-    {
-      "label": "24/7 Wall St. · S&P 500 closes at 7,405 as tech lifts index (Dec 3 movers)",
-      "url": "https://247wallst.com/cards/money-kept-rotating-into-tech-on-the-last-day-before-the-fed-gspc-market-bell-01m8yvh2x0s7qsezjvhe6r4fqm"
-    },
-    {
-      "label": "StockTitan · Stock Market Today Live, December 3, 2026",
-      "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-3-2026"
-    },
-    {
-      "label": "Kitco · ISM services PMI improves to 55.8 in November (Dec 3)",
-      "url": "https://www.kitco.com/news/article/2026-12-03/gold-rises-3765oz-after-ism-services-pmi-improves-558-november"
-    },
-    {
-      "label": "FatTail · ISM services 55.8, claims 181K, factory orders (Dec 3)",
-      "url": "https://fattail.ai/ism-services-pmi-november-2026-jobless-claims-dec-9-hike/"
-    },
-    {
-      "label": "The Library (DTN) · Oil settles lower as inventory builds end two-day rally (Dec 3)",
-      "url": "https://thelibraryestate.com/futures-options-market-report-oil-settles-lower-as-inventory-builds-end-two-day-rally-dec-3-2026/"
-    },
-    {
-      "label": "OK Energy Today · Inventories send crude down nearly 3% (Dec 3)",
-      "url": "https://okenergytoday.com/2026/12/increase-oil-inventories-sent-crude-prices-down-nearly-3/"
-    },
-    {
-      "label": "Wisevoter · WTI settles lower on rising US inventories (Dec 3)",
-      "url": "https://wisevoter.com/world/2026/12/03/wti-crude-settles-lower-rising-us-inventories"
-    },
-    {
-      "label": "rallies.ai · Oil settles $2 lower as market weighs supply and Gulf tanker attacks (Dec 3)",
-      "url": "https://rallies.ai/news/oil-settles-2-per-barrel-lower-as-market-weighs-mounting-supply-and-gulf-tanker-attacks-c8034c3ae9820cde"
-    },
-    {
-      "label": "AskTraders · Docusign beats forecasts and lifts outlook (Dec 3)",
-      "url": "https://www.asktraders.com/analysis/docusign-stock-rises-beats-forecasts-and-lifts-outlook/"
-    },
-    {
-      "label": "AskTraders · Ulta raises annual profit forecast after $5.90 Q3 (Dec 3)",
-      "url": "https://www.asktraders.com/analysis/ulta-beauty-raises-annual-profit-forecast-after-5-90-q3-earnings-beat/"
-    },
-    {
-      "label": "Motley Fool · Veeva falls 7% after hours on flat Q4 forecast (Dec 3)",
-      "url": "https://fool.com/investing/2026/12/03/veeva-stock-falls-7-after-hours-q4-forecast-calls-for-flat-sales-rapid-earnings-reaction"
-    },
-    {
-      "label": "secwatch · Samsara 8-K Q3 revenue $541.2M, ARR $2.26B (Dec 3)",
-      "url": "https://secwatch.observer/filing/0001628280-26-077098"
-    },
-    {
-      "label": "24/7 Wall St. · Samsara beats for a ninth straight quarter (Dec 3)",
-      "url": "https://247wallst.com/cards/samsara-q3-2027-earnings-iot-01m8yw8xx9f1c3xadx2rtqfbhw"
-    },
-    {
-      "label": "Panabee · Samsara Q3 2027 raises FY27 outlook (Dec 3)",
-      "url": "https://panabee.com/news/samsara-earnings-q3-2027"
-    },
-    {
-      "label": "Drive Tesla · Musk, Denholm and Straubel re-elected (Dec 3)",
-      "url": "https://driveteslacanada.ca/news/tesla-shareholders-reelect-musk-denholm-straubel-board/"
-    },
-    {
-      "label": "Wallstreetcn via Longbridge · Tesla shareholders back pay, Denholm on SpaceX talks (Dec 3)",
-      "url": "https://longbridge.com/en/news/307667522"
-    },
-    {
-      "label": "BLS · Employment Situation, November 2026 (Dec 4)",
-      "url": "https://www.bls.gov/news.release/empsit.nr0.htm"
-    },
-    {
-      "label": "Unusual Whales · November payrolls fall 6,000 vs 80,000 forecast; market and Polymarket reaction at 8:31a (Dec 4)",
-      "url": "https://unusualwhales.com/news/november-jobs-report-payrolls-fall-below-forecast-2026-12-04"
-    },
-    {
-      "label": "Newsquawk · Daily US Opening News, Dec 4 (Asia closes, OpenAI, crypto, Hormuz)",
-      "url": "https://www.newsquawk.com/headlines/newsquawk-daily-us-opening-news---4th-december-2026"
-    },
-    {
-      "label": "AP via BNN Bloomberg · US futures mixed as cryptocurrencies extend losses (Dec 4, 8:11a)",
-      "url": "https://www.bnnbloomberg.ca/markets/2026/12/04/us-futures-mixed-as-cryptocurrencies-extend-losses-ahead-of-november-jobs-report/"
-    },
-    {
-      "label": "TipRanks · Stock Market Today, Dec. 4: OpenAI revenue miss weighs (Asia closes)",
-      "url": "https://www.tipranks.com/news/stock-market-today-dec-4-markets-await-jobs-report-openai-revenue-miss-weighs-on-sentiment"
-    },
-    {
-      "label": "Yahoo Finance · Stock market today live blog, Fri Dec 4 (OpenAI report, pre-market movers)",
-      "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-jobs-090432413.html"
-    },
-    {
-      "label": "Market Brief site feed /api/live · ES, NQ, YM, 10Y, WTI, bitcoin, Kospi at Fri 12/4 8:33–8:48a",
-      "url": "https://marketbrief.kennykao.workers.dev/api/live"
+      "label": "Polymarket · Earnings beat markets for AZO, LULU, GME, CHWY, AVGO, ADBE (Sun 12/6)",
+      "url": "https://polymarket.com/event/avgo-quarterly-earnings-nongaap-eps-12-09-2026-3pt89"
     },
     {
       "label": "Yahoo Finance · Stocks plummet as OpenAI and Nvidia drag the market (Dec 4 close, quote panel incl. Russell 2000, VIX, 10Y, gold)",
       "url": "https://finance.yahoo.com/markets/stocks/articles/stocks-plummet-openai-nvidia-drag-210308008.html"
     },
     {
-      "label": "Yahoo Finance · Stock market today live blog, Fri Dec 4 (AI sell-off, bitcoin below $50K, UMich, Anthropic Nasdaq-100)",
-      "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-november-jobs-report-140951828.html"
-    },
-    {
-      "label": "Motley Fool · Stock Market Today, Dec. 4: Nvidia sinks 8% (closes, movers)",
-      "url": "https://www.fool.com/coverage/stock-market-today/2026/12/04/stock-market-today-dec-4-nvidia-stock-sinks-8-as-sec-filing-fears-spark-a-semiconductor-sell-off/"
-    },
-    {
       "label": "Kiplinger · Nasdaq drops 586 points as tech stocks sink (Dec 4)",
       "url": "https://www.kiplinger.com/investing/stocks/nasdaq-drops-586-points-as-openai-sinks-tech-stocks-stock-market-today"
     },
     {
-      "label": "HKEJ via Longbridge · US market trends, Dec 4 (Dow, intraday lows, oil settles)",
-      "url": "https://longbridge.com/en/news/307795323"
+      "label": "Cboe · VIX index (Dec 1 close)",
+      "url": "https://www.cboe.com/tradable-products/vix"
     },
     {
-      "label": "DTN via The Library · Oil settles lower for a second day (Dec 4 WTI/Brent settles, weekly)",
-      "url": "https://thelibraryestate.com/futures-options-market-report-oil-settles-lower-for-a-second-day-as-swelling-u-s-supply-and-a-payrolls-miss-weigh-dec-4-2026/"
+      "label": "Vista Partners · Weekly market summary, week ending Nov 27, 2026 (Fri closes, VIX, 10Y, gold, oil)",
+      "url": "https://vistapglobal.com/weekly-market-summary-stocks-stage-a-sharp-rebound-in-a-thanksgiving-holiday-shortened-week-ending-november-27-2026-ant-bby-eprx-gap-googl-ko-modd-mo-nvda-ser-sndk-skhy-spcx-wmt/"
     },
     {
-      "label": "TipRanks · Nvidia reports delay in quarterly filing amid reviews (Form 12b-25, Dec 4)",
-      "url": "https://www.tipranks.com/news/company-announcements/nvidia-reports-delay-in-quarterly-filing-amid-reviews"
-    },
-    {
-      "label": "The Circuitry · Nvidia delays 10-Q, citing Huang probe and control weaknesses (Dec 4)",
-      "url": "https://thecircuitry.to/article/nvidia-delays-10-q-citing-huang-probe-and-control-weaknesses-mx9k9obz"
-    },
-    {
-      "label": "The Company Chronicle · Nvidia shares drop 8% on report it will miss 10-Q deadline (Dec 4)",
-      "url": "https://thecompanychronicle.com/story/nvidia-10-q-delay-semafor-nasdaq-december-4-2026"
-    },
-    {
-      "label": "Kiosk News · Nvidia 10-Q may be delayed; director reportedly urged Huang to resign (Dec 4)",
-      "url": "https://kiosknews.app/article/76e001ba6c8737fb"
-    },
-    {
-      "label": "Yahoo Finance · Consumer sentiment improves in December (UMich prelim, Dec 4)",
-      "url": "https://finance.yahoo.com/economy/article/consumer-sentiment-improves-in-december-but-remains-below-pre-iran-war-levels-154737616.html"
-    },
-    {
-      "label": "FinChannel · US consumer sentiment rises to 55.7 (components, consensus)",
-      "url": "https://finchannel.com/u-s-consumer-sentiment-rises-to-55-7-as-expectations-improve/144219/american-business-trends/markets/2026/12/"
-    },
-    {
-      "label": "The Defiant · Bitcoin falls below $48,000 to lowest since February 2024 (Dec 4)",
-      "url": "https://thedefiant.io/news/markets/bitcoin-falls-below-48-000-to-lowest-since-february-2024"
-    },
-    {
-      "label": "CryptoNews · Bitcoin loses $1 trillion market cap as quantum fears deepen selloff (Dec 4)",
-      "url": "https://cryptonews.net/news/finance/33853089/"
-    },
-    {
-      "label": "Market Brief site feed /api/mood and /api/quote · sector ETFs, Kalshi Fed odds, 2s10s, stock closes and after-hours (Fri 12/4 4:00–5:45p)",
-      "url": "https://marketbrief.kennykao.workers.dev/api/mood"
+      "label": "Motley Fool · Stock Market Today, Dec. 4: Nvidia sinks 8% (closes, movers)",
+      "url": "https://www.fool.com/coverage/stock-market-today/2026/12/04/stock-market-today-dec-4-nvidia-stock-sinks-8-as-sec-filing-fears-spark-a-semiconductor-sell-off/"
     }
   ],
-  "oddsAsOf": "Fri 12/4 close"
+  "oddsAsOf": "Sun 12/6 evening"
 }
