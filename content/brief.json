@@ -4,19 +4,19 @@
     "weekEnd": "2026-12-11",
     "range": "December 7 – 11, 2026",
     "kicker": "This week",
-    "updated": "2026-12-07T13:58:00Z",
-    "dataAsOf": "Mon 12/7 pre-market"
+    "updated": "2026-12-07T22:46:00Z",
+    "dataAsOf": "Mon 12/7 close"
   },
   "mainEvent": {
     "kicker": "The main event",
     "title": "Wed 12/9 · The Fed is expected to raise rates to 4.00–4.25%, with the dot plot and Warsh's guidance for 2027 the real test",
-    "body": "All 93 economists in a Reuters poll expect a quarter-point hike at 2:00p Wednesday, the Fed's second this year, taking the target range to **4.00%–4.25%** from 3.75%–4% (Newsquawk, CMC Markets). Kalshi gives a 25bp hike **96%** Sunday evening and CME FedWatch about 95.6% (site feed, Stocktwits); Governor Waller has floated a 50bp move that markets largely dismiss, and Waller, Cook and Logan could dissent in favour of a bigger step (Newsquawk). The focus is the new dot plot and Chair Kevin Warsh's 2:30p press conference: futures price about two more hikes in 2027, down from three before Friday's payrolls drop, and AllianceBernstein's Eric Winograd said more than two would read as hawkish (Reuters via Kitco, regardsofwallstreet). President Trump said Thursday that rates should be lower \"because our country is strong\" (Politico via Times of Oman). November CPI follows at 8:30a Thursday, with headline seen flat to −0.1% on the month and core +0.2–0.3%. Broadcom and Adobe report after Wednesday's close, Costco Thursday, and government funding runs out at the end of Friday."
+    "body": "All 93 economists in a Reuters poll expect a quarter-point hike at 2:00p Wednesday, the Fed's second this year, taking the target range to **4.00%–4.25%** from 3.75%–4% (Newsquawk, CMC Markets). Kalshi gives a 25bp hike **97%** Monday evening and CME FedWatch was about 95.6% Sunday (site feed, Stocktwits); Governor Waller has floated a 50bp move that markets largely dismiss, and Waller, Cook and Logan could dissent in favour of a bigger step (Newsquawk). The focus is the new dot plot and Chair Kevin Warsh's 2:30p press conference: futures price about two more hikes in 2027, down from three before Friday's payrolls drop, and AllianceBernstein's Eric Winograd said more than two would read as hawkish (Reuters via Kitco, regardsofwallstreet). President Trump said Thursday that rates should be lower \"because our country is strong\" (Politico via Times of Oman). November CPI follows at 8:30a Thursday, with headline seen flat to −0.1% on the month and core +0.2–0.3%. Broadcom and Adobe report after Wednesday's close, Costco Thursday, and government funding runs out at the end of Friday."
   },
   "days": [
     {
       "date": "2026-12-07",
       "label": "Mon 12/7",
-      "tag": "Tesla–SpaceX talks end, Toll Brothers, overnight trading begins",
+      "tag": "Tesla −10% after SpaceX talks end, chips slide, Toll Brothers",
       "tone": "grey",
       "macro": [
         {
@@ -30,7 +30,7 @@
         "TOL"
       ],
       "note": "Fed in its pre-meeting quiet period · Nasdaq and NYSE Arca opened a 9:00p–4:00a overnight session Sunday night, the first exchange-run 23-hour trading in US stocks · Abroad: Japan Q3 GDP (2nd prelim), euro-area Q3 GDP (3rd est.), German factory orders",
-      "premarket": "8:36a: S&P 500 futures **−0.5%**, Nasdaq 100 futures **−1.1%**, Dow futures flat · 10Y 5.01%, −1bp · WTI ≈ $83.6, +0.5%, after projectiles hit tankers off Fujairah · **Tesla ≈ −9%** as it and SpaceX end merger talks; Nvidia ≈ −4% on a reported FBI probe of Alice Huang · Nikkei −0.5%, Kospi −0.3%, DAX −0.5% early"
+      "result": "S&P 500 **−1.02%** (7,222.54), Nasdaq **−1.49%** (23,826.04), Dow −0.67% (50,420.61), Russell 2000 about **−1.7% to −1.8%** (≈2,723–2,725, sources differ) · the S&P is down about 2.5% in two sessions · **Tesla −10.4%** to $368.12 after it and SpaceX ended merger talks; SpaceX −2.9% to $128.20, Lucid −14.2% · chips fell again (Philadelphia semiconductor index −4.0%): **Nvidia −5.7%** to $130.87 with its 10-Q still pending (Citi cut its target to $190 from $240), Sandisk −11.4%, Micron −6.7% after a Bernstein downgrade, Broadcom −2.2%, CoreWeave −5.7% as Bloomberg Intelligence cut its 2027–2030 neocloud capex forecast by about 40% · Anthropic −8.2% to $115.68 · cybersecurity gave back last week's jump: Okta −8.6%, CrowdStrike −8.2%, Zscaler −7.8% · communication services (XLC) **+1.7%**, the only sector up: Meta +4.0% to $650.60 as it launched its Muse AI app in Europe, Charter +6.5%, DoorDash +5.4%; Coinbase +7.9%, Microsoft +1.9% · tech, industrials and discretionary each about −2.2% (Caterpillar −3.9%, FedEx −4.7%) · consumer credit (Oct) +$6.2B vs est $13–14B, Sept revised to +$26.1B · VIX **23.26**, +7.3% (Cboe) · 10Y about **5.00%**, −1 to −2bp; 2Y about 4.80% · Jan WTI settled **$81.59, −1.9%**, Feb Brent $89.89, −1.9%, as Gulf exports near prewar levels outweighed tanker attacks off Fujairah · gold about +0.5% to ~$3,804 · bitcoin about +2–3% to ~$47.6–47.9K · after hours: Toll Brothers EPS $4.11 vs $4.85 est, home sales revenue $3.55B vs $3.51B est, net signed contracts −17% by value, FY27 deliveries guided to 8,500–9,500; shares about **−9%** at 5:41p"
     },
     {
       "date": "2026-12-08",
@@ -157,34 +157,34 @@
     }
   ],
   "mood": {
-    "asOf": "Fri 12/4 close (last week)",
+    "asOf": "Mon 12/7 close",
     "fearGreed": {
-      "score": 39.83,
+      "score": 31.97,
       "label": "Fear",
-      "asOf": "Fri 12/4 close",
-      "weekAgo": 29.46,
-      "monthAgo": 34.17,
-      "yearAgo": 36.03
+      "asOf": "Mon 12/7 5:23p",
+      "weekAgo": 30.03,
+      "monthAgo": 24.35,
+      "yearAgo": 38.14
     },
     "regime": {
-      "label": "Fragile",
-      "tone": "orange",
-      "text": "Last week the S&P 500 ended flat (−0.01%, 7,297.07), the Nasdaq rose 0.2%, the Dow slipped 0.03% and the Russell 2000 gained about 0.8%. Gains through Wednesday were wiped out Friday when Nvidia's late 10-Q and a report that OpenAI's revenue is running about 20% below plan sent the Nasdaq down 2.37%. Industrials (+3.1%), energy and utilities led the week; financials (−1.2%) lagged. CNN's Fear & Greed rose to 40 (Fear) from 29 a week earlier. Futures edged higher Sunday evening.",
-      "url": "https://www.fool.com/coverage/stock-market-today/2026/12/04/stock-market-today-dec-4-nvidia-stock-sinks-8-as-sec-filing-fears-spark-a-semiconductor-sell-off/"
+      "label": "Risk-off",
+      "tone": "red",
+      "text": "Tech sold off for a second day: Tesla's split from SpaceX, Nvidia's pending 10-Q and a 40% cut to a neocloud spending forecast sent the Nasdaq down 1.49% and small caps down about 1.8%, while communication services rose 1.7%. The S&P 500 is down about 2.5% from Thursday. The VIX rose to 23.26 and CNN's Fear & Greed fell to 32 (Fear) from 40, two days before an expected Fed hike.",
+      "url": "https://www.fool.com/coverage/stock-market-today/2026/12/07/stock-market-today-dec-7-tesla-and-spacex-call-off-historic-merger-sending-tesla-stock-tumbling-10/"
     },
     "vix": {
-      "value": "21.67",
-      "label": "Elevated",
-      "tone": "orange",
-      "text": "Fri 12/4 close (Cboe), +17% on the day after Friday's tech selloff, but down from 23.81 a week earlier (about −9% on the week)"
+      "value": "23.26",
+      "label": "Rising",
+      "tone": "red",
+      "text": "Mon 12/7 close, +1.59 (+7.34%) (Cboe) · 21.67 on Fri 12/4 · peaked at 35.89 on Fri 11/20"
     },
     "breadth": {
-      "value": "Mixed",
-      "text": "Last week: 8 of 11 sector funds rose, led by industrials (XLI) +3.1%, energy +2.0% and utilities +1.6%; financials −1.2%, staples −0.1% and discretionary flat; S&P 500 (SPY) flat (site feed, week to Fri 12/4)"
+      "value": "Defensive",
+      "text": "Mon 12/7: 1 of 11 sector funds rose, communication services (XLC) +1.7%; health care and staples about flat; tech (XLK), industrials and discretionary each about −2.2% (sector ETFs)"
     },
     "havens": {
       "value": "Gold, Treasuries",
-      "text": "Last week: Dec gold futures settled $3,756.40 Friday, **+3.2%** on the week (DTN via The Library); about $3,827 Sunday evening (site feed) · Treasuries: 10Y about **5.02%** Friday, up about 8bp on the week from 4.94%; 2Y about 4.81%, up about 12bp (Treasury par yields, Yahoo Finance) · dollar index ≈ 105.0 · bitcoin ≈ $46.2K Sunday evening, below $50K since Friday (site feed)"
+      "text": "Mon 12/7: gold about +0.5% to ~$3,804 (Vista Partners, Motley Fool) · 10Y about **5.00%**, −1 to −2bp (AP, site feed); 2Y about 4.80% (CNBC via site feed) · dollar index ≈ 104.6, −0.2% (site feed) · bitcoin about $47.6–47.9K, +2–3%, after dipping near $40K over the weekend (AP, site feed)"
     },
     "fedwatch": {
       "text": "25bp hike in Dec ≈95.6% (CME FedWatch via Stocktwits)",
@@ -194,19 +194,19 @@
   "stories": [
     {
       "title": "The Fed is all but certain to hike Wednesday; the dot plot will show how many more hikes Warsh's Fed expects in 2027.",
-      "body": "A quarter-point increase to **4.00%–4.25%** would be the Fed's second hike of 2026, after September's first increase in three years and an October hold at 3.75%–4% (Reuters via Kitco). All 93 economists in a Reuters poll expect it, and nearly 60% see another hike after December, mostly by the end of March (Newsquawk). Traders expect about two more hikes in 2027, down from three before Friday's payrolls drop (regardsofwallstreet); CMC Markets puts market pricing at two to three. Core PCE rose 3.3% from a year earlier in October (Reuters via Kitco). Waller has floated a 50bp move, and he, Cook and Logan are possible dissents for a larger hike (Newsquawk). Warsh holds his press conference at 2:30p. Trump said Thursday that Warsh called him \"just to say hello\" and that rates should come down \"because our country is strong\" (Politico via Times of Oman).",
+      "body": "A quarter-point increase to **4.00%–4.25%** would be the Fed's second hike of 2026, after September's first increase in three years and an October hold at 3.75%–4% (Reuters via Kitco). All 93 economists in a Reuters poll expect it and Kalshi traders put it at 97% Monday evening, and nearly 60% see another hike after December, mostly by the end of March (Newsquawk). Traders expect about two more hikes in 2027, down from three before Friday's payrolls drop (regardsofwallstreet); CMC Markets puts market pricing at two to three. Core PCE rose 3.3% from a year earlier in October (Reuters via Kitco). Waller has floated a 50bp move, and he, Cook and Logan are possible dissents for a larger hike (Newsquawk). Warsh holds his press conference at 2:30p. Trump said Thursday that Warsh called him \"just to say hello\" and that rates should come down \"because our country is strong\" (Politico via Times of Oman).",
       "odds": [
         {
           "source": "kalshi",
           "label": "Fed hikes 25bp on Dec 9",
-          "prob": 96,
+          "prob": 97,
           "ticker": "KXFEDDECISION-26DEC-H25",
           "url": "https://kalshi.com/markets/kxfeddecision/fed-meeting/kxfeddecision-26dec"
         },
         {
           "source": "polymarket",
           "label": "Two Fed hikes in 2026",
-          "prob": 96.7,
+          "prob": 97.6,
           "slug": "will-2-fed-rate-hikes-happen-in-2026-20260623190852891",
           "url": "https://polymarket.com/event/how-many-fed-rate-hikes-in-2026-20260623190717369"
         }
@@ -217,38 +217,38 @@
       "body": "Economists polled by Newsquawk and Trading Economics expect headline CPI **0.0%** on the month after October's 0.4%, and **3.7%** from a year earlier; the Dow Jones consensus is −0.1% (Stocktwits). Core is seen up 0.2% (Dow Jones: 0.3%) after three straight 0.3% gains, lifting the annual rate to **2.9%** from 2.6%, the highest since May (Newsquawk, Trading Economics). The Cleveland Fed's nowcast shows headline −0.06% and core +0.21% (regardsofwallstreet). CMC Markets warns that this year's shutdown disrupted data collection and may distort the annual comparisons. The report comes out at 8:30a with real earnings (BLS)."
     },
     {
-      "title": "Nvidia's delayed 10-Q is due by Wednesday, the FBI is reportedly probing Alice Huang, and Huang faces the House Intelligence Committee Thursday.",
-      "body": "Nvidia fell about **4%** before Monday's open, to about $133, after CBS News reported Sunday that the FBI is examining whether Alice Huang, the former Megaspeed executive, broke foreign-agent registration law; Sen. Mark Warner confirmed \"ongoing FBI investigations,\" and she has not been charged (Forbes, Reuters via The Standard). Attorney General Todd Blanche said on ABC that Jensen Huang is not a target and prosecutors found no evidence he committed a crime (Forbes, Saxo). The stock dropped **7.8%** Friday to $138.81 after Nvidia filed a late notice for its quarterly report citing **material weaknesses** in internal controls tied to the board's investigation of Huang (FourWeekMBA, TechCrunch). The five-day SEC extension runs to **Dec 9**, Fed day; Nvidia says it intends to file within it. On Thursday Huang meets the House Intelligence Committee in a closed session \"cleared for classified discussions,\" chairman Rick Crawford said (FourWeekMBA). Polymarket odds of Huang leaving as CEO again by Dec 31 fell to about **10%** Monday morning from about 17% Saturday.",
+      "title": "Nvidia has fallen 13% in two days; its delayed 10-Q is due by Wednesday and Huang faces the House Intelligence Committee Thursday.",
+      "body": "Nvidia fell **5.7%** Monday to $130.87, after a 7.8% drop Friday, and Citi cut its price target to $190 from $240 (AP, Yahoo Finance). On Sunday CBS News reported that the FBI is examining whether Alice Huang, the former Megaspeed executive, broke foreign-agent registration law; Sen. Mark Warner confirmed \"ongoing FBI investigations,\" and she has not been charged (Forbes, Reuters via The Standard). Attorney General Todd Blanche said on ABC that Jensen Huang is not a target and prosecutors found no evidence he committed a crime (Forbes, Saxo). Friday's drop came before Nvidia filed a late notice for its quarterly report citing **material weaknesses** in internal controls tied to the board's investigation of Huang (FourWeekMBA, TechCrunch). The five-day SEC extension runs to **Dec 9**, Fed day; Nvidia says it intends to file within it. On Thursday Huang meets the House Intelligence Committee in a closed session \"cleared for classified discussions,\" chairman Rick Crawford said (FourWeekMBA). Polymarket odds of Huang leaving as CEO again by Dec 31 were about **11%** Monday evening, down from about 17% Saturday.",
       "odds": [
         {
           "source": "polymarket",
           "label": "Huang out as CEO again by Dec 31",
-          "prob": 9.9,
+          "prob": 10.7,
           "slug": "jensen-huang-announced-resignation-or-removal-again-by-december-31-2026",
           "url": "https://polymarket.com/event/jensen-huang-out-as-nvidia-ceo-again-byptptpt"
         }
       ]
     },
     {
-      "title": "Broadcom and Adobe report Wednesday night, the first big AI tests since a report that OpenAI's revenue is running 20% below plan.",
-      "body": "Broadcom fell 7.8% Friday as the Wall Street Journal reported that OpenAI's annualized revenue has stalled near **$50 billion**, about 20% below its internal fourth-quarter target (Kiplinger, StockAnalysis). For its fiscal fourth quarter Broadcom guided to about **$34.8B** in revenue vs a $34.9B consensus, with EPS estimates of $3.82–3.89, and options imply a move of about 10% either way (regardsofwallstreet, CMC Markets, Stocktwits). It has beaten EPS estimates in seven of the last eight quarters (PreMarket Daily). Adobe guided to $6.80B–$6.85B in revenue and adjusted EPS of $6.30–$6.35, vs estimates near $6.83B–$6.97B and $6.33–$6.46, and has beaten for 12 straight quarters (regardsofwallstreet, PreMarket Daily). Synopsys reports Tuesday, Ciena Thursday morning. Polymarket gives Broadcom a **55%** chance of beating $3.89 and Adobe about a coin flip on $6.46."
-    },
-    {
-      "title": "Government funding runs out at the end of Friday, with Iran war limits and a stopgap's length still in dispute.",
-      "body": "None of the 12 annual spending bills had become law as of Nov 30, so Congress needs a stopgap by **Dec 11** to avoid a lapse starting Saturday, which would be the third shutdown of 2026 (IBTimes, Newsweek). The White House has reportedly suggested extending funding through March 31, while some Democrats prefer February, and Senate leaders are discussing a stopgap through March (Newsweek, regardsofwallstreet). The main sticking point is Democratic language barring funds for offensive operations against Iran without congressional approval; Sen. Susan Collins is exploring a compromise that funds replacing Pentagon munitions separately (IBTimes). White House requests for $5B for Golden Dome missile defense and more than $21B for two submarine programs also complicate talks (IBTimes). Polymarket put the odds of a shutdown by Dec 12 at about **23%** Sunday, down from about 30% in mid-November.",
+      "title": "Government funding runs out at the end of Friday, and shutdown odds jumped Monday as talks over Iran war limits and a stopgap stall.",
+      "body": "None of the 12 annual spending bills had become law as of Nov 30, so Congress needs a stopgap by **Dec 11** to avoid a lapse starting Saturday (IBTimes, Newsweek). On Monday House Appropriations Chair Tom Cole was waiting for Speaker Mike Johnson's go-ahead on a bill funding agencies at current levels through **March 19**, while bipartisan Senate talks stalled over the weekend despite progress on a farm bill; Majority Leader John Thune favours one comprehensive package (Reuters via IUX24). Senate negotiators are assembling a \"megabill\" to fund the government into early next year, and Democrats want it to bar funds for offensive operations against Iran without congressional approval (WBUR, IBTimes). White House requests for $5B for Golden Dome missile defense and more than $21B for two submarine programs also complicate talks (IBTimes). Polymarket's odds of a shutdown by Dec 12 jumped to about **33%** Monday evening from about 23% Sunday.",
       "odds": [
         {
           "source": "polymarket",
           "label": "Government shutdown by Dec 12",
-          "prob": 22.5,
+          "prob": 32.5,
           "slug": "government-shutdown-by-december-12",
           "url": "https://polymarket.com/event/government-shutdown-by"
         }
       ]
     },
     {
-      "title": "Tesla and SpaceX called off merger talks Monday, a day before SpaceX's last lock-up of about 798 million shares expires.",
-      "body": "Tesla said in a filing Monday morning that the two companies' special committees \"have been unable to reach agreement on the terms,\" including valuation, and have ended talks (Fox Business, Yahoo Finance). Tesla traded at $374.80, **−8.7%**, at 7:16a, while SpaceX was up about 1–2% in choppy trade (Yahoo Finance, Reuters via The Standard). Musk owns about 20% of Tesla and holds more than 80% of SpaceX's voting power, and had stepped back from the talks (Yahoo Finance). On Tuesday SpaceX's 180-day lock-up ends with up to **797.6 million** shares, about 5.9% of shares outstanding, becoming eligible for sale (TIKR, regardsofwallstreet). Separately, US stocks began trading 23 hours a day Sunday night: Nasdaq, NYSE Arca and three other exchanges now run a **9:00p–4:00a** session Sunday through Thursday nights (Axios, Trading and Investment News); Nvidia fell as much as 3.7% in the first overnight session (Saxo)."
+      "title": "Broadcom and Adobe report Wednesday night, the first big AI tests since a report that OpenAI's revenue is running 20% below plan.",
+      "body": "Broadcom fell 7.8% Friday as the Wall Street Journal reported that OpenAI's annualized revenue has stalled near **$50 billion**, about 20% below its internal fourth-quarter target (Kiplinger, StockAnalysis). It fell another 2.2% Monday after Bloomberg Intelligence cut its 2027–2030 forecast for neocloud and data-center capital spending by about 40% to **$754.8B**, citing higher borrowing costs, permitting and construction delays (AP, Yahoo Finance). For its fiscal fourth quarter Broadcom guided to about **$34.8B** in revenue vs a $34.9B consensus, with EPS estimates of $3.82–3.89, and options imply a move of about 10% either way (regardsofwallstreet, CMC Markets, Stocktwits). It has beaten EPS estimates in seven of the last eight quarters (PreMarket Daily). Adobe guided to $6.80B–$6.85B in revenue and adjusted EPS of $6.30–$6.35, vs estimates near $6.83B–$6.97B and $6.33–$6.46, and has beaten for 12 straight quarters (regardsofwallstreet, PreMarket Daily). Synopsys reports Tuesday, Ciena Thursday morning. Polymarket gives Broadcom a **55%** chance of beating $3.89 and Adobe about a coin flip on $6.46."
+    },
+    {
+      "title": "Tesla fell 10% after it and SpaceX called off merger talks, a day before SpaceX's last lock-up of about 798 million shares expires.",
+      "body": "Tesla said in a filing Monday morning that the two companies' special committees \"have been unable to reach agreement on the terms,\" including valuation, and have ended talks (Fox Business, Yahoo Finance). Tesla closed **−10.4%** at $368.12 on volume about double its three-month average, and SpaceX fell 2.9% to $128.20 after rising as much as 3.5% before the open (Motley Fool, Yahoo Finance, AP). Musk owns about 20% of Tesla and holds more than 80% of SpaceX's voting power, and had stepped back from the talks (Yahoo Finance). On Tuesday SpaceX's 180-day lock-up ends with up to **797.6 million** shares, about 5.9% of shares outstanding, becoming eligible for sale (TIKR, regardsofwallstreet). Separately, US stocks began trading 23 hours a day Sunday night: Nasdaq, NYSE Arca and three other exchanges now run a **9:00p–4:00a** session Sunday through Thursday nights (Axios, Trading and Investment News); Nvidia fell as much as 3.7% in the first overnight session (Saxo)."
     }
   ],
   "earningsOdds": {
@@ -495,11 +495,11 @@
       "url": "https://news.apps.myallies.com/article/641673/nasdaq-futures-rise-as-investors-await-federal-reserve-rate-decision-and"
     },
     {
-      "label": "Market Brief site feed /api/live · ES, NQ, YM, WTI, gold, bitcoin, DXY at Sun 12/6 6:23–6:33p; CNN Fear & Greed (Fri 12/4)",
+      "label": "Market Brief site feed /api/live · 10Y, WTI, gold, bitcoin, DXY (Mon 12/7 close); CNN Fear & Greed (Mon 12/7 5:23p)",
       "url": "https://marketbrief.kennykao.workers.dev/api/live"
     },
     {
-      "label": "Market Brief site feed /api/mood · Kalshi Fed odds (Sun 12/6 6:38p), sector ETF week % (week to Fri 12/4)",
+      "label": "Market Brief site feed /api/mood · Kalshi Fed odds, sector ETF day %, CNBC 2Y/10Y (Mon 12/7 close)",
       "url": "https://marketbrief.kennykao.workers.dev/api/mood"
     },
     {
@@ -515,7 +515,7 @@
       "url": "https://polymarket.com/event/how-many-fed-rate-hikes-in-2026-20260623190717369"
     },
     {
-      "label": "Polymarket · Government shutdown by…? (Dec 12 market, Sun 12/6)",
+      "label": "Polymarket · Government shutdown by…? (Dec 12 market, Mon 12/7 evening)",
       "url": "https://polymarket.com/event/government-shutdown-by"
     },
     {
@@ -539,7 +539,7 @@
       "url": "https://www.kiplinger.com/investing/stocks/nasdaq-drops-586-points-as-openai-sinks-tech-stocks-stock-market-today"
     },
     {
-      "label": "Cboe · VIX index (Dec 1 close)",
+      "label": "Cboe · VIX index (Dec 7 close)",
       "url": "https://www.cboe.com/tradable-products/vix"
     },
     {
@@ -589,6 +589,82 @@
     {
       "label": "Blockonomi · Pre-market movers: Tesla, SpaceX, Nvidia (Dec 7)",
       "url": "https://blockonomi.com/pre-market-movers-tesla-spacex-nvidia-sandisk-palo-alto-and-ionq/"
+    },
+    {
+      "label": "Vista Partners · Daily market summary, Mon Dec 7, 2026 (closes incl. Russell 2000, VIX, 10Y, oil, gold, bitcoin)",
+      "url": "https://vistapglobal.com/wall-street-falls-fear-rises-as-23-hour-five-day-trading-on-nasdaq-nyse-begins-ahead-of-fed-rate-decision-daily-market-summary-for-monday-december-7-2026-avgo-eprx-googl-lly-meta-mo/"
+    },
+    {
+      "label": "The Company Chronicle · Stocks close: Tesla sinks 10%, Nvidia 5.8%, S&P 500 drops 1% (Dec 7; Russell 2000, VIX, sectors, Brent)",
+      "url": "https://thecompanychronicle.com/story/stocks-close-sp500-down-1-percent-tesla-10-percent-nvidia-5-8-percent-december-7-2026"
+    },
+    {
+      "label": "AP via The Library · United States Markets closing report, Dec 7 (closes, SOX, gainers and losers)",
+      "url": "https://thelibraryestate.com/united-states-markets-closing-report-nasdaq-falls-1-5-as-tesla-and-chipmakers-slide-ahead-of-the-fed-dec-7-2026/"
+    },
+    {
+      "label": "AP via LancasterOnline · Nvidia and other AI stocks drag Wall Street lower as Tesla tumbles 10% (Dec 7)",
+      "url": "https://lancasteronline.com/business/stock_market/nvidia-and-other-ai-stocks-drag-wall-street-lower-as-tesla-tumbles-10/article_5e9a8076-a3a2-56d6-8fb2-e25b847c0492.html"
+    },
+    {
+      "label": "Motley Fool · Stock Market Today, Dec. 7: Tesla and SpaceX call off merger (closes, quote bar)",
+      "url": "https://www.fool.com/coverage/stock-market-today/2026/12/07/stock-market-today-dec-7-tesla-and-spacex-call-off-historic-merger-sending-tesla-stock-tumbling-10/"
+    },
+    {
+      "label": "Motley Fool · Stock Market Today, Dec. 7: Nasdaq tumbles (Meta, Anthropic, gold)",
+      "url": "https://www.fool.com/coverage/stock-market-today/2026/12/07/stock-market-today-dec-7-nasdaq-tumbles-as-nvidia-s-ceo-controversy-and-anthropic-s-ai-slowdown-warning-rattle-wall-street/"
+    },
+    {
+      "label": "Yahoo Finance · Live blog, Mon Dec 7 (Nvidia Citi target, Micron downgrade, neocloud capex)",
+      "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-7-dow-sp-500-nasdaq-bitcoin-135138286.html"
+    },
+    {
+      "label": "Yahoo Finance · CoreWeave, Nebius and IREN sink as analyst cuts neocloud spending forecast (Dec 7)",
+      "url": "https://finance.yahoo.com/markets/article/coreweave-nebius-and-iren-stocks-sink-as-analyst-cuts-neocloud-spending-forecast-155017936.html"
+    },
+    {
+      "label": "24/7 Wall St. · S&P 500 closes down 1.1% as tech leads a broad retreat (Dec 7 close card, Russell 2000)",
+      "url": "https://247wallst.com/cards/tech-took-the-heaviest-hit-with-the-nasdaq-down-1-5-as-inv-gspc-market-bell-01m9953t4t2whw907z2px14nmr"
+    },
+    {
+      "label": "StockTitan · Stock market today live, Dec 7, 2026 (closing % for movers)",
+      "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-7-2026"
+    },
+    {
+      "label": "MarketScreener · US consumer credit rises $6.154B in October vs $13.1B expected (Dec 7, 3:02p)",
+      "url": "https://www.marketscreener.com/news/us-consumer-credit-rises-by-6-154-billion-in-october-well-below-the-13-1-billion-expected-after-ce7851d3df88f623"
+    },
+    {
+      "label": "TokenPost · US consumer credit gains $6.15B in October, misses forecast (Dec 7)",
+      "url": "https://www.tokenpost.com/news/investing/70645"
+    },
+    {
+      "label": "Rigzone · Oil falls as supply recovery outweighs attacks (Dec 7 settles)",
+      "url": "https://www.rigzone.com/news/oil_falls_as_supply_recovery_outweighs_attacks-07-dec-2026-185258-article"
+    },
+    {
+      "label": "The Circuitry · Oil falls as WTI settles at $81.59 and Brent at $89.89 (Dec 7)",
+      "url": "https://thecircuitry.to/article/oil-falls-as-wti-settles-at-8159-and-brent-at-8989"
+    },
+    {
+      "label": "Toll Brothers via StockTitan · FY2026 fourth-quarter results (Dec 7)",
+      "url": "https://www.stocktitan.net/news/TOL/toll-brothers-reports-fy-2026-fourth-quarter-wtvfjxmkaiel.html"
+    },
+    {
+      "label": "Investing.com · Toll Brothers stock sinks 9% on EPS miss despite revenue beat (consensus)",
+      "url": "https://in.investing.com/news/earnings/toll-brothers-stock-sinks-9-on-eps-miss-despite-revenue-beat-5744723"
+    },
+    {
+      "label": "Market Brief site feed /api/quote?s=TOL · Toll Brothers after-hours price (Yahoo Finance, Mon 12/7 5:41p)",
+      "url": "https://marketbrief.kennykao.workers.dev/api/quote?s=TOL"
+    },
+    {
+      "label": "Reuters via IUX24 · US House and Senate divided over stopgap spending bill as shutdown looms (Dec 7)",
+      "url": "https://www.iux24.com/news/us-house-and-senate-divided-over-stopgap-spending-bill-as-shutdown-looms-20261207/"
+    },
+    {
+      "label": "WBUR via WVIA · Congress must pass funding bill by Friday to prevent shutdown (Dec 7)",
+      "url": "https://www.wvia.org/news/politics/2026-12-07/congress-must-pass-funding-bill-by-friday-to-prevent-shutdown"
     }
   ],
   "oddsAsOf": "Mon 12/7 pre-market"
