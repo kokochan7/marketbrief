@@ -4,8 +4,8 @@
     "weekEnd": "2026-12-11",
     "range": "December 7 – 11, 2026",
     "kicker": "This week",
-    "updated": "2026-12-06T23:55:00Z",
-    "dataAsOf": "Fri 12/4 close · Sun 12/6 evening futures"
+    "updated": "2026-12-07T13:58:00Z",
+    "dataAsOf": "Mon 12/7 pre-market"
   },
   "mainEvent": {
     "kicker": "The main event",
@@ -16,7 +16,7 @@
     {
       "date": "2026-12-07",
       "label": "Mon 12/7",
-      "tag": "Toll Brothers, overnight trading begins",
+      "tag": "Tesla–SpaceX talks end, Toll Brothers, overnight trading begins",
       "tone": "grey",
       "macro": [
         {
@@ -30,7 +30,7 @@
         "TOL"
       ],
       "note": "Fed in its pre-meeting quiet period · Nasdaq and NYSE Arca opened a 9:00p–4:00a overnight session Sunday night, the first exchange-run 23-hour trading in US stocks · Abroad: Japan Q3 GDP (2nd prelim), euro-area Q3 GDP (3rd est.), German factory orders",
-      "premarket": "Sun 6:23p: S&P 500 futures **+0.1%** (7,314), Nasdaq 100 futures **+0.3%**, Dow futures +0.1% · WTI $83.08, −0.1% · gold ≈ $3,827, +1.2% · bitcoin ≈ $46.2K (site feed) · CNBC: Nasdaq futures gain as traders wait for the Fed"
+      "premarket": "8:36a: S&P 500 futures **−0.5%**, Nasdaq 100 futures **−1.1%**, Dow futures flat · 10Y 5.01%, −1bp · WTI ≈ $83.6, +0.5%, after projectiles hit tankers off Fujairah · **Tesla ≈ −9%** as it and SpaceX end merger talks; Nvidia ≈ −4% on a reported FBI probe of Alice Huang · Nikkei −0.5%, Kospi −0.3%, DAX −0.5% early"
     },
     {
       "date": "2026-12-08",
@@ -217,13 +217,13 @@
       "body": "Economists polled by Newsquawk and Trading Economics expect headline CPI **0.0%** on the month after October's 0.4%, and **3.7%** from a year earlier; the Dow Jones consensus is −0.1% (Stocktwits). Core is seen up 0.2% (Dow Jones: 0.3%) after three straight 0.3% gains, lifting the annual rate to **2.9%** from 2.6%, the highest since May (Newsquawk, Trading Economics). The Cleveland Fed's nowcast shows headline −0.06% and core +0.21% (regardsofwallstreet). CMC Markets warns that this year's shutdown disrupted data collection and may distort the annual comparisons. The report comes out at 8:30a with real earnings (BLS)."
     },
     {
-      "title": "Nvidia's delayed 10-Q is due by Wednesday, and Huang faces the House Intelligence Committee behind closed doors Thursday.",
-      "body": "Nvidia fell **7.8%** Friday to $138.81 after it filed a late notice for its quarterly report citing **material weaknesses** in internal controls tied to the board's investigation of Jensen Huang (FourWeekMBA, TechCrunch). The five-day SEC extension runs to **Dec 9**, Fed day; Nvidia says it intends to file within it but gave no date (FourWeekMBA via CNBC). On Thursday Huang meets the House Permanent Select Committee on Intelligence in a closed session \"cleared for classified discussions,\" chairman Rick Crawford said, after a Senate Banking hearing last week where Elizabeth Warren pressed him on chip sales to Megaspeed, the former company of suspected Chinese spy Alice Huang (FourWeekMBA, Gigantum). Commerce Secretary Howard Lutnick testifies on chip exports to Senate Banking on Dec 17. Polymarket odds of Huang leaving as CEO again by Dec 31 rose to about **17%** Saturday from about 5% before the filing.",
+      "title": "Nvidia's delayed 10-Q is due by Wednesday, the FBI is reportedly probing Alice Huang, and Huang faces the House Intelligence Committee Thursday.",
+      "body": "Nvidia fell about **4%** before Monday's open, to about $133, after CBS News reported Sunday that the FBI is examining whether Alice Huang, the former Megaspeed executive, broke foreign-agent registration law; Sen. Mark Warner confirmed \"ongoing FBI investigations,\" and she has not been charged (Forbes, Reuters via The Standard). Attorney General Todd Blanche said on ABC that Jensen Huang is not a target and prosecutors found no evidence he committed a crime (Forbes, Saxo). The stock dropped **7.8%** Friday to $138.81 after Nvidia filed a late notice for its quarterly report citing **material weaknesses** in internal controls tied to the board's investigation of Huang (FourWeekMBA, TechCrunch). The five-day SEC extension runs to **Dec 9**, Fed day; Nvidia says it intends to file within it. On Thursday Huang meets the House Intelligence Committee in a closed session \"cleared for classified discussions,\" chairman Rick Crawford said (FourWeekMBA). Polymarket odds of Huang leaving as CEO again by Dec 31 fell to about **10%** Monday morning from about 17% Saturday.",
       "odds": [
         {
           "source": "polymarket",
           "label": "Huang out as CEO again by Dec 31",
-          "prob": 17.3,
+          "prob": 9.9,
           "slug": "jensen-huang-announced-resignation-or-removal-again-by-december-31-2026",
           "url": "https://polymarket.com/event/jensen-huang-out-as-nvidia-ceo-again-byptptpt"
         }
@@ -240,24 +240,15 @@
         {
           "source": "polymarket",
           "label": "Government shutdown by Dec 12",
-          "prob": 23,
+          "prob": 22.5,
           "slug": "government-shutdown-by-december-12",
           "url": "https://polymarket.com/event/government-shutdown-by"
         }
       ]
     },
     {
-      "title": "US stocks start trading 23 hours a day tonight, and SpaceX's last lock-up of about 798 million shares expires Tuesday.",
-      "body": "Nasdaq and NYSE Arca open an overnight session from **9:00p to 4:00a** Sunday through Thursday nights, with an 8:00–9:00p maintenance pause, for every exchange-listed stock, ADR and ETF; trades after 9:00p count toward the next day's trade date (Axios, 24/7 Wall St., Massive). Until now overnight trading ran on alternative venues, such as the one Robinhood uses, and was under 1% of an average day's volume as of August (Axios, 24/7 Wall St.). On Tuesday SpaceX's 180-day lock-up ends with up to **797.6 million** shares, about 5.9% of shares outstanding, becoming eligible for sale (TIKR, regardsofwallstreet). SpaceX fell 4.9% Friday to $132.01 and Tesla 3.3% to $410.65 (Motley Fool). Tesla chair Robyn Denholm said last week \"we have not yet reached agreement, and we cannot guarantee that we will\" on a SpaceX merger, after CNBC reported a push to agree terms before Christmas (The Verge via Shattered, StockAnalysis). Polymarket odds of an announcement by Dec 31 fell to about **41%** Sunday from 62% Thursday night.",
-      "odds": [
-        {
-          "source": "polymarket",
-          "label": "Tesla–SpaceX merger announced by Dec 31",
-          "prob": 40.5,
-          "slug": "tesla-and-spacex-merger-officially-announced-by-december-31",
-          "url": "https://polymarket.com/event/tesla-and-spacex-merger-officially-announced-by-june-30"
-        }
-      ]
+      "title": "Tesla and SpaceX called off merger talks Monday, a day before SpaceX's last lock-up of about 798 million shares expires.",
+      "body": "Tesla said in a filing Monday morning that the two companies' special committees \"have been unable to reach agreement on the terms,\" including valuation, and have ended talks (Fox Business, Yahoo Finance). Tesla traded at $374.80, **−8.7%**, at 7:16a, while SpaceX was up about 1–2% in choppy trade (Yahoo Finance, Reuters via The Standard). Musk owns about 20% of Tesla and holds more than 80% of SpaceX's voting power, and had stepped back from the talks (Yahoo Finance). On Tuesday SpaceX's 180-day lock-up ends with up to **797.6 million** shares, about 5.9% of shares outstanding, becoming eligible for sale (TIKR, regardsofwallstreet). Separately, US stocks began trading 23 hours a day Sunday night: Nasdaq, NYSE Arca and three other exchanges now run a **9:00p–4:00a** session Sunday through Thursday nights (Axios, Trading and Investment News); Nvidia fell as much as 3.7% in the first overnight session (Saxo)."
     }
   ],
   "earningsOdds": {
@@ -316,9 +307,69 @@
         "source": "polymarket",
         "kind": "beat",
         "label": "Beats non-GAAP EPS est. $6.46",
-        "prob": 52.5,
+        "prob": 48.5,
         "slug": "adbe-quarterly-earnings-nongaap-eps-12-09-2026-6pt46",
         "url": "https://polymarket.com/event/adbe-quarterly-earnings-nongaap-eps-12-09-2026-6pt46"
+      }
+    ],
+    "ASO": [
+      {
+        "source": "polymarket",
+        "kind": "beat",
+        "label": "Beats non-GAAP EPS est. $1.33",
+        "prob": 37,
+        "slug": "aso-quarterly-earnings-nongaap-eps-12-07-2026-1pt33",
+        "url": "https://polymarket.com/event/aso-quarterly-earnings-nongaap-eps-12-07-2026-1pt33"
+      }
+    ],
+    "UNFI": [
+      {
+        "source": "polymarket",
+        "kind": "beat",
+        "label": "Beats non-GAAP EPS est. $0.69",
+        "prob": 60.5,
+        "slug": "unfi-quarterly-earnings-nongaap-eps-12-08-2026-0pt69",
+        "url": "https://polymarket.com/event/unfi-quarterly-earnings-nongaap-eps-12-08-2026-0pt69"
+      }
+    ],
+    "BRZE": [
+      {
+        "source": "polymarket",
+        "kind": "beat",
+        "label": "Beats non-GAAP EPS est. $0.14",
+        "prob": 72.5,
+        "slug": "brze-quarterly-earnings-nongaap-eps-12-08-2026-0pt14",
+        "url": "https://polymarket.com/event/brze-quarterly-earnings-nongaap-eps-12-08-2026-0pt14"
+      }
+    ],
+    "CPB": [
+      {
+        "source": "polymarket",
+        "kind": "beat",
+        "label": "Beats non-GAAP EPS est. $0.42",
+        "prob": 53.5,
+        "slug": "cpb-quarterly-earnings-nongaap-eps-12-09-2026-0pt42",
+        "url": "https://polymarket.com/event/cpb-quarterly-earnings-nongaap-eps-12-09-2026-0pt42"
+      }
+    ],
+    "MTN": [
+      {
+        "source": "polymarket",
+        "kind": "beat",
+        "label": "Beats GAAP EPS est. −$5.59",
+        "prob": 36.5,
+        "slug": "mtn-quarterly-earnings-gaap-eps-12-09-2026-neg5pt59",
+        "url": "https://polymarket.com/event/mtn-quarterly-earnings-gaap-eps-12-09-2026-neg5pt59"
+      }
+    ],
+    "RH": [
+      {
+        "source": "polymarket",
+        "kind": "beat",
+        "label": "Beats non-GAAP EPS est. $0.72",
+        "prob": 57.5,
+        "slug": "rh-quarterly-earnings-nongaap-eps-12-09-2026-0pt72",
+        "url": "https://polymarket.com/event/rh-quarterly-earnings-nongaap-eps-12-09-2026-0pt72"
       }
     ]
   },
@@ -498,7 +549,47 @@
     {
       "label": "Motley Fool · Stock Market Today, Dec. 4: Nvidia sinks 8% (closes, movers)",
       "url": "https://www.fool.com/coverage/stock-market-today/2026/12/04/stock-market-today-dec-4-nvidia-stock-sinks-8-as-sec-filing-fears-spark-a-semiconductor-sell-off/"
+    },
+    {
+      "label": "Fox Business · Tesla and SpaceX end merger talks (Dec 7)",
+      "url": "https://www.foxbusiness.com/markets/tesla-spacex-end-talks-combine-companies-over-core-disagreement"
+    },
+    {
+      "label": "Yahoo Finance · Tesla and SpaceX call off merger talks (Dec 7, 7:16a quote)",
+      "url": "https://finance.yahoo.com/markets/stocks/article/tesla-and-spacex-call-off-merger-talks-121204937.html"
+    },
+    {
+      "label": "Reuters via The Standard · Nasdaq, S&P 500 futures fall on AI concerns before Fed; Tesla slides (Dec 7, 7:15a)",
+      "url": "https://www.thestandard.com.hk/finance/article/350689/Nasdaq-SP-500-futures-fall-on-AI-concerns-before-Fed-meet-Tesla-slides"
+    },
+    {
+      "label": "Forbes · Nvidia falls in premarket as FBI reportedly probes Alice Huang (Dec 7)",
+      "url": "https://www.forbes.com/sites/siladityaray/2026/12/07/nvidia-shares-fall-again-in-premarket-as-doj-reportedly-opens-probe-into-alice-huang/"
+    },
+    {
+      "label": "FinanceFeeds · Dow futures flat as Nasdaq drops into Fed week (Dec 7, 8:15a)",
+      "url": "https://financefeeds.com/dow-jones-50760-monday-futures-flat-as-nasdaq-drops-fed-week-bull-51257-bear-50183/"
+    },
+    {
+      "label": "AP via ABC News · Global shares mostly decline (Asia closes, Europe, oil; Dec 7)",
+      "url": "https://abcnews.com/Business/wireStory/asian-shares-decline-caution-sets-ai-related-shares-138715366"
+    },
+    {
+      "label": "Saxo · Market Quick Take, Dec 7, 2026",
+      "url": "https://www.home.saxo/en-gb/content/articles/macro/market-quick-take--markets-begin-week-on-the-defensive--7-december-2026-07122026"
+    },
+    {
+      "label": "STL.news · Stock market today, Dec 7, 7:30a (futures, WTI, 10Y)",
+      "url": "https://www.stl.news/stock-market-today-update-december-7-2026-730-am-et/"
+    },
+    {
+      "label": "Trading and Investment News · Fed/CPI week starts with futures down (Dec 7)",
+      "url": "https://www.tradingandinvestmentnews.co.uk/fed-decision-cpi-futures-slide/"
+    },
+    {
+      "label": "Blockonomi · Pre-market movers: Tesla, SpaceX, Nvidia (Dec 7)",
+      "url": "https://blockonomi.com/pre-market-movers-tesla-spacex-nvidia-sandisk-palo-alto-and-ionq/"
     }
   ],
-  "oddsAsOf": "Sun 12/6 evening"
+  "oddsAsOf": "Mon 12/7 pre-market"
 }
