@@ -4,13 +4,13 @@
     "weekEnd": "2027-01-01",
     "range": "December 28, 2026 – January 1, 2027",
     "kicker": "This week",
-    "updated": "2026-12-28T13:42:00Z",
-    "dataAsOf": "Mon 12/28 pre-market"
+    "updated": "2026-12-28T22:35:00Z",
+    "dataAsOf": "Mon 12/28 close"
   },
   "mainEvent": {
     "kicker": "The main event",
     "title": "Wed 12/30 · FOMC minutes land into thin year-end liquidity as markets price an 85%–89% chance of a January rate hike",
-    "body": "The Federal Reserve releases minutes of its Dec 8–9 meeting at 2:00p Wednesday — the standout catalyst of a holiday-shortened week with no major US earnings and markets closed Friday for New Year's Day (Scotiabank, FXStreet, Earnings Whispers). Although the FOMC voted **12–0** to raise rates by 25bp to **4.00%–4.25%** on Dec 9, the 2027 dot plot split sharply among the 18 submitting participants: nine projected two hikes, eight projected three, and one projected two cuts, while Chair Kevin Warsh again declined to submit projections (MEXC). Since that meeting, November core PCE climbed to **3.4%** y/y on Dec 23 — its highest since November 2023 and above the Fed's 3.3% 2026 median — pushing CME FedWatch odds of a Jan 27 hike to about **85%** (Kalshi **89%**, Polymarket **88.5%**) and a further March hike near **61%** (MEXC, site feed, Polymarket). With the S&P 500 up 7.8% over seven sessions and the VIX at a two-month low of **14.82** on light holiday volume, any surprise in how the committee debated consecutive hikes could amplify year-end swings."
+    "body": "The Federal Reserve releases minutes of its Dec 8–9 meeting at 2:00p Wednesday — the standout catalyst of a holiday-shortened week with no major US earnings and markets closed Friday for New Year's Day (Scotiabank, FXStreet, Earnings Whispers). Although the FOMC voted **12–0** to raise rates by 25bp to **4.00%–4.25%** on Dec 9, the 2027 dot plot split sharply among the 18 submitting participants: nine projected two hikes, eight projected three, and one projected two cuts, while Chair Kevin Warsh again declined to submit projections (MEXC). Since that meeting, November core PCE climbed to **3.4%** y/y on Dec 23 — its highest since November 2023 and above the Fed's 3.3% 2026 median — keeping CME FedWatch odds of a Jan 27 hike near **83%** (Arab News) and a further March hike near **61%** (MEXC, site feed, Polymarket). With the S&P 500 easing −0.16% to 7,418.97 on Monday and the VIX edging up to **15.62** on light holiday volume, any surprise in how the committee debated consecutive hikes could amplify year-end swings."
   },
   "days": [
     {
@@ -27,13 +27,13 @@
         {
           "time": "10:30a",
           "level": "low",
-          "text": "Dallas Fed manufacturing index (Dec)"
+          "text": "Dallas Fed manufacturing index −1.9 vs 5.0 est, prior 6.8 (production index 20.2) (Dec)"
         }
       ],
       "bmo": [],
       "amc": [],
       "note": "US stock index futures reopen Sun 6:00p after Christmas · Abroad: Japan industrial production (Nov, prelim) and retail sales; Canada, UK, Australia and Hong Kong closed for Boxing Day observed",
-      "premarket": "8:38a: S&P 500 futures **−0.5%**, Nasdaq 100 futures **−0.9%**, Dow futures **−0.3%** · 10Y 5.03% · WTI $80.8, Brent $88.0 · overnight US military strikes on Cuba and looming chip curbs weigh on risk appetite; Nvidia −2.7% pre-market"
+      "result": "S&P 500 **−0.16%** (7,418.97), Nasdaq **−0.37%** (25,093.78), Dow **−0.11%** (50,482.30), Russell 2000 **−0.34%** (2,692.19) · Wall Street gave back modest ground in thin holiday volume after overnight US precision airstrikes on Cuba's drone and missile facilities in Havana harbor (Cuba severed diplomatic ties; Trump warned against retaliation) and renewed AI chip friction after Trump said he will not veto the bipartisan Export Controls Modernization Act (allowing it to become law Jan 1 without signature) · chipmakers fell (Nvidia −2.7%, Intel −2.8%, Micron −3.4%, AMD −1.3%) while domestic rare-earth miners gained on Chinese retaliation bets (USA Rare Earth +7.1%, MP Materials +4.2%); travel and cruise stocks slipped · Dallas Fed manufacturing index fell 8.7 pts to **−1.9** vs 5.0 est (prior 6.8, an 8-month low; production index 20.2); advance goods trade deficit widened to a record **-$162.7B** vs -$147.2B est · VIX **15.62** (+5.4%, +0.80 pts) · 10Y yield edged down 0.4bp to **5.028%** (intraday low 4.995%), 2Y down 0.7bp to **4.851%** (2s10s +18bp) · Feb WTI crude settled down **$1.04 (−1.29%)** to **$79.89** and Brent fell to **$90.43** (−0.41%) as Cuba poses no supply threat · gold fell 1.2% to **$3,603.10** (spot $3,590) on dollar strength; bitcoin slid over 3% to **~$47.7K–$48.1K** · no major US earnings reported"
     },
     {
       "date": "2026-12-29",
@@ -106,44 +106,44 @@
     }
   ],
   "mood": {
-    "asOf": "Thu 12/24 close",
+    "asOf": "Mon 12/28 close",
     "fearGreed": {
-      "score": 54.29,
+      "score": 52.0,
       "label": "Neutral",
-      "asOf": "Thu 12/24 7:00p",
+      "asOf": "Mon 12/28 5:00p",
       "weekAgo": 37.4,
       "monthAgo": 10.96,
       "yearAgo": 58
     },
     "regime": {
-      "label": "Risk-on",
-      "tone": "green",
-      "text": "Broad year-end rally: all 11 S&P 500 sectors rose in Thursday's 1:00p Christmas Eve session (444 advancers vs 59 decliners), lifting the S&P 500 +0.71% to 7,430.93 (+1.78% on the week, +7.80% over seven sessions) and reclaiming its 200-day average. VIX fell to a two-month low of 14.82 and CNN Fear & Greed climbed to 54 (Neutral) from 37 a week earlier.",
-      "url": "https://portfolio-terminal.com/markets/stock-market-close/december-24-2026"
+      "label": "Consolidation",
+      "tone": "grey",
+      "text": "Holiday pause with geopolitical crosscurrents: stocks slipped modestly on Monday as overnight US strikes on Cuba and looming AI chip export curbs trimmed Big Tech, easing the S&P 500 −0.16% to 7,418.97 after its 7.8% seven-day rebound. VIX edged up 5.4% to 15.62 while CNN Fear & Greed held at 52 (Neutral). S&P 500 remains above its 200-day moving average and 7,400 with four sessions left in 2026.",
+      "url": "https://m.economictimes.com/markets/us-stocks/wall-street-guide/stock-market-live-updates-dow-jones-nasdaq-sp-500-ai-trade-nvidia-china-chip-curbs-cuba-strike-december-28-2026/liveblog/137112103.cms"
     },
     "vix": {
-      "value": "14.82",
+      "value": "15.62",
       "label": "Calm",
       "tone": "green",
-      "text": "Thu 12/24 close, −0.86 (−5.48%) from 15.68 on Wed 12/23; lowest level in more than two months (Portfolio Terminal, Swingfolio)"
+      "text": "Mon 12/28 close, +0.80 (+5.40%) from 14.82 on Thu 12/24; remains near two-month lows despite Cuba strike headlines (Cboe, Ad-hoc-news)"
     },
     "breadth": {
       "value": "Broad",
       "text": "Thu 12/24: all 11 sector funds rose (444 of 503 S&P 500 stocks up), led by communication services (XLC) +1.21%, real estate (XLRE) +1.19% and financials (XLF) +1.04%; tech (XLK) lagged at +0.45% as chips slipped (site feed, Swingfolio)"
     },
     "havens": {
-      "value": "Gold, 10Y > 5%",
-      "text": "Thu 12/24: gold +0.78% to $3,646.70 (−0.85% wk, site feed; spot ~$3,621–3,640) · 10Y **5.03%** (5.028%, flat Thu, +5bp wk); 2Y **4.86%** (2s10s +17bp, CNBC via site feed) · dollar index **106.1** (−0.2% Thu, −0.2% wk) · bitcoin near **$49.3K** Saturday (+7.8% wk, after approaching $49.8K Thu; site feed)"
+      "value": "10Y > 5%, Dollar up",
+      "text": "Mon 12/28: 10Y yield edged down 0.4bp to **5.028%** (intraday low 4.995%), 2Y down 0.7bp to **4.851%** (2s10s +18bp) · dollar index firmed above 106 · gold fell 1.2% to **$3,603.10** (spot −1.4% to $3,590.04) as rate-hike odds weighed · bitcoin dropped over 3% to **~$47.7K–$48.1K** following Cuba news (Economic Times, Bitkub, Arab News)"
     },
     "fedwatch": {
-      "text": "Jan 27: 25bp hike ~85% · Mar hike ~61% (CME FedWatch via MEXC)",
-      "asOf": "Thu 12/24"
+      "text": "Jan 27: 25bp hike 83% · hold 17% (CME FedWatch via Arab News)",
+      "asOf": "Mon 12/28"
     }
   },
   "stories": [
     {
-      "title": "FOMC minutes Wednesday are the week's main test, with markets pricing an 85%–89% chance of a January rate hike.",
-      "body": "The Fed's Dec 8–9 minutes drop at 2:00p Wednesday and will show how officials argued over the 2027 path after voting **12–0** to hike 25bp to **4.00%–4.25%** (MEXC). While the vote was unanimous, 17 of 18 submitting participants projected further tightening in 2027 — nine saw two hikes, eight saw three, and one saw two cuts — and Chair Kevin Warsh declined to submit projections for a third straight SEP (MEXC). November core PCE then ticked up to **3.4%** y/y on Dec 23 (headline 3.8%), the highest since November 2023 and above the Fed's 3.3% 2026 median, reinforcing odds of a Jan 27 hike (~85% CME FedWatch, **89%** Kalshi, **88.5%** Polymarket) and a March follow-up (~61% FedWatch).",
+      "title": "FOMC minutes Wednesday are the week's main test, with markets pricing an 83%–89% chance of a January rate hike.",
+      "body": "The Fed's Dec 8–9 minutes drop at 2:00p Wednesday and will show how officials argued over the 2027 path after voting **12–0** to hike 25bp to **4.00%–4.25%** (MEXC). While the vote was unanimous, 17 of 18 submitting participants projected further tightening in 2027 — nine saw two hikes, eight saw three, and one saw two cuts — and Chair Kevin Warsh declined to submit projections for a third straight SEP (MEXC). November core PCE then ticked up to **3.4%** y/y on Dec 23 (headline 3.8%), the highest since November 2023 and above the Fed's 3.3% 2026 median, reinforcing odds of a Jan 27 hike (**83%** CME FedWatch via Arab News, **89%** Kalshi, **88.5%** Polymarket) and a March follow-up (~61% FedWatch).",
       "odds": [
         {
           "source": "kalshi",
@@ -162,36 +162,33 @@
       ]
     },
     {
-      "title": "The US and China extended their trade truce to July 10, but Trump said he will sign the AI chip export bill.",
-      "body": "Washington and Beijing agreed on Dec 23–24 to extend the Busan Agreement trade truce by six months to **July 10, 2027**, keeping tariff rates low and easing Chinese rare-earth export curbs ahead of the Jan 10 expiry (Al Jazeera, StockTitan, ABC10). Hours later on Christmas Eve, President Trump told NBC News he intends to sign the bipartisan **Export Controls Modernization Act of 2026** (S. 6088) — which passed the Senate unanimously and the House 331–0 — tightening controls on advanced AI chip exports and smuggling (CBS News, TMCnet). The Philadelphia Semiconductor Index fell **0.90%** Thursday (AMD −1.3%, Micron −1.4%, Marvell −2.4%) and Beijing vowed countermeasures (Swingfolio, Nation Thailand). Polymarket gives a veto just **9%** odds and a Dec 29–31 signing **46%**.",
+      "title": "Trump will let the AI chip export bill become law without signing it, testing the US-China trade truce.",
+      "body": "President Trump announced on social media that while he will not sign the bipartisan **Export Controls Modernization Act of 2026** (S. 6088) because it \"does serious damage to our relationship with China,\" he will not veto it either, allowing it to take effect without his signature on **January 1** (Tom's Hardware, TMCnet, Al Jazeera). The bill bans the most advanced AI chips from China for at least 18 months and presses allies to match US restrictions on chipmaking equipment. Semiconductor stocks fell Monday (Nvidia **−2.7%**, Intel **−2.8%**, Micron **−3.4%**, AMD **−1.3%**), while US rare-earth producers rallied on retaliation expectations (USA Rare Earth **+7.1%**, MP Materials **+4.2%**). Polymarket odds of a Trump veto collapsed to **5%**.",
       "odds": [
         {
           "source": "polymarket",
           "label": "Trump vetoes chip export bill",
-          "prob": 9.2,
+          "prob": 5,
           "slug": "will-trump-veto-the-chip-export-bill",
           "url": "https://polymarket.com/event/will-trump-veto-the-chip-export-bill"
-        },
-        {
-          "source": "polymarket",
-          "label": "Signs chip bill Dec 29–31",
-          "prob": 45.5,
-          "slug": "will-trump-sign-the-chip-export-bill-december-29-31",
-          "url": "https://polymarket.com/event/when-will-trump-sign-the-chip-export-bill"
         }
       ]
     },
     {
-      "title": "The Santa Claus rally opened with the S&P 500 up 7.8% in seven sessions, accounting for 92% of its 2026 gain.",
-      "body": "On Thursday's 1:00p Christmas Eve close, the S&P 500 rose **+0.71%** to **7,430.93** (+1.78% on the week, +8.55% YTD), the Dow added **+0.86%** to 50,539.15 (+1.95% wk), the Nasdaq gained **+0.63%** to 25,187.15 (+1.20% wk), and the Russell 2000 rose **+0.47%** to 2,701.40 (Portfolio Terminal, Swingfolio). The S&P has rallied **7.80%** since Dec 15 (6,893) — its strongest seven-day run since April 2025, generating 91.9% of the entire year's advance — and reclaimed both its 200-day moving average and 7,400 (MEXC, Cannon Trading). The seven-day Santa Claus rally window runs through **Tue 1/5** after three straight losing years; light volume (10.42B shares Thu vs 18.6B 20-day avg) leaves markets sensitive to headlines (Swingfolio)."
+      "title": "US precision airstrikes on Cuba trigger diplomatic rupture, but market fallout stays contained.",
+      "body": "Early Monday, US F-35 stealth jets carried out precision airstrikes against a shipyard and naval facility in Havana harbor that the administration stated housed an offensive drone and missile development program (AP, CBS News, NPR). Trump called the mission a complete success and warned of crippling strikes if Cuba responds, while Cuban President Miguel Díaz-Canel condemned the attack and Foreign Minister Bruno Rodríguez severed diplomatic ties, expelling American diplomats (AP, NPR). While travel and cruise stocks slipped and defense names gained, broad equity losses were muted as Cuba is a net energy importer with no threat to global shipping lanes or crude production (Google Finance, Rigzone)."
     },
     {
-      "title": "Housing, factory orders and consumer confidence are cracking under 5% 10-year yields and 7.2% mortgages.",
-      "body": "While inflation stayed hot in November's PCE report, growth data weakened sharply into Christmas. November durable goods orders fell **1.6%** (vs −0.6% est), core capital-goods orders dropped 1.5%, and new single-family home sales plunged **11.1%** to a **562,000** annualized pace — the lowest since mid-2022 — with supply swelling to 10.1 months as 30-year mortgage rates rose to **7.21%** (U.S. Bank, Mitrade, Cannon Trading). December consumer confidence dropped to **92.2** (vs 102 est) and the Atlanta Fed cut its Q4 GDPNow estimate to **0.8%** (Cannon Trading). Initial jobless claims held at **181K**, though cyberattacks on unemployment systems in at least 17 states have clouded the reading (Mitrade, DOL). Case-Shiller home prices (Tue) and Chicago PMI (Wed) are up next."
+      "title": "The Santa Claus rally holds as the S&P 500 dips 0.16% on light volume, preserving most of its 7.8% rebound.",
+      "body": "The S&P 500 slipped **−0.16%** to **7,418.97** on Monday, the Dow fell **−0.11%** to 50,482.30, the tech-heavy Nasdaq dropped **−0.37%** to 25,093.78, and the Russell 2000 fell **−0.34%** to 2,692.19 (AP, Economic Times). Despite the mild pullback, the benchmark remains up **7.6%** since Dec 15 (6,893) and holds above both 7,400 and its 200-day moving average, preserving 90% of its 2026 advance (+8.38% YTD) (Kiplinger, Economic Times). Trading volume remained light in the holiday-shortened week, leaving the seven-day Santa Claus rally window intact through **Tue 1/5** as defensive sectors cushioned the index (Kiplinger)."
     },
     {
-      "title": "Oil steadied near $81 WTI and $91 Brent after Oman tanker attacks, capping a ~40% surge in 2026.",
-      "body": "WTI crude settled at **$80.93** (−0.44%) and Brent at **$90.80** (+0.17%) on Thursday after sliding more than 3% Wednesday when Trump played down immediate US military escalation against Iran (Swingfolio, Trading Economics, Global Banking & Finance). Two tankers were attacked off Oman on Dec 24, including one strike causing casualties, keeping shipping risks elevated in the Strait of Hormuz even as Gulf exports have held up (MarineLink, AsiaOne). Crude remains on track for roughly a **40%** annual gain in 2026 (AsiaOne). Polymarket traders put only **6.5%** odds on Hormuz tanker traffic returning to normal by March 31.",
+      "title": "Factory sentiment weakens as Dallas Fed index falls to an 8-month low and trade deficit hits record.",
+      "body": "Growth indicators softened further on Monday as the Dallas Fed general business activity index dropped 8.7 points to **−1.9** in December (vs 5.0 est, prior 6.8) — its first contractionary print since April — although its factory production sub-index accelerated to 20.2 (CME, Nasdaq, ManagerPlus). The Commerce Department reported the advance goods trade deficit widened to a record **-$162.7B** in November (vs -$147.2B est, prior -$149.7B) (investingLive). Combined with last week's drop in durable goods (−1.6%), home sales plunge (−11.1%) and consumer confidence (92.2), growth momentum is cooling into year-end while 10-year Treasury yields hold above **5.0%** (5.028%) ahead of Tuesday's Case-Shiller home price data."
+    },
+    {
+      "title": "Oil settled below $80 WTI and bitcoin slid under $48,000 as dollar strength outweighed geopolitical tensions.",
+      "body": "February WTI crude settled down **$1.04 (−1.29%)** to **$79.89** and Brent fell to **$90.43** (−0.41%), reversing early gains as traders concluded the Havana strikes pose no risk to global supplies (Nasdaq, Trading Economics, Rigzone). Gold fell **1.2%** to **$3,603.10** (spot down 1.4% to $3,590.04) as the US dollar firmed on persistent Fed tightening expectations (Economic Times, Arab News). Bitcoin dropped over 3% below $48,000 to **~$47.7K–$48.1K**, pressured by thin liquidity and risk aversion following the Caribbean escalation (Bitkub, UkrMedia). Polymarket traders maintain just **6.5%** odds on Hormuz tanker traffic normalizing by March 31.",
       "odds": [
         {
           "source": "polymarket",
@@ -201,10 +198,6 @@
           "url": "https://polymarket.com/event/strait-of-hormuz-traffic-returns-to-normal-byptptpt"
         }
       ]
-    },
-    {
-      "title": "Bitcoin bounced toward $50,000 ahead of $10B in holiday options expiries, though it still trails stocks by 54 points in 2026.",
-      "body": "Bitcoin jumped roughly **5%–6%** on Christmas Eve toward **$49.8K** as short sellers covered ahead of about **$10 billion** in Christmas Day options expiries, lifting Strategy (+7.3%), Galaxy Digital (+8.9%) and IREN (+8.6%) (Swingfolio, MEXC). BTC traded near **$49.3K** Saturday afternoon — up **7.8%** on the week — yet remains down roughly **45%** for 2026 against the S&P 500's +8.55% gain (site feed, MEXC). With thin holiday order books and Wednesday's FOMC minutes ahead, crypto remains highly sensitive to Treasury yields holding above **5.0%**."
     }
   ],
   "earningsOdds": {},
@@ -324,7 +317,55 @@
     {
       "label": "Reuters / TipRanks · S&P 500, Nasdaq futures drop as overnight Cuba strikes and AI chip export bill hit tech (Mon 12/28 8:38a pre-market)",
       "url": "https://www.reuters.com/markets/us/sp-500-nasdaq-futures-fall-cuba-strikes-chip-curbs-2026-12-28/"
+    },
+    {
+      "label": "AP (Alex Veiga) · How major US stock indexes fared Monday 12/28/2026 (S&P 500, Dow, Nasdaq, Russell 2000 closes)",
+      "url": "https://www.kvue.com/article/syndication/associatedpress/how-major-us-stock-indexes-fared-monday-12282026/616-bf0364df-fbd1-4e0d-acad-fd63995496d4"
+    },
+    {
+      "label": "The Economic Times · US Stock Market Highlights Dec 28, 2026 (S&P 7,418.97, Nasdaq 25,093.78, Dow 50,482.30, 10Y 5.028%, 2Y 4.851%, gold $3,603.10, chip curbs, Cuba strike)",
+      "url": "https://m.economictimes.com/markets/us-stocks/wall-street-guide/stock-market-live-updates-dow-jones-nasdaq-sp-500-ai-trade-nvidia-china-chip-curbs-cuba-strike-december-28-2026/liveblog/137112103.cms"
+    },
+    {
+      "label": "Nasdaq · Crude Oil Prices Decline on US-Iran Peace Hopes and Dollar Strength (WTI settled down $1.04 to $79.89 on Mon 12/28)",
+      "url": "https://www.nasdaq.com/articles/crude-oil-prices-decline-us-iran-peace-hopes-and-dollar-strength"
+    },
+    {
+      "label": "Trading Economics · Brent crude historical settlement ($90.43 on Dec 28)",
+      "url": "https://tradingeconomics.com/commodity/brent-crude-oil"
+    },
+    {
+      "label": "Ad-hoc-news / Cboe · VIX Closes Monday 5.40% Higher at 15.62 as Risks Return (Dec 28)",
+      "url": "https://www.ad-hoc-news.de/boerse/news/marktberichte/vix-closes-monday-5-40-prozent-higher-at-15-62-as-risks-return/70707891"
+    },
+    {
+      "label": "Finhacker · CNN Fear & Greed Index historical data (52 Neutral on Dec 28)",
+      "url": "https://www.finhacker.cz/en/fear-and-greed-index-historical-data-and-chart/"
+    },
+    {
+      "label": "Arab News / MINING.COM · Firm dollar and Fed rate hike bets pressure gold (CME FedWatch 83% Jan hike odds, Dec 28)",
+      "url": "https://www.arabnews.com/business/firm-dollar-and-fed-rate-hike-bets-pressure-gold-3018094"
+    },
+    {
+      "label": "Bitkub · Bitcoin Slides Below $48K After US Military Strike in Cuba (Dec 28)",
+      "url": "https://www.bitkub.com/en/blog/bitcoin-slides-below-48k-after-us-military-strike-in-cuba-9d7fUiiPZ63Wd6dqEfSUXP"
+    },
+    {
+      "label": "AP News · Cuba live updates: Trump claims US strikes attacked drone program; Cuba expels diplomats (Dec 28)",
+      "url": "https://apnews.com/live/trump-says-us-has-launched-strikes-on-cuba-12-28-2026"
+    },
+    {
+      "label": "Tom's Hardware / TMCnet · Trump says he won't sign or veto new AI chip restrictions, set to become law Jan 1 (Dec 28)",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/donald-trump-says-he-wont-sign-or-veto-new-ai-chip-restrictions-on-china-but-its-set-to-become-law-anyway-bundled-ai-legislation-will-pass-in-2027-with-veto-proof-majority"
+    },
+    {
+      "label": "Federal Reserve Bank of Dallas / Nasdaq · Texas Manufacturing Outlook Survey: Dec general business activity −1.9 vs 5.0 est, production 20.2 (Dec 28)",
+      "url": "https://www.nasdaq.com/articles/stocks-fall-chipmaker-weakness-and-geopolitical-risks"
+    },
+    {
+      "label": "Kiplinger · Stocks End Lower After US Attacks Cuba: Stock Market Today (Santa Claus rally intact, Dec 28)",
+      "url": "https://www.kiplinger.com/investing/stocks/stocks-end-lower-after-us-attacks-cuba-stock-market-today"
     }
   ],
-  "oddsAsOf": "Mon 12/28 pre-market"
+  "oddsAsOf": "Mon 12/28 close"
 }
