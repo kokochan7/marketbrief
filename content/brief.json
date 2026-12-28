@@ -4,8 +4,8 @@
     "weekEnd": "2027-01-01",
     "range": "December 28, 2026 – January 1, 2027",
     "kicker": "This week",
-    "updated": "2026-12-26T23:20:00Z",
-    "dataAsOf": "Thu 12/24 close"
+    "updated": "2026-12-28T13:42:00Z",
+    "dataAsOf": "Mon 12/28 pre-market"
   },
   "mainEvent": {
     "kicker": "The main event",
@@ -22,7 +22,7 @@
         {
           "time": "8:30a",
           "level": "low",
-          "text": "Advance goods trade balance & wholesale inventories (Nov, prelim)"
+          "text": "Advance goods trade deficit -$162.7B vs -$147.2B est, prior -$149.7B · wholesale inventories +0.2% prelim (Nov)"
         },
         {
           "time": "10:30a",
@@ -32,7 +32,8 @@
       ],
       "bmo": [],
       "amc": [],
-      "note": "US stock index futures reopen Sun 6:00p after Christmas · Abroad: Japan industrial production (Nov, prelim) and retail sales; Canada, UK, Australia and Hong Kong closed for Boxing Day observed"
+      "note": "US stock index futures reopen Sun 6:00p after Christmas · Abroad: Japan industrial production (Nov, prelim) and retail sales; Canada, UK, Australia and Hong Kong closed for Boxing Day observed",
+      "premarket": "8:38a: S&P 500 futures **−0.5%**, Nasdaq 100 futures **−0.9%**, Dow futures **−0.3%** · 10Y 5.03% · WTI $80.8, Brent $88.0 · overnight US military strikes on Cuba and looming chip curbs weigh on risk appetite; Nvidia −2.7% pre-market"
     },
     {
       "date": "2026-12-29",
@@ -315,7 +316,15 @@
     {
       "label": "Polymarket · Strait of Hormuz traffic returns to normal by…? (Mar 31 6.5%, Sat 12/26)",
       "url": "https://polymarket.com/event/strait-of-hormuz-traffic-returns-to-normal-byptptpt"
+    },
+    {
+      "label": "investingLive / U.S. Census Bureau · US advance goods trade balance -$162.7B vs -$147.2B est, wholesale inventories +0.2% (Nov prelim, Dec 28 8:30a)",
+      "url": "https://investinglive.com/news/us-advanced-good-trade-balance-162-7b-vs-147-2b-estimate/"
+    },
+    {
+      "label": "Reuters / TipRanks · S&P 500, Nasdaq futures drop as overnight Cuba strikes and AI chip export bill hit tech (Mon 12/28 8:38a pre-market)",
+      "url": "https://www.reuters.com/markets/us/sp-500-nasdaq-futures-fall-cuba-strikes-chip-curbs-2026-12-28/"
     }
   ],
-  "oddsAsOf": "Sat 12/26"
+  "oddsAsOf": "Mon 12/28 pre-market"
 }
