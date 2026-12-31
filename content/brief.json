@@ -4,13 +4,13 @@
     "weekEnd": "2027-01-01",
     "range": "December 28, 2026 – January 1, 2027",
     "kicker": "This week",
-    "updated": "2026-12-31T13:38:00Z",
-    "dataAsOf": "Thu 12/31 pre-market"
+    "updated": "2026-12-31T22:35:00Z",
+    "dataAsOf": "Thu 12/31 close"
   },
   "mainEvent": {
     "kicker": "The main event",
-    "title": "Wed 12/30 · Hawkish FOMC minutes confirm 'almost all' Fed officials back further rate hikes, pressuring markets on the final day of 2026",
-    "body": "Federal Reserve minutes from the Dec 8–9 meeting released Wednesday showed that \"almost all\" participants agreed further policy tightening will be needed, citing upside risks to inflation and pushing the 10-year Treasury yield up to **5.16%** into Thursday's early bond-market close at 2:00p (Seeking Alpha, CEO Economy). The committee voted **12–0** to raise rates by 25bp to **4.00%–4.25%** on Dec 9, with 17 of 18 participants projecting additional hikes in 2027 (MEXC). Following November core PCE's rise to **3.4%** y/y, the hawkish minutes solidified expectations of back-to-back action: CME FedWatch prices an **~85%** chance of a 25bp hike on Jan 27 (TradingKey), Kalshi holds at **86%**, and Polymarket trades at **88%**. With US stock futures slipping −0.4% to −0.6% Thursday morning alongside a spike in oil (+$4.31 to $80.67) and copper (+8.7% on Trump's surprise 15% tariff taking effect Jan 1), the hawkish Fed outlook is casting a shadow over the year-end Santa Claus rally."
+    "title": "Thu 12/31 close · Wall Street ends 2026 with 4-day slump as surging oil, copper tariffs and hawkish Fed minutes push 10-year yield to 5.21%",
+    "body": "US stocks closed the book on a turbulent 2026 on Thursday with a broad selloff, falling for a fourth consecutive session as surging crude oil (WTI +5.59% to $80.63 on Iran strike risks) and President Trump's surprise 15% tariff on refined copper (+10.84% to $6.02/lb) amplified inflation fears (AP, CEO Economy). The S&P 500 fell **−0.90%** to **7,265.61**, the Nasdaq declined **−0.96%** to **24,493.17**, and the Dow dropped **−0.88%** to **49,520.78**, sealing the major indexes' weakest annual advance since 2022 (S&P +6.14% in 2026). In an early 2:00p close, the 10-year Treasury yield climbed 15bp to **5.21%** and the 2-year yield rose to **4.98%**, with CME FedWatch pricing an **87%** probability of a quarter-point rate hike at the Jan 26–27 FOMC meeting following minutes showing \"almost all\" Fed officials expect further tightening (FinanceFeeds). With US markets closed Friday for New Year's Day, investors look ahead to next week's December jobs report (Jan 8) as the seven-day Santa Claus rally window tests crucial support."
   },
   "days": [
     {
@@ -87,7 +87,7 @@
       "bmo": [],
       "amc": [],
       "note": "New Year's Eve: US stock markets trade a full session (9:30a–4:00p); US bond market closes early at 2:00p · Last trading day for 2026 tax-loss harvesting · Abroad: China official NBS PMI (Dec); Japan, Germany and South Korea markets closed",
-      "premarket": "8:38a: S&P 500 futures **−0.42%**, Nasdaq 100 futures **−0.56%**, Dow futures **−0.51%** · 10Y yield up 10bp to **5.16%** · WTI crude surges **+5.6%** to **$80.67** on reports of potential US strikes on Iran, copper spikes **+8.7%** on Trump's surprise 15% tariff starting Jan 1, and jobless claims met expectations at **188K** into a 2:00p bond close"
+      "result": "S&P 500 **−0.90%** (7,265.61), Nasdaq **−0.96%** (24,493.17), Dow **−0.88%** (49,520.78), Russell 2000 **−0.90%** (2,621.44) · Wall Street ended a turbulent 2026 with a fourth consecutive daily loss, logging its weakest annual performance since 2022 (S&P 500 +6.14% in 2026, Nasdaq +5.38%, Dow +3.03%, Russell 2000 +5.62%) as rising geopolitical friction and surging commodity prices rattled sentiment · oil spiked over 5% on reports of potential US strikes on Iran, and copper soared nearly 11% after Trump imposed a 15% tariff on imported refined copper starting Jan 1 · domestic copper miners surged (Freeport-McMoRan +12.55%, Southern Copper +4.53%) and energy gained (Chevron +1.29%, Exxon +1.19%), while airlines plunged on jet fuel costs (JetBlue −13.13%, Frontier −10.29%) and AI/tech leaders declined (Anthropic −5.65%, CoreWeave −4.18%, Micron −2.61%, Nvidia −1.3%) · initial jobless claims met consensus at **188K** (prior revised 182K) and continuing claims were **1.637M** · VIX rose 0.87 pts to **17.69** (+5.17%, up 19.4% for the week) · in an early 2:00p bond close, 10Y yield climbed 15bp to **5.21%** and 2Y rose 15bp to **4.98%** (2s10s +23bp) · Feb WTI crude settled up **+$4.27 (+5.59%)** to **$80.63** and Brent gained to **$90.16** (+3.60%) · gold rose 1.45% to **$3,584.80** (spot $3,586.20); bitcoin added 1.2% to **$49,392** · no major US earnings reported"
     },
     {
       "date": "2027-01-01",
@@ -107,56 +107,74 @@
     }
   ],
   "mood": {
-    "asOf": "Mon 12/28 close",
+    "asOf": "Thu 12/31 close",
     "fearGreed": {
-      "score": 52.0,
-      "label": "Neutral",
-      "asOf": "Mon 12/28 5:00p",
-      "weekAgo": 37.4,
-      "monthAgo": 10.96,
-      "yearAgo": 58
+      "score": 44.0,
+      "label": "Fear",
+      "asOf": "Thu 12/31 5:00p",
+      "weekAgo": 52.0,
+      "monthAgo": 30.0,
+      "yearAgo": 43.0
     },
     "regime": {
-      "label": "Consolidation",
-      "tone": "grey",
-      "text": "Holiday pause with geopolitical crosscurrents: stocks slipped modestly on Monday as overnight US strikes on Cuba and looming AI chip export curbs trimmed Big Tech, easing the S&P 500 −0.16% to 7,418.97 after its 7.8% seven-day rebound. VIX edged up 5.4% to 15.62 while CNN Fear & Greed held at 52 (Neutral). S&P 500 remains above its 200-day moving average and 7,400 with four sessions left in 2026.",
-      "url": "https://m.economictimes.com/markets/us-stocks/wall-street-guide/stock-market-live-updates-dow-jones-nasdaq-sp-500-ai-trade-nvidia-china-chip-curbs-cuba-strike-december-28-2026/liveblog/137112103.cms"
+      "label": "Pullback",
+      "tone": "red",
+      "text": "Year-end slump: Wall Street suffered a fourth consecutive losing session on New Year's Eve as oil spiked 5.6% on Iran strike risks, copper tariffs shook metals, and hawkish Fed minutes pushed Treasury yields higher. The S&P 500 fell −0.90% to 7,265.61 (capping 2026 up +6.14%), while Nasdaq dropped −0.96% to 24,493.17 and Dow lost −0.88% to 49,520.78. VIX rose 5.2% to 17.69 and CNN Fear & Greed slid to 44 (Fear).",
+      "url": "https://ceoeconomy.com/article/nyse-market-close-2026-12-31"
     },
     "vix": {
-      "value": "15.62",
-      "label": "Calm",
-      "tone": "green",
-      "text": "Mon 12/28 close, +0.80 (+5.40%) from 14.82 on Thu 12/24; remains near two-month lows despite Cuba strike headlines (Cboe, Ad-hoc-news)"
+      "value": "17.69",
+      "label": "Elevated",
+      "tone": "yellow",
+      "text": "Thu 12/31 close, +0.87 (+5.17%) from 16.82 on Wed 12/30; up 19.4% for the week as geopolitical tensions and rate fears rattled year-end trade (Cboe, CEO Economy)"
     },
     "breadth": {
       "value": "Broad",
       "text": "Thu 12/24: all 11 sector funds rose (444 of 503 S&P 500 stocks up), led by communication services (XLC) +1.21%, real estate (XLRE) +1.19% and financials (XLF) +1.04%; tech (XLK) lagged at +0.45% as chips slipped (site feed, Swingfolio)"
     },
     "havens": {
-      "value": "10Y > 5%, Dollar up",
-      "text": "Mon 12/28: 10Y yield edged down 0.4bp to **5.028%** (intraday low 4.995%), 2Y down 0.7bp to **4.851%** (2s10s +18bp) · dollar index firmed above 106 · gold fell 1.2% to **$3,603.10** (spot −1.4% to $3,590.04) as rate-hike odds weighed · bitcoin dropped over 3% to **~$47.7K–$48.1K** following Cuba news (Economic Times, Bitkub, Arab News)"
+      "value": "10Y 5.21%, Dollar 107.5",
+      "text": "Thu 12/31: 10Y yield rose 15bp to **5.21%** and 2Y rose 15bp to **4.98%** into early 2:00p bond close (2s10s +23bp) · dollar index advanced 0.44% to **107.47** · gold rose 1.45% to **$3,584.80** (spot $3,586) on safe-haven buying · WTI jumped 5.59% to **$80.63** on Iran strike risks · bitcoin rose 1.2% to **$49,392** (CEO Economy, Motley Fool, AP)",
+      "url": "https://ceoeconomy.com/article/markets-wrap-2026-12-31"
     },
     "fedwatch": {
-      "text": "Jan 27: 25bp hike 83% · hold 17% (CME FedWatch via Arab News)",
-      "asOf": "Mon 12/28"
+      "text": "Jan 27: 25bp hike 87% · hold 13% (CME FedWatch via FinanceFeeds)",
+      "asOf": "Thu 12/31"
     }
   },
   "stories": [
     {
-      "title": "Hawkish FOMC minutes confirmed almost all Fed officials back further rate hikes in 2027, keeping January odds near 86%–88%.",
-      "body": "Minutes from the Fed's Dec 8–9 meeting released Wednesday showed that \"almost all\" participants judged that further policy rate increases would be appropriate and viewed inflation risks as tilted to the upside (Seeking Alpha, CEO Economy). The committee had voted **12–0** to hike 25bp to **4.00%–4.25%**, with dot-plot projections showing 17 of 18 participants projecting higher rates in 2027 (MEXC). With November core PCE holding at **3.4%** y/y, markets continue to price an aggressive tightening path: CME FedWatch shows an **~85%** chance of a 25bp hike on Jan 27 (TradingKey), Kalshi trades at **86%**, and Polymarket stands at **88%**.",
+      "title": "Surging oil and Trump's 15% copper tariff spark inflation jitters, sending 10-year yield to 5.21% on 2026's final trading day.",
+      "body": "February WTI crude jumped **+$4.27 (+5.59%)** to settle at **$80.63** and Brent reached **$90.16** (+3.60%) following reports that President Trump is weighing military strikes on Iran amid renewed tanker incidents (CEO Economy, Invezz). Meanwhile, Comex copper futures surged **+10.84%** to **$6.02/lb** after Trump issued a Section 232 proclamation imposing a **15% tariff** on all imported refined copper starting **January 1, 2027**, rising to 30% in 2028 (TheStreet Pro, CEO Economy). Domestic copper miners rallied (Freeport-McMoRan **+12.55%**, Southern Copper **+4.53%**), but airlines plunged on fuel costs (JetBlue **−13.13%**, Frontier **−10.29%**). The commodity price shock pushed the 10-year Treasury yield up 15bp to **5.21%** and the 2-year yield to **4.98%** in an early 2:00p bond close. Polymarket traders maintain a **6.5%** probability on Hormuz tanker traffic normalizing by March 31.",
+      "odds": [
+        {
+          "source": "polymarket",
+          "label": "Hormuz traffic normal by Mar 31",
+          "prob": 6.5,
+          "slug": "strait-of-hormuz-traffic-returns-to-normal-by-march-31-2027",
+          "url": "https://polymarket.com/event/strait-of-hormuz-traffic-returns-to-normal-byptptpt"
+        }
+      ]
+    },
+    {
+      "title": "Wall Street ends 2026 with a 4-day losing streak as S&P 500 drops 0.90% to 7,265, capping its weakest year since 2022.",
+      "body": "The S&P 500 fell **−0.90%** (−65.83 pts) to **7,265.61** on Thursday, marking its fourth straight daily loss to finish 2026 up **+6.14%** (CEO Economy, AP). The Dow dropped **−0.88%** (−441.73 pts) to **49,520.78** (+3.03% in 2026), the tech-heavy Nasdaq Composite slid **−0.96%** (−236.65 pts) to **24,493.17** (+5.38% in 2026), and the Russell 2000 dropped **−0.90%** to **2,621.44** (+5.62% in 2026). Over 88% of S&P 500 components declined, led by AI infrastructure names (Anthropic **−5.65%**, CoreWeave **−4.18%**, Micron **−2.61%**) and airlines, while energy and copper producers bucked the drop. The Cboe Volatility Index (VIX) rose 5.17% to **17.69** and CNN Fear & Greed slid to **44** (Fear)."
+    },
+    {
+      "title": "Hawkish FOMC minutes confirmed almost all Fed officials back further rate hikes in 2027, lifting January odds to 87%.",
+      "body": "Federal Reserve minutes from the Dec 8–9 meeting confirmed that \"almost all\" participants judged further rate increases would be appropriate and viewed inflation risks as tilted to the upside, with two officials open to larger 50bp hikes if inflation stalls (Seeking Alpha, FinanceFeeds). The FOMC had voted **12–0** to hike rates to **4.00%–4.25%**, with 17 of 18 officials projecting higher rates in 2027 (MEXC). Following November core PCE at **3.4%** y/y, CME FedWatch prices an **87.3%** chance of a 25bp hike on Jan 27 (FinanceFeeds), Kalshi trades at **88%**, and Polymarket stands at **86%**.",
       "odds": [
         {
           "source": "kalshi",
           "label": "Fed hikes 25bp on Jan 27",
-          "prob": 86,
+          "prob": 88,
           "ticker": "KXFEDDECISION-27JAN-H25",
           "url": "https://kalshi.com/markets/kxfeddecision/fed-meeting/kxfeddecision-27jan"
         },
         {
           "source": "polymarket",
           "label": "Fed hikes 25bp in Jan",
-          "prob": 88,
+          "prob": 86,
           "slug": "will-the-fed-increase-interest-rates-by-25-bps-after-the-january-2027-meeting-20260729233815502",
           "url": "https://polymarket.com/event/fed-decision-in-january-20260729233815502"
         }
@@ -164,7 +182,7 @@
     },
     {
       "title": "Trump will let the AI chip export bill become law without signing it, testing the US-China trade truce.",
-      "body": "President Trump announced on social media that while he will not sign the bipartisan **Export Controls Modernization Act of 2026** (S. 6088) because it \"does serious damage to our relationship with China,\" he will not veto it either, allowing it to take effect without his signature on **January 1** (Tom's Hardware, TMCnet, Al Jazeera). The bill bans the most advanced AI chips from China for at least 18 months and presses allies to match US restrictions on chipmaking equipment. Semiconductor stocks fell Monday (Nvidia **−2.7%**, Intel **−2.8%**, Micron **−3.4%**, AMD **−1.3%**), while US rare-earth producers rallied on retaliation expectations (USA Rare Earth **+7.1%**, MP Materials **+4.2%**). Polymarket odds of a Trump veto collapsed to **5%**.",
+      "body": "President Trump announced on social media that while he will not sign the bipartisan **Export Controls Modernization Act of 2026** (S. 6088) because it \"does serious damage to our relationship with China,\" he will not veto it either, allowing it to take effect without his signature on **January 1** (Tom's Hardware, TMCnet, Al Jazeera). The bill bans the most advanced AI chips from China for at least 18 months and presses allies to match US restrictions on chipmaking equipment. Semiconductor stocks fell Thursday (SOX **−1.60%** to 9,339.92; Nvidia **−1.3%**, Micron **−2.6%**), while US rare-earth producers rallied on retaliation expectations (Critical Metals **+19.4%**, USA Rare Earth **+13.1%**). Polymarket odds of a Trump veto collapsed to **5%**.",
       "odds": [
         {
           "source": "polymarket",
@@ -176,29 +194,12 @@
       ]
     },
     {
+      "title": "Labor market holds steady as jobless claims meet consensus at 188K in final 2026 economic report.",
+      "body": "Initial jobless claims in the week ending Dec 26 came in at **188K**, exactly matching Dow Jones and Bloomberg consensus forecasts (prior revised up to 182K from 181K) (Investing.com, Bloomingbit). Continuing claims edged down slightly to **1.637M** for the week ended Dec 19 (prior revised to 1.638M). The benign claims print capped 2026's economic calendar without signs of widespread layoffs, reinforcing the Fed's view that the resilient labor market gives policymakers room to continue raising rates to combat persistent inflation into early 2027."
+    },
+    {
       "title": "US precision airstrikes on Cuba trigger diplomatic rupture, but market fallout stays contained.",
       "body": "Early Monday, US F-35 stealth jets carried out precision airstrikes against a shipyard and naval facility in Havana harbor that the administration stated housed an offensive drone and missile development program (AP, CBS News, NPR). Trump called the mission a complete success and warned of crippling strikes if Cuba responds, while Cuban President Miguel Díaz-Canel condemned the attack and Foreign Minister Bruno Rodríguez severed diplomatic ties, expelling American diplomats (AP, NPR). While travel and cruise stocks slipped and defense names gained, broad equity losses were muted as Cuba is a net energy importer with no threat to global shipping lanes or crude production (Google Finance, Rigzone)."
-    },
-    {
-      "title": "The Santa Claus rally holds as the S&P 500 dips 0.16% on light volume, preserving most of its 7.8% rebound.",
-      "body": "The S&P 500 slipped **−0.16%** to **7,418.97** on Monday, the Dow fell **−0.11%** to 50,482.30, the tech-heavy Nasdaq dropped **−0.37%** to 25,093.78, and the Russell 2000 fell **−0.34%** to 2,692.19 (AP, Economic Times). Despite the mild pullback, the benchmark remains up **7.6%** since Dec 15 (6,893) and holds above both 7,400 and its 200-day moving average, preserving 90% of its 2026 advance (+8.38% YTD) (Kiplinger, Economic Times). Trading volume remained light in the holiday-shortened week, leaving the seven-day Santa Claus rally window intact through **Tue 1/5** as defensive sectors cushioned the index (Kiplinger)."
-    },
-    {
-      "title": "Factory sentiment weakens as Dallas Fed index falls to an 8-month low and trade deficit hits record.",
-      "body": "Growth indicators softened further on Monday as the Dallas Fed general business activity index dropped 8.7 points to **−1.9** in December (vs 5.0 est, prior 6.8) — its first contractionary print since April — although its factory production sub-index accelerated to 20.2 (CME, Nasdaq, ManagerPlus). The Commerce Department reported the advance goods trade deficit widened to a record **-$162.7B** in November (vs -$147.2B est, prior -$149.7B) (investingLive). Combined with last week's drop in durable goods (−1.6%), home sales plunge (−11.1%) and consumer confidence (92.2), growth momentum is cooling into year-end while 10-year Treasury yields hold above **5.0%** (5.028%) ahead of Tuesday's Case-Shiller home price data."
-    },
-    {
-      "title": "Oil jumped over 5% and copper surged 8.7% overnight on renewed Iran strike risks and Trump's surprise refined copper tariff.",
-      "body": "Crude oil reversed five sessions of losses Thursday morning, with February WTI jumping **+$4.31 (+5.64%)** to **$80.67** and Brent rising to **$89.03** following reports that President Trump is seriously considering large-scale military strikes on Iran amid escalating Middle East tensions (Invezz, TradingKey). Meanwhile, Comex copper futures surged **+8.71%** to **$5.96/lb** after Trump signed a Section 232 proclamation on Wednesday imposing a **15% tariff** on all US imports of refined copper effective January 1, 2027, rising to 30% in 2028 (TheStreet Pro, Invezz). The sudden tariff sparked aggressive stockpiling and boosted domestic miners in pre-market trade, even as 10-year Treasury yields climbed above **5.15%** (5.156%). Polymarket traders maintain a **6.5%** probability on Hormuz tanker traffic normalizing by March 31.",
-      "odds": [
-        {
-          "source": "polymarket",
-          "label": "Hormuz traffic normal by Mar 31",
-          "prob": 6.5,
-          "slug": "strait-of-hormuz-traffic-returns-to-normal-by-march-31-2027",
-          "url": "https://polymarket.com/event/strait-of-hormuz-traffic-returns-to-normal-byptptpt"
-        }
-      ]
     }
   ],
   "earningsOdds": {},
@@ -394,7 +395,31 @@
     {
       "label": "TradingKey · Fed rate-hike cycle intact after hawkish minutes; gold and markets into year-end (CME FedWatch Jan hike 85%, Dec 31)",
       "url": "https://www.tradingkey.com/analysis/commodities/metal/262366334-gold-poised-annual-slide-13-years-wall-street-bets-2027-rebound-tradingkey"
+    },
+    {
+      "label": "CEO Economy · NYSE Market Close Dec 31, 2026 (S&P 500 7,265.61, Dow 49,520.78, Nasdaq 24,493.17, Russell 2000 2,621.44, SOX 9,339.92, VIX 17.69, full-year returns)",
+      "url": "https://ceoeconomy.com/article/nyse-market-close-2026-12-31"
+    },
+    {
+      "label": "CEO Economy · Markets Wrap Dec 31, 2026 (Comex copper $6.02/lb +10.84%, WTI $80.63, Brent $90.16, 10Y 5.21%, 2Y 4.98%, gold $3,584.80, DXY 107.47)",
+      "url": "https://ceoeconomy.com/article/markets-wrap-2026-12-31"
+    },
+    {
+      "label": "AP (Alex Veiga) / 10tv · How major US stock indexes fared Thursday 12/31/2026 (S&P 500, Dow, Nasdaq, Russell 2000 closes, annual returns)",
+      "url": "https://www.10tv.com/article/syndication/associatedpress/how-major-us-stock-indexes-fared-thursday-12312026/616-c97610b1-8933-4c72-97df-de3da141d0d5"
+    },
+    {
+      "label": "The Motley Fool · Stock Market Today, Dec. 31: Dow, S&P 500, and Nasdaq Tumble (closes, Bitcoin $49,392, Freeport +12.55%, JetBlue −13.13%)",
+      "url": "https://www.fool.com/coverage/stock-market-today/2026/12/31/stock-market-today-dec-31-dow-s-and-p-500-and-nasdaq-tumble-as-oil-surges-and-copper-tariffs-shake-wall-street-on-2026-s-final-trading-day/"
+    },
+    {
+      "label": "CNN Business · Fear & Greed Index (44 Fear on Thu 12/31 close, week ago 52, month ago 30, year ago 43)",
+      "url": "https://www.cnn.com/markets/fear-and-greed"
+    },
+    {
+      "label": "FinanceFeeds (Abdelaziz Fathi) · Interest Rates in 2027: Fed Minutes Show Almost All Officials Expect More Hikes (CME FedWatch Jan 27 hike odds 87.3%, Dec 31)",
+      "url": "https://financefeeds.com/interest-rates-in-2027-fed-minutes-show-almost-all-officials-expect-more-hikes/"
     }
   ],
-  "oddsAsOf": "Thu 12/31 pre-market"
+  "oddsAsOf": "Thu 12/31 close"
 }
